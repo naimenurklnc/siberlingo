@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -74,3 +77,12 @@ jobs:
         with:
           name: SiberLingo-APK
           path: SiberLingo.apk
+
+      - name: Publish SiberLingo.apk to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: SiberLingo v1.0.0 (Android APK)
+          body: "2040 terimlik SiberLingo Android uygulaması (7 Aşamalı Yolculuk + SOC Kariyer Simülasyonu + SRS + Vaka Onayı)."
+          files: SiberLingo.apk
+          make_latest: true

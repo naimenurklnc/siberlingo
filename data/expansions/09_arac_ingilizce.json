@@ -1,0 +1,922 @@
+[
+  {
+    "term": "Enumerate",
+    "tr": "Numaralandırmak / Listelemek",
+    "desc": "Hedef sistemdeki kullanıcı adları, açık portlar, dizinler veya servis sürümleri gibi detayları sistematik olarak ortaya çıkarmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Mitigate",
+    "tr": "Riski Azaltmak / Hafifletmek",
+    "desc": "Bir güvenlik açığı tamamen kapatılamasa bile olası saldırı etkisini düşürecek geçici veya kalıcı önlemler uygulamak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Remediate",
+    "tr": "İyileştirmek / Kalıcı Gidermek",
+    "desc": "Tespit edilen bir zafiyeti veya güvenlik olayını kök nedeninden çözerek sistemi güvenli duruma geri getirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Escalate",
+    "tr": "Yükseltmek / Üst Birime Aktarmak",
+    "desc": "Sızma testinde daha yüksek yetkiye ulaşmak ya da SOC operasyonunda kritik bir alarmı üst seviye analiste devretmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Bypass",
+    "tr": "Atlatmak / Aşmak",
+    "desc": "Kimlik doğrulama, WAF kuralı veya erişim denetimi gibi bir güvenlik mekanizmasını zafiyet kullanarak aşmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Intercept",
+    "tr": "Araya Girip Yakalamak",
+    "desc": "Burp Suite gibi bir proxy aracıyla istemci ile sunucu arasındaki HTTP istek ve yanıtlarını durdurup incelemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Inject",
+    "tr": "Enjekte Etmek / Yerleştirmek",
+    "desc": "Uygulama girdisine SQL sorgusu, komut veya zararlı kod ekleyerek hedef sistemde istenmeyen işlem çalıştırmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Spoof",
+    "tr": "Taklit Etmek / Sahte Kimlik Kullanmak",
+    "desc": "IP adresi, MAC adresi, e-posta göndericisi veya DNS yanıtı gibi bilgileri değiştirerek başka bir kaynak gibi görünmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Sniff",
+    "tr": "Ağı Dinlemek / Paket Koklamak",
+    "desc": "Wireshark veya tcpdump gibi araçlarla ağ arayüzünden geçen veri paketlerini pasif olarak yakalayıp analiz etmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Decrypt",
+    "tr": "Şifresini Çözmek",
+    "desc": "Uygun anahtar veya algoritma kullanarak şifrelenmiş veriyi yeniden okunabilir düz metin haline dönüştürmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Obfuscate",
+    "tr": "Karmaşıklaştırmak / Gizlemek",
+    "desc": "Kaynak kodu, betiği veya payload içeriğini analiz edilmesini zorlaştırmak amacıyla okunaksız hale getirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Dump",
+    "tr": "Dökümünü Almak / Çekmek",
+    "desc": "Bellek içeriğini, veritabanı tablolarını veya parola hash kayıtlarını topluca dışa aktarmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Brute-Force",
+    "tr": "Kaba Kuvvetle Denemek",
+    "desc": "Doğru parola, PIN veya gizli dizini bulmak için çok sayıda olasılığı otomatik araçlarla ardışık olarak denemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Pivot",
+    "tr": "Sıçrama Yapmak / Yönelmek",
+    "desc": "Ele geçirilen bir makineyi köprü olarak kullanıp doğrudan erişilemeyen iç ağ segmentlerindeki diğer hedeflere ulaşmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Exfiltrate",
+    "tr": "Veri Sızdırmak / Dışarı Çıkarmak",
+    "desc": "Hedef sistemden elde edilen hassas dosyaları veya veritabanı kayıtlarını kurum ağı dışına gizlice aktarmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Isolate",
+    "tr": "İzole Etmek / Ağdan Ayırmak",
+    "desc": "Zararlı yazılım bulaşan bir cihazın ağ bağlantısını EDR veya switch üzerinden keserek yayılımı durdurmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Harden",
+    "tr": "Sıkılaştırmak / Güçlendirmek",
+    "desc": "Gereksiz servisleri kapatarak, varsayılan parolaları değiştirerek ve güvenli ayarlar uygulayarak saldırı yüzeyini küçültmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Audit",
+    "tr": "Denetlemek / İncelemek",
+    "desc": "Sistem yapılandırmalarını, erişim kayıtlarını ve güvenlik politikalarını uyumluluk ve açıklık açısından düzenli kontrol etmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Sanitize",
+    "tr": "Temizlemek / Arındırmak",
+    "desc": "Kullanıcı girdisindeki tehlikeli karakterleri kaldırarak veya etkisizleştirerek XSS ve enjeksiyon saldırılarını önlemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Validate",
+    "tr": "Doğrulamak / Geçerliliğini Kontrol Etmek",
+    "desc": "Gelen verinin beklenen biçim, tür ve uzunluk kurallarına uyup uymadığını işleme almadan önce denetlemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Encode",
+    "tr": "Kodlamak",
+    "desc": "Veriyi güvenli aktarım veya uyumluluk için Base64 ya da URL encoding gibi başka bir temsil biçimine çevirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Decode",
+    "tr": "Kodunu Çözmek",
+    "desc": "Base64, Hex veya URL biçiminde kodlanmış bir metni incelemek amacıyla özgün haline geri dönüştürmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Parse",
+    "tr": "Ayrıştırmak",
+    "desc": "Ham log satırlarını, JSON yanıtlarını veya paket başlıklarını alanlarına bölerek okunabilir ve sorgulanabilir hale getirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Trigger",
+    "tr": "Tetiklemek",
+    "desc": "Belirli bir koşulun oluşmasıyla SIEM alarmı üretmek, zafiyet akışını başlatmak veya otomatik bir kuralı çalıştırmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Probe",
+    "tr": "Yoklamak / Sondaj Göndermek",
+    "desc": "Hedef servisin canlılığını, sürümünü veya davranışını anlamak için özel hazırlanmış test paketleri göndermek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Fingerprint",
+    "tr": "Parmak İzini Çıkarmak",
+    "desc": "Banner bilgileri, TCP yanıtları veya HTTP başlıklarına bakarak hedefin işletim sistemini ve yazılım sürümünü belirlemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Compromise",
+    "tr": "Ele Geçirmek / Güvenliğini İhlal Etmek",
+    "desc": "Bir hesap, cihaz veya ağın gizlilik, bütünlük ya da erişilebilirliğini yetkisiz şekilde bozmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Persist",
+    "tr": "Kalıcılık Sağlamak",
+    "desc": "Sistem yeniden başlatılsa bile saldırganın erişimini sürdürebilmesi için zamanlanmış görev veya kayıt defteri girdisi eklemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Evade",
+    "tr": "Tespitten Kaçınmak",
+    "desc": "Antivirüs, EDR veya IDS imzalarına yakalanmamak için saldırı tekniğini veya trafiği gizleyerek ilerlemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Throttle",
+    "tr": "Hızını Kısıtlamak / Yavaşlatmak",
+    "desc": "Aşırı istek gönderen bir istemcinin bant genişliğini veya istek hızını sistem kararlılığını korumak için sınırlamak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Revoke",
+    "tr": "İptal Etmek / Yetkiyi Geri Almak",
+    "desc": "Sızdırılmış veya süresi dolmadan geçersiz kılınması gereken bir sertifika, API anahtarı ya da oturum jetonunu sonlandırmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Provision",
+    "tr": "Sağlamak / Hesap ve Kaynak Açmak",
+    "desc": "Yeni bir kullanıcıya, sunucuya veya servise ihtiyaç duyduğu hesap, rol ve erişim kaynaklarını tanımlamak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Deprovision",
+    "tr": "Erişimi Kaldırmak / Hesabı Kapatmak",
+    "desc": "İşten ayrılan personel veya sonlandırılan servis için tüm hesap, lisans ve yetkileri düzenli biçimde iptal etmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Whitelist",
+    "tr": "Güvenli Listeye Almak",
+    "desc": "Yalnızca önceden onaylanmış IP adreslerinin, uygulamaların veya alan adlarının çalışmasına ya da erişimine izin vermek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Blacklist",
+    "tr": "Kara Listeye Almak",
+    "desc": "Zararlı olduğu bilinen IP adreslerini, hash değerlerini veya alan adlarını engellemek üzere yasaklı listeye eklemek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Correlate",
+    "tr": "İlişkilendirmek",
+    "desc": "Farklı kaynaklardan gelen güvenlik loglarını zaman ve bağlam açısından birleştirerek karmaşık saldırı örüntülerini yakalamak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Ingest",
+    "tr": "Veri Almak / İçeri Aktarmak",
+    "desc": "Güvenlik duvarı, sunucu ve uç nokta loglarını analiz edilmek üzere Splunk veya benzeri bir SIEM platformuna aktarmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Hijack",
+    "tr": "Ele Geçirip Yönlendirmek",
+    "desc": "Aktif bir kullanıcı oturumunu, DNS kaydını veya DLL yükleme sürecini devralarak kontrolü saldırgana geçirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Tamper",
+    "tr": "Kurcalamak / İzinsiz Değiştirmek",
+    "desc": "İstek parametrelerini, çerezleri veya log kayıtlarını bütünlüğü bozacak şekilde yetkisiz olarak değiştirmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Quarantine",
+    "tr": "Karantinaya Almak",
+    "desc": "Şüpheli bir dosyayı veya e-postayı çalışmasını engellemek üzere sistemin geri kalanından ayrılmış güvenli bir alana taşımak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Impersonate",
+    "tr": "Başkasının Kimliğine Bürünmek",
+    "desc": "Çalınmış bir erişim jetonu veya kimlik bilgisiyle sistemde başka bir kullanıcı ya da yönetici gibi işlem yapmak.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Replay",
+    "tr": "Tekrar Oynatmak / Yeniden Göndermek",
+    "desc": "Burp Repeater veya ağ araçlarıyla daha önce yakalanmış bir isteği veya kimlik doğrulama paketini tekrar sunucuya iletmek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Arbitrary",
+    "tr": "İsteğe Bağlı / Keyfi",
+    "desc": "CVE açıklamalarında saldırganın istediği herhangi bir kodu veya dosyayı çalıştırabildiğini (ör. Arbitrary Code Execution) belirtir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Malicious",
+    "tr": "Kötü Amaçlı / Zararlı",
+    "desc": "Sisteme zarar verme, veri çalma veya yetkisiz erişim sağlama niyeti taşıyan dosya, trafik ya da aktiviteyi tanımlar.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Benign",
+    "tr": "Zararsız / İyi Huylu",
+    "desc": "SOC incelemesi sonucunda tehdit oluşturmadığı ve normal iş akışının parçası olduğu doğrulanan olay veya dosya.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Suspicious",
+    "tr": "Şüpheli",
+    "desc": "Kesin olarak zararlı kanıtlanmamış ancak normal davranıştan saptığı için analist incelemesi gerektiren hareket.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Legitimate",
+    "tr": "Meşru / Yasal / Geçerli",
+    "desc": "Yetkili kullanıcılar veya güvenilir servisler tarafından beklenen kurallar çerçevesinde gerçekleştirilen gerçek işlem.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Unauthorized",
+    "tr": "Yetkisiz",
+    "desc": "Geçerli kimlik doğrulaması yapılmadan veya gerekli izinlere sahip olunmadan gerçekleştirilen erişim girişimi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Forbidden",
+    "tr": "Yasak / Erişim Engellendi",
+    "desc": "Kimliği bilinen kullanıcının dahi ilgili kaynağa erişme iznine sahip olmadığını gösteren güvenlik durumu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Malformed",
+    "tr": "Hatalı Biçimlendirilmiş / Bozuk",
+    "desc": "Protokol veya sözdizimi kurallarına uymayan, sıklıkla fuzzing ya da saldırı denemelerinde görülen paket veya istek.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Deprecated",
+    "tr": "Kullanımdan Kaldırılmış / Eskimiş",
+    "desc": "Artık önerilmeyen, gelecek sürümlerde kaldırılacak ve çoğu zaman güvenlik riski barındıran protokol veya fonksiyon.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Redundant",
+    "tr": "Yedekli / Fazlalık",
+    "desc": "Kesinti anında devreye girmek üzere yedek olarak tutulan bileşen veya gereksiz tekrar eden yapılandırma kuralı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Verbose",
+    "tr": "Ayrıntılı Çıktı Modu",
+    "desc": "Nmap, curl veya ssh gibi araçlarda `-v` bayrağıyla açılan ve arka plandaki tüm işlem adımlarını detaylı gösteren çalışma modu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Recursive",
+    "tr": "Özyinelemeli / Alt Dizinlere İnen",
+    "desc": "Komut satırı veya tarama araçlarında `-r` bayrağıyla belirtilen ve tüm alt klasörleri kapsayacak şekilde tekrar eden işlem.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Interactive",
+    "tr": "Etkileşimli",
+    "desc": "Komutların çalışma sırasında kullanıcıdan anlık girdi kabul ettiği kabuk (shell) veya araç oturumu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Silent / Quiet Mode",
+    "tr": "Sessiz Mod",
+    "desc": "Genellikle `-q` veya `-s` parametresiyle kullanılan ve ekrana gereksiz bilgi ya da ilerleme çubuğu basmayan çalışma seçeneği.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Unauthenticated",
+    "tr": "Kimlik Doğrulamasız",
+    "desc": "Kullanıcı adı veya parola gerektirmeden dışarıdan doğrudan erişilebilen ya da istismar edilebilen servis veya zafiyet.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Authenticated",
+    "tr": "Kimliği Doğrulanmış",
+    "desc": "Geçerli bir oturum veya kullanıcı hesabı gerektiren tarama, API isteği ya da güvenlik açığı sömürü koşulu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Privileged",
+    "tr": "Ayrıcalıklı / Yüksek Yetkili",
+    "desc": "Root, Administrator veya SYSTEM gibi kritik sistem değişiklikleri yapabilen üst düzey hesap ya da işlem durumu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Unprivileged",
+    "tr": "Ayrıcalıksız / Standart Yetkili",
+    "desc": "Yalnızca temel kullanıcı izinlerine sahip olup yönetici hakları gerektiren işlemleri gerçekleştiremeyen hesap veya süreç.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Exposed",
+    "tr": "Açığa Çıkmış / Dışarıya Açık",
+    "desc": "İnternete yanlışlıkla açık bırakılmış yönetim paneli, veritabanı portu veya herkese görünür hale gelmiş gizli anahtar.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Misconfigured",
+    "tr": "Yanlış Yapılandırılmış",
+    "desc": "Varsayılan ayarların değiştirilmemesi veya hatalı izin verilmesi nedeniyle güvenlik açığı oluşturan sistem durumu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Vulnerable",
+    "tr": "Savunmasız / Zafiyetli",
+    "desc": "Bilinen veya yeni keşfedilmiş bir güvenlik açığından etkilenen ve saldırıya açık durumda olan yazılım ya da sistem.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Patched",
+    "tr": "Yamalanmış / Güncellenmiş",
+    "desc": "İlgili güvenlik açığını kapatan üretici güncellemesi yüklenerek koruma altına alınmış yazılım sürümü.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Outdated",
+    "tr": "Güncel Olmayan / Eski Sürüm",
+    "desc": "Yeni güvenlik yamalarını almayan ve bilinen açıklara karşı risk taşıyan eski yazılım veya bileşen.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Hardcoded",
+    "tr": "Kodun İçine Sabitlenmiş",
+    "desc": "Güvenli kasa yerine doğrudan kaynak kodun içine düz metin olarak yazılmış parola, API anahtarı veya bağlantı bilgisi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Cleartext / Plaintext",
+    "tr": "Şifrelenmemiş / Düz Metin",
+    "desc": "Ağ üzerinde veya diskte hiçbir şifreleme olmadan doğrudan okunabilir biçimde tutulan ya da iletilen veri.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Encoded",
+    "tr": "Kodlanmış",
+    "desc": "Şifrelenmemiş ancak Base64 veya URL biçimi gibi farklı bir karakter temsiline dönüştürülmüş veri durumu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Anomalous",
+    "tr": "Anormal / Olağan Dışı",
+    "desc": "Kullanıcının veya ağın alışılmış temel davranış profilinden belirgin biçimde sapan etkinlik.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Critical",
+    "tr": "Kritik Seviye",
+    "desc": "Acil müdahale gerektiren, sistemin tamamen ele geçirilmesine yol açabilecek en yüksek önem derecesindeki bulgu veya alarm.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "High Severity",
+    "tr": "Yüksek Önem Derecesi",
+    "desc": "Sızma testi raporlarında ve SOC panellerinde ciddi veri kaybı veya yetki yükselmesi riski taşıyan öncelikli zafiyet sınıfı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Impact",
+    "tr": "Etki",
+    "desc": "Bir güvenlik açığının başarıyla istismar edilmesi durumunda kurumun sistemlerine ve verilerine vereceği zararın boyutu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Likelihood",
+    "tr": "Olasılık / Gerçekleşme İhtimali",
+    "desc": "Risk değerlendirmesinde bir tehdidin veya zafiyet istismarının pratikte gerçekleşme ihtimalini ifade eden ölçüt.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Exploitability",
+    "tr": "İstismar Edilebilirlik",
+    "desc": "CVSS puanlamasında bir güvenlik açığının saldırgan tarafından ne kadar kolay ve hangi ön koşullarla sömürülebileceğini gösteren metrik.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Remediation Steps",
+    "tr": "Çözüm / İyileştirme Adımları",
+    "desc": "Sızma testi raporlarında tespit edilen her bir bulgunun nasıl kapatılacağını anlatan teknik uygulama talimatları.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Finding",
+    "tr": "Bulgu",
+    "desc": "Güvenlik denetimi veya sızma testi sırasında tespit edilip kanıtlarıyla birlikte rapora eklenen her bir zafiyet kaydı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Artifact",
+    "tr": "İz / Adli Bilişim Kalıntısı",
+    "desc": "Olay müdahalesi veya adli analizde saldırganın bıraktığı log kaydı, kayıt defteri anahtarı veya geçici dosya gibi dijital kanıt.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Host",
+    "tr": "Ana Bilgisayar / Ağ Cihazı",
+    "desc": "Bir ağa bağlı ve benzersiz IP adresine sahip sunucu, iş istasyonu veya herhangi bir uç cihaz.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Target",
+    "tr": "Hedef",
+    "desc": "Sızma testi, zafiyet taraması veya saldırı simülasyonu kapsamında incelenen IP adresi, alan adı ya da uygulama.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Endpoint",
+    "tr": "Uç Nokta / API Adresi",
+    "desc": "Ağ güvenliğinde son kullanıcı bilgisayarı ya da sunucusunu; web güvenliğinde ise belirli bir API URL yolunu ifade eder.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Output",
+    "tr": "Çıktı",
+    "desc": "Bir terminal komutunun, tarama aracının veya programın ekrana ya da dosyaya ürettiği sonuç verisi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Input",
+    "tr": "Girdi",
+    "desc": "Kullanıcıdan, dosyadan veya ağ isteğinden alınarak bir programa ya da komuta işlenmek üzere verilen veri.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Flag / Switch",
+    "tr": "Parametre / Seçenek Bayrağı",
+    "desc": "Komut satırı araçlarının davranışını değiştirmek için kullanılan `-p`, `--verbose` veya `-oN` gibi seçenek işaretleri.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Syntax Error",
+    "tr": "Sözdizimi Hatası",
+    "desc": "Bir komut, betik veya sorgunun dil kurallarına aykırı yazılması nedeniyle çalıştırılamadığını bildiren hata mesajı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Command Line",
+    "tr": "Komut Satırı",
+    "desc": "Grafik arayüz yerine metin tabanlı komutlar yazarak işletim sistemi ve güvenlik araçlarını yönetmeye yarayan ortam.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Stdout / Stderr",
+    "tr": "Standart Çıktı / Standart Hata",
+    "desc": "Terminal programlarının normal sonuçlarını (1) ve hata mesajlarını (2) ayrı kanallardan yönlendirmesini sağlayan akışlar.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Dry Run",
+    "tr": "Deneme Çalıştırması",
+    "desc": "Bir betik veya komutun sistemde gerçek değişiklik yapmadan neler yapacağını önceden simüle edip ekranda göstermesi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Exit Code",
+    "tr": "Çıkış Kodu",
+    "desc": "Bir komut tamamlandığında başarıyı (genellikle 0) veya hata türünü (sıfır dışı sayı) işletim sistemine bildiren durum değeri.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Stack Trace",
+    "tr": "Yığın İzleme / Hata Dökümü",
+    "desc": "Uygulama çöktüğünde hangi fonksiyonların sırayla çağrıldığını gösteren ve yanlışlıkla açığa çıkarsa bilgi sızdıran hata listesi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Proof of Concept (PoC)",
+    "tr": "Kavram Kanıtı",
+    "desc": "Tespit edilen bir güvenlik açığının gerçekten istismar edilebildiğini göstermek için hazırlanan kısa kod veya adım dizisi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Permission Denied",
+    "tr": "İzin Reddedildi",
+    "desc": "Linux veya dosya sisteminde kullanıcının bir dosyayı okuma, yazma ya da çalıştırma yetkisi olmadığında görülen hata.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Access Denied",
+    "tr": "Erişim Reddedildi",
+    "desc": "Windows sistemlerinde, veritabanlarında veya web uygulamalarında korunan bir kaynağa erişim politikası gereği izin verilmemesi.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Connection Refused",
+    "tr": "Bağlantı Reddedildi",
+    "desc": "Hedef makineye ulaşıldığını ancak ilgili portta dinleyen bir servis olmadığını veya bağlantının RST paketiyle kesildiğini gösterir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Connection Timed Out",
+    "tr": "Bağlantı Zaman Aşımına Uğradı",
+    "desc": "Hedef sunucudan beklenen sürede yanıt alınamadığını; çoğunlukla güvenlik duvarının paketleri düşürdüğünü (DROP) işaret eder.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Host Unreachable",
+    "tr": "Hedef Makineye Ulaşılamıyor",
+    "desc": "Ağ yönlendirme hatası, kapalı cihaz veya VLAN izolasyonu nedeniyle hedef IP adresine giden bir yol bulunamadığını bildirir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Name Resolution Failed",
+    "tr": "Alan Adı Çözümleme Başarısız",
+    "desc": "DNS sunucusuna erişilememesi veya kaydın bulunmaması nedeniyle alan adının IP adresine çevrilemediğini gösterir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Handshake Failed",
+    "tr": "El Sıkışma Başarısız",
+    "desc": "SSL/TLS şifreleme anlaşması sırasında uyumsuz sürüm, şifre paketi veya sertifika sorunu nedeniyle bağlantının kurulamaması.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Certificate Expired",
+    "tr": "Sertifika Süresi Dolmuş",
+    "desc": "HTTPS sunucusunun sunduğu dijital sertifikanın geçerlilik tarihinin geçtiğini ve yenilenmesi gerektiğini bildiren uyarı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Untrusted Certificate",
+    "tr": "Güvenilmeyen Sertifika",
+    "desc": "Kendinden imzalı veya cihazın güvenilen sertifika otoritesi listesinde yer almayan bir SSL sertifikası algılandığını gösterir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Bad Request (400)",
+    "tr": "Hatalı İstek (HTTP 400)",
+    "desc": "İstemcinin gönderdiği HTTP isteğinin sözdizimi veya parametre yapısı bozuk olduğu için sunucunun isteği işleyemediğini belirtir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Unauthorized (401)",
+    "tr": "Kimlik Doğrulama Gerekli (HTTP 401)",
+    "desc": "İstenen kaynağa erişmek için geçerli kimlik bilgisi veya erişim jetonu (token) sunulması gerektiğini bildiren HTTP durum kodu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Forbidden (403)",
+    "tr": "Yasak / Yetki Yetersiz (HTTP 403)",
+    "desc": "Sunucunun isteği anladığını ancak kullanıcının yetkisi olmadığı veya WAF engeline takıldığı için erişimi reddettiğini gösterir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Not Found (404)",
+    "tr": "Bulunamadı (HTTP 404)",
+    "desc": "İstenen URL yolunun veya dosyanın sunucuda mevcut olmadığını gösteren ve dizin taramalarında sıkça karşılaşılan HTTP kodu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Method Not Allowed (405)",
+    "tr": "Yönteme İzin Verilmiyor (HTTP 405)",
+    "desc": "Hedef uç noktanın var olduğunu ancak gönderilen GET, POST veya PUT gibi HTTP metodunu kabul etmediğini belirtir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Too Many Requests (429)",
+    "tr": "Çok Fazla İstek (HTTP 429)",
+    "desc": "Kısa sürede izin verilenden fazla istek gönderildiği için sunucunun hız sınırlaması uyguladığını bildiren durum kodu.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Internal Server Error (500)",
+    "tr": "Dahili Sunucu Hatası (HTTP 500)",
+    "desc": "Sunucu tarafında beklenmeyen bir uygulama hatası oluştuğunu gösterir; sızma testinde sıklıkla enjeksiyon belirtisi olarak incelenir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Bad Gateway (502)",
+    "tr": "Hatalı Ağ Geçidi (HTTP 502)",
+    "desc": "Ters proxy veya yük dengeleyicinin arkasındaki uygulama sunucusundan geçersiz ya da bozuk yanıt aldığını bildirir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Service Unavailable (503)",
+    "tr": "Hizmet Kullanılamıyor (HTTP 503)",
+    "desc": "Sunucunun aşırı yüklenme, bakım veya DDoS saldırısı nedeniyle geçici olarak isteklere yanıt veremediğini gösterir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Segmentation Fault",
+    "tr": "Bellek Bölümleme Hatası (Segfault)",
+    "desc": "Bir programın izni olmayan bellek adresine erişmeye çalışarak çökmesi; sıklıkla bellek bozulması zafiyetlerinin işaretidir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Out of Memory",
+    "tr": "Bellek Yetersiz (OOM)",
+    "desc": "Sistemde kullanılabilir RAM kalmadığını ve işletim sisteminin kararlılık için süreçleri sonlandırabileceğini bildiren hata.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "File Not Found",
+    "tr": "Dosya Bulunamadı",
+    "desc": "Komut satırında veya uygulamada belirtilen yol üzerinde aranan dosyanın mevcut olmadığını bildiren temel hata mesajı.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Invalid Credentials",
+    "tr": "Geçersiz Kimlik Bilgileri",
+    "desc": "Girilen kullanıcı adı, parola veya API anahtarının hatalı olduğunu bildiren ve kaba kuvvet loglarında sıkça görülen mesaj.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Account Locked",
+    "tr": "Hesap Kilitlendi",
+    "desc": "Ardışık başarısız oturum açma denemeleri nedeniyle kullanıcı hesabının güvenlik politikası gereği geçici olarak dondurulması.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Token Expired",
+    "tr": "Jetonun Süresi Doldu",
+    "desc": "JWT veya oturum anahtarının geçerlilik süresinin bittiğini ve devam etmek için yeniden kimlik doğrulaması gerektiğini bildirir.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  },
+  {
+    "term": "Rate Limit Exceeded",
+    "tr": "İstek Sınırı Aşıldı",
+    "desc": "Belirli bir zaman aralığında izin verilen maksimum API veya tarama isteği kotasının doldurulduğunu bildiren kısıtlama hatası.",
+    "unit": "arac-mesleki-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Mesleki İngilizce"
+  }
+]

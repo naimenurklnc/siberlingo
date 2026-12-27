@@ -1,0 +1,2082 @@
+[
+  {
+    "term": "Configure",
+    "tr": "Yapılandırmak",
+    "desc": "Bir güvenlik duvarı, SIEM ajanı veya ağ servisinin çalışma ayarlarını ve parametrelerini düzenlemek için kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Deploy",
+    "tr": "Dağıtmak / Yayına Almak",
+    "desc": "Hazırlanan bir güvenlik politikasını, ajan yazılımını veya yamayı hedef sunuculara ve istemcilere kurup etkinleştirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Verify",
+    "tr": "Doğrulamak",
+    "desc": "Bir dosya özetini (hash), dijital imzayı veya yapılandırma değişikliğini hatasız olduğunu teyit etmek için kontrol etmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Fetch",
+    "tr": "Çekmek / Getirmek",
+    "desc": "Uzak bir depodan, API ucundan veya tehdit istihbaratı akışından güncel veri ve güncellemeleri indirme işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Flush",
+    "tr": "Temizlemek / Boşaltmak",
+    "desc": "DNS önbelleğini, güvenlik duvarı kural tablosunu veya bellek tamponunu anında sıfırlamak için komut satırında kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Purge",
+    "tr": "Tamamen Silmek / Arındırmak",
+    "desc": "Eski log kayıtlarını, önbellek verilerini veya bir paketi tüm yapılandırma dosyalarıyla birlikte sistemden kalıcı olarak kaldırmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Bind",
+    "tr": "Bağlamak (Port/IP)",
+    "desc": "Bir servisi veya dinleyiciyi (listener) belirli bir ağ arayüzüne ve port numarasına atayarak gelen bağlantıları kabul etmesini sağlamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Listen",
+    "tr": "Dinlemek",
+    "desc": "Bir sunucu uygulamasının veya Netcat/Metasploit aracının belirli bir portta gelen ağ bağlantılarını bekleme durumuna geçmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Drop",
+    "tr": "Düşürmek (Sessizce Engellemek)",
+    "desc": "Güvenlik duvarının istenmeyen bir ağ paketini gönderene herhangi bir hata yanıtı dönmeden sessizce yok etmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Reject",
+    "tr": "Reddetmek",
+    "desc": "Güvenlik duvarının veya sunucunun gelen paketi engelleyip gönderene bağlantının reddedildiğini bildiren bir yanıt döndürmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Allow",
+    "tr": "İzin Vermek",
+    "desc": "Firewall kuralında veya erişim kontrol listesinde (ACL) belirli bir trafiğin ya da kullanıcının geçişine onay vermektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Deny",
+    "tr": "Yasaklamak / Reddetmek",
+    "desc": "Erişim politikalarında veya güvenlik duvarı kurallarında belirli bir kaynak ya da işlemin yapılmasını açıkça engellemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Forward",
+    "tr": "Yönlendirmek / İletmek",
+    "desc": "Gelen ağ trafiğini, log kayıtlarını veya port bağlantılarını başka bir hedef sunucuya ya da SIEM sistemine aktarmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Redirect",
+    "tr": "Başka Adrese Yönlendirmek",
+    "desc": "Web sunucusunda HTTP isteklerini farklı bir URL'ye veya komut satırında çıktıyı bir dosyaya yönlendirme işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Queue",
+    "tr": "Kuyruğa Almak",
+    "desc": "Tarama görevlerini, e-postaları veya log işleme paketlerini sırayla işlenmek üzere bekleme listesine eklemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Retry",
+    "tr": "Yeniden Denemek",
+    "desc": "Zaman aşımına uğrayan bir ağ bağlantısını, başarısız taramayı veya API isteğini otomatik ya da manuel olarak tekrarlamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Abort",
+    "tr": "Yarıda Kesmek / İptal Etmek",
+    "desc": "Devam eden bir Nessus taramasını, yedeklemeyi veya kritik bir komutu tamamlanmadan acilen durdurmak için kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Terminate",
+    "tr": "Sonlandırmak",
+    "desc": "Çalışan bir süreci, aktif bir VPN oturumunu veya bulut sanal makinesini kalıcı olarak kapatıp bitirme işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Suspend",
+    "tr": "Askıya Almak",
+    "desc": "Şüpheli bir kullanıcı hesabını, çalışan bir süreci veya sanal makineyi silmeden geçici olarak duraklatmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Resume",
+    "tr": "Devam Ettirmek",
+    "desc": "Duraklatılmış bir zafiyet taramasını, indirme işlemini veya askıya alınmış bir süreci kaldığı yerden tekrar başlatmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Attach",
+    "tr": "Eklemek / Bağlamak",
+    "desc": "Bir hata ayıklayıcıyı (debugger) çalışan bir sürece bağlamak veya bir olay kaydına kanıt dosyası eklemek için kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Detach",
+    "tr": "Ayırmak / Bağlantıyı Kesmek",
+    "desc": "Bir sanal diski sunucudan sökmek veya bir terminal oturumunu (tmux/screen) arka planda çalışır bırakarak ayrılmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Export",
+    "tr": "Dışa Aktarmak",
+    "desc": "SIEM arama sonuçlarını, firewall kurallarını veya sertifikaları CSV, JSON ya da PCAP gibi dosya biçimlerinde kaydetmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Import",
+    "tr": "İçe Aktarmak",
+    "desc": "Hazır kural setlerini, gösterge panellerini veya tarama sonuçlarını başka bir güvenlik aracının arayüzüne yüklemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Archive",
+    "tr": "Arşivlemek",
+    "desc": "Eski log dosyalarını veya kapanmış olay kayıtlarını uzun süreli saklama amacıyla sıkıştırıp ayrı bir depolama alanına taşımaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Compress",
+    "tr": "Sıkıştırmak",
+    "desc": "Büyük PCAP kayıtlarını veya log klasörlerini daha az disk alanı kaplaması ve hızlı aktarılması için zip/gzip formatına dönüştürmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Extract",
+    "tr": "Çıkarmak / Ayıklamak",
+    "desc": "Sıkıştırılmış bir arşiv dosyasını açmak veya bir ağ paketinden/log metninden IP adresi gibi belirli alanları ayrıştırmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Compare",
+    "tr": "Karşılaştırmak",
+    "desc": "İki farklı yapılandırma dosyasını veya iki HTTP yanıtını Burp Comparer gibi araçlarla yan yana inceleyip farkları bulmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Diff",
+    "tr": "Farkları Görmek",
+    "desc": "Git, VS Code veya Linux terminalinde bir dosyanın iki sürümü arasında eklenen ve silinen satırları satır bazında göstermektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Revert",
+    "tr": "Geri Almak",
+    "desc": "Firewall politikasında veya kod deposunda yapılan hatalı bir değişikliği bir önceki kararlı haline döndürme işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rollback",
+    "tr": "Eski Sürüme Dönmek",
+    "desc": "Sorun çıkaran bir sistem güncellemesini, veritabanı işlemini veya güvenlik yaması dağıtımını önceki çalışan duruma geri çevirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Overwrite",
+    "tr": "Üzerine Yazmak",
+    "desc": "Mevcut bir dosyanın veya yapılandırma kaydının içeriğini silip yerine yeni veriyi kaydetmek için kullanılan uyarı ve işlemdir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Append",
+    "tr": "Sonuna Eklemek",
+    "desc": "Mevcut içeriği silmeden bir log dosyasının, metin belgesinin veya güvenlik duvarı kural listesinin en altına yeni satır eklemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Truncate",
+    "tr": "Kırpmak / İçeriği Sıfırlamak",
+    "desc": "Çok büyümüş bir log dosyasının boyutunu sıfırlamak veya uzun bir çıktı metnini belirli karakter sınırında kesmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Allocate",
+    "tr": "Tahsis Etmek / Ayırmak",
+    "desc": "Bir sanal makineye, konteynere veya güvenlik uygulamasına belirli miktarda RAM, CPU ya da IP adresi bloğu ayırmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Spawn",
+    "tr": "Yeni Süreç Başlatmak",
+    "desc": "Bir uygulamanın, betiğin veya istismar kodunun arka planda yeni bir alt süreç (child process) ya da kabuk (shell) oluşturmasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Kill",
+    "tr": "Zorla Sonlandırmak",
+    "desc": "Yanıt vermeyen veya zararlı olduğu tespit edilen bir süreci PID numarası üzerinden anında durdurmak için terminalde kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Fork",
+    "tr": "Çatallamak",
+    "desc": "Linux'ta bir sürecin kendi kopyasını oluşturması veya GitHub'da bir güvenlik aracı deposunu kendi hesabına kopyalamasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Poll",
+    "tr": "Belirli Aralıklarla Sorgulamak",
+    "desc": "Bir izleme aracının veya SIEM entegrasyonunun yeni veri ya da durum değişikliği olup olmadığını düzenli aralıklarla kontrol etmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Stream",
+    "tr": "Akış Halinde İletmek",
+    "desc": "Log kayıtlarını, ağ paketlerini veya telemetri verilerini beklemeden gerçek zamanlı olarak sürekli SIEM veya ekrana aktarmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Sync",
+    "tr": "Eşitlemek (Senkronize Etmek)",
+    "desc": "İki güvenlik duvarı düğümü, Active Directory sunucusu veya bulut dizini arasındaki ayarları ve saat bilgisini aynı hale getirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Replicate",
+    "tr": "Çoğaltmak / Yansıtmak",
+    "desc": "Active Directory nesnelerini, veritabanı tablolarını veya yedekleri yüksek erişilebilirlik için başka sunuculara otomatik kopyalamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Mirror",
+    "tr": "Aynalamak (Birebir Yansıtmak)",
+    "desc": "Ağ anahtarındaki (switch) tüm trafiği analiz amacıyla bir IDS/Wireshark portuna kopyalamak veya bir disk/depoyu birebir yansıtmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Clone",
+    "tr": "Klonlamak",
+    "desc": "Mevcut bir firewall kuralını, sanal makineyi veya Git deposunu tüm ayarlarıyla birebir kopyalayarak yenisini oluşturmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Restore",
+    "tr": "Geri Yüklemek",
+    "desc": "Fidye yazılımı saldırısı veya arıza sonrasında bir sistemi, veritabanını ya da ayar dosyasını yedekten tekrar çalışır hale getirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Migrate",
+    "tr": "Taşımak / Göç Etmek",
+    "desc": "Bir uygulamayı, güvenlik duvarı yapılandırmasını veya sanal sunucuyu mevcut ortamdan yeni bir sunucuya ya da buluta aktarmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Upgrade",
+    "tr": "Üst Sürüme Yükseltmek",
+    "desc": "Güvenlik açıklarını kapatmak ve yeni özellikler kazanmak için işletim sistemini veya güvenlik cihazı yazılımını yeni sürüme geçirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Downgrade",
+    "tr": "Alt Sürüme Düşürmek",
+    "desc": "Uyumsuzluk yaratan yeni bir yazılım sürümünü daha eski bir sürüme çekmek veya saldırganın şifreleme protokolünü zayıflatmasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Install",
+    "tr": "Kurmak / Yüklemek",
+    "desc": "Bir güvenlik aracını, EDR ajanını, Python paketini veya sistem güncellemesini hedef cihaza kurma işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Uninstall",
+    "tr": "Kaldırmak",
+    "desc": "Artık kullanılmayan, riskli veya yetkisiz bir yazılımı işletim sisteminden tamamen silip çıkarmak için kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Enable",
+    "tr": "Etkinleştirmek",
+    "desc": "Bir güvenlik duvarı kuralını, çok faktörlü kimlik doğrulamayı (MFA) veya loglama özelliğini aktif duruma getirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Disable",
+    "tr": "Devre Dışı Bırakmak",
+    "desc": "Gereksiz bir servisi, eski bir protokolü veya işten ayrılan bir kullanıcının hesabını silmeden pasif hale getirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Toggle",
+    "tr": "Açıp Kapatmak (Durum Değiştirmek)",
+    "desc": "Arayüzdeki bir ayarı veya Burp Suite Intercept düğmesini tek tıklamayla açık ve kapalı konumlar arasında değiştirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Override",
+    "tr": "Geçersiz Kılmak / Ezmek",
+    "desc": "Üst seviyeden gelen varsayılan bir güvenlik politikasını veya ayarı belirli bir cihaz ya da kural için özel bir değerle değiştirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Inherit",
+    "tr": "Devralmak (Miras Almak)",
+    "desc": "Bir alt klasörün, Active Directory biriminin veya bulut kaynağının erişim izinlerini otomatik olarak üst kapsayıcıdan almasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Enforce",
+    "tr": "Zorunlu Kılmak / Uygulamak",
+    "desc": "Bir güvenlik politikasının yalnızca raporlama modunda kalmayıp tüm kullanıcı ve cihazlara kesin olarak uygulanmasını sağlamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Suppress",
+    "tr": "Bastırmak / Gizlemek",
+    "desc": "SIEM veya IDS arayüzünde bilinen zararsız olaylardan doğan tekrarlı alarmları belirli koşullar altında ekran dışında tutmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Mute",
+    "tr": "Sessize Almak",
+    "desc": "Bakım çalışması sırasında belirli bir sunucudan veya kuraldan gelen bildirim ve alarmları geçici olarak durdurmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Acknowledge",
+    "tr": "Onaylamak / Görüldü İşaretlemek",
+    "desc": "SOC ekranında düşen bir alarmın bir analist tarafından fark edildiğini ve incelenmeye alındığını sisteme bildirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Resolve",
+    "tr": "Çözümlemek / Kapatmak",
+    "desc": "İncelemesi ve müdahalesi tamamlanan bir güvenlik olayını (incident) veya uyarı biletini çözüldü durumuna getirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Reopen",
+    "tr": "Yeniden Açmak",
+    "desc": "Daha önce kapatılmış bir güvenlik olayını veya zafiyet kaydını yeni kanıt çıktığında tekrar inceleme sürecine almaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Assign",
+    "tr": "Atamak",
+    "desc": "SIEM veya bilet sistemindeki bir alarmı, zafiyeti ya da görevi sorumlu bir analiste veya ekibe yönlendirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unassign",
+    "tr": "Atamayı Kaldırmak",
+    "desc": "Bir analistin üzerine alınmış olay veya görevin sahipliğini iptal ederek tekrar ortak havuza geri bırakmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Dismiss",
+    "tr": "Reddetmek / Göz Ardı Etmek",
+    "desc": "Yanlış pozitif (false positive) olduğu kesinleşen bir güvenlik uyarısını veya öneriyi işlem yapmadan kapatmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Flag",
+    "tr": "İşaretlemek / Bayrak Koymak",
+    "desc": "Şüpheli bir log satırını, paketi veya e-postayı daha sonra tekrar incelemek üzere dikkat çekici biçimde işaretlemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Tag",
+    "tr": "Etiketlemek",
+    "desc": "Sunucuları, alarmları veya tehdit göstergelerini (IOC) kolay filtreleyebilmek için kategorik anahtar kelimelerle gruplamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Annotate",
+    "tr": "Açıklama Notu Eklemek",
+    "desc": "Bir olay zaman çizelgesine, grafik noktasına veya kural satırına diğer analistler için açıklayıcı not düşmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Filter",
+    "tr": "Filtrelemek",
+    "desc": "Wireshark, Splunk veya Kibana ekranında yalnızca belirli IP, port veya hata koduna uyan kayıtları görüntülemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Sort",
+    "tr": "Sıralamak",
+    "desc": "Tablo görünümündeki logları, açık portları veya zafiyetleri tarih, önem derecesi ya da IP adresine göre artan/azalan dizmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Group By",
+    "tr": "Şuna Göre Grupla",
+    "desc": "SIEM sorgularında binlerce log kaydını kaynak IP, kullanıcı adı veya olay türüne göre özet gruplar halinde toplamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Aggregate",
+    "tr": "Birleştirmek / Kümelemek",
+    "desc": "Farklı cihazlardan gelen çok sayıda log verisini tek bir merkezde toplayıp sayı, ortalama veya toplam gibi istatistikler üretmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Exclude",
+    "tr": "Hariç Tutmak",
+    "desc": "Bir antivirüs taramasından, Nmap hedef listesinden veya SIEM arama filtresinden belirli dosya, IP ya da olayları dışarıda bırakmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Include",
+    "tr": "Dahil Etmek",
+    "desc": "Belirli bir alt ağı, dosya türünü veya ek veri alanını tarama, raporlama ya da filtre kapsamının içine almaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Match",
+    "tr": "Eşleşmek / Eşleştirmek",
+    "desc": "Bir ağ paketinin, log satırının veya metnin belirlenen düzenli ifade (regex) ya da güvenlik duvarı kuralıyla örtüşmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Replace",
+    "tr": "Değiştirmek",
+    "desc": "Burp Suite Match & Replace özelliğinde veya bir metin editöründe bulunan belirli bir ifadeyi yenisiyle otomatik değiştirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Split",
+    "tr": "Bölmek / Ayırmak",
+    "desc": "Büyük bir log dosyasını parçalara ayırmak veya tek satırlık bir metni ayırıcı karaktere göre sütunlara bölmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Trim",
+    "tr": "Kırpmak (Boşlukları Temizlemek)",
+    "desc": "Sorgu veya komut girişlerinin başındaki ve sonundaki gereksiz boşluk karakterlerini temizleyerek eşleşme hatalarını önlemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Escape",
+    "tr": "Kaçış Karakteriyle Etkisizleştirmek",
+    "desc": "Özel anlam taşıyan tırnak veya işaret karakterlerinin komut ya da sorgu olarak yorumlanmasını engellemek için önlerine kaçış karakteri eklemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unescape",
+    "tr": "Kaçış Karakterlerini Çözmek",
+    "desc": "Kodlanmış veya kaçış karakterleriyle gizlenmiş bir URL, JSON ya da log metnini okunabilir orijinal haline dönüştürmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Hash",
+    "tr": "Özetini Çıkarmak",
+    "desc": "Bir dosyanın veya parolanın bütünlüğünü doğrulamak için SHA-256 ya da MD5 gibi tek yönlü kriptografik özet değerini hesaplamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Sign",
+    "tr": "İmzalamak",
+    "desc": "Bir yazılım paketinin, Git işleminin veya sertifikanın kaynağını ve değişmediğini kanıtlamak için özel anahtarla dijital imza atmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Encrypt",
+    "tr": "Şifrelemek",
+    "desc": "Hassas dosyaları, yedekleri veya ağ iletişimini yetkisiz erişime karşı yalnızca anahtar sahiplerinin okuyabileceği biçime dönüştürmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Inspect",
+    "tr": "İncelemek / Denetlemek",
+    "desc": "Tarayıcı geliştirici araçlarında HTML/ağ trafiğini açmak veya güvenlik duvarının paket içeriğini derinlemesine kontrol etmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Capture",
+    "tr": "Yakalamak",
+    "desc": "Wireshark, tcpdump veya Burp Proxy kullanarak ağ arayüzünden geçen canlı paketleri ve HTTP isteklerini kaydetmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Replay",
+    "tr": "Yeniden Oynatmak / Tekrar Göndermek",
+    "desc": "Daha önce yakalanmış bir HTTP isteğini veya ağ trafiğini test etmek için Burp Repeater ya da tcpreplay ile tekrar yollamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Lookup",
+    "tr": "Sorgulamak / Aratmak",
+    "desc": "Bir IP adresinin, alan adının veya dosya hash değerinin itibarını DNS, WHOIS ya da tehdit istihbaratı tablosunda aratmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Resolve (DNS)",
+    "tr": "Alan Adını Çözümlemek",
+    "desc": "Bir alan adını (domain) karşılık gelen IP adresine çevirmek için nslookup, dig veya sistem DNS istemcisini kullanmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Trace",
+    "tr": "İzini Sürmek / Rota Takibi Yapmak",
+    "desc": "Ağ paketlerinin hedefe ulaşana kadar geçtiği yönlendiricileri görmek veya bir programın sistem çağrılarını adım adım izlemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Scan",
+    "tr": "Taramak",
+    "desc": "Nmap, Nessus veya antivirüs araçlarıyla hedef ağdaki açık portları, servisleri, zafiyetleri ya da zararlı dosyaları tespit etmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Crawl",
+    "tr": "Gezinerek Keşfetmek (Örümcek Taraması)",
+    "desc": "Bir web güvenlik aracının hedef sitedeki tüm bağlantıları, formları ve sayfaları otomatik olarak takip edip haritasını çıkarmasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Fuzz",
+    "tr": "Rastgele/Bozuk Veri ile Test Etmek",
+    "desc": "Bir uygulamanın gizli dizinlerini veya yazılım hatalarını bulmak için girdi alanlarına otomatik olarak çok sayıda beklenmedik veri yollamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Hook",
+    "tr": "Kanca Atmak / Araya Girmek",
+    "desc": "Bir fonksiyonun veya sistem olayının çalışmasını yakalayıp kendi kodunu araya sokmak için EDR ya da tersine mühendislik araçlarında kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Inject",
+    "tr": "Enjekte Etmek",
+    "desc": "Bir ağ paketine, çalışan sürecin belleğine veya web parametresine özel veri ya da komut yerleştirme işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Compile",
+    "tr": "Derlemek",
+    "desc": "İnsan tarafından yazılmış kaynak kodunu işletim sisteminin doğrudan çalıştırabileceği ikili (binary) dosya haline dönüştürmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Execute",
+    "tr": "Çalıştırmak / Yürütmek",
+    "desc": "Bir komutu, betiği, SQL sorgusunu veya çalıştırılabilir dosyayı sistem üzerinde işleme koymaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Launch",
+    "tr": "Başlatmak",
+    "desc": "Yeni bir zafiyet taramasını, bulut sunucusunu veya güvenlik uygulamasını arayüz üzerinden ilk kez harekete geçirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Schedule",
+    "tr": "Zamanlamak",
+    "desc": "Bir tarama, yedekleme veya rapor oluşturma görevinin belirli gün ve saatlerde otomatik çalışması için takvim ayarlamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Trigger",
+    "tr": "Tetiklemek",
+    "desc": "Belirli bir olayın veya eşik değerinin aşılmasıyla bir SIEM alarmını, otomasyon akışını (SOAR) ya da engelleme kuralını başlatmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Monitor",
+    "tr": "İzlemek",
+    "desc": "Ağ trafiğini, sunucu kaynaklarını ve güvenlik loglarını anormallikleri yakalamak için sürekli gözlem altında tutmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Alert",
+    "tr": "Alarm Üretmek / Uyarmak",
+    "desc": "Şüpheli bir aktivite veya kural ihlali tespit edildiğinde güvenlik ekibine anlık uyarı bildirimi göndermektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rotate (Logs)",
+    "tr": "Log Döndürmek",
+    "desc": "Diskin dolmasını önlemek için eski log dosyalarını otomatik olarak arşivleyip yeni ve boş bir log dosyası başlatmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Prune",
+    "tr": "Budamak / Eski Verileri Temizlemek",
+    "desc": "Docker konteynerleri, yedekler veya indeksler içindeki artık kullanılmayan eski nesneleri temizleyerek yer açmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Wipe",
+    "tr": "Tamamen Silmek (Uzaktan Sıfırlamak)",
+    "desc": "Çalınan bir mobil cihazın veya diskin tüm verilerini geri döndürülemeyecek biçimde uzaktan ya da yerel olarak temizlemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Mount",
+    "tr": "Bağlamak (Disk/Dosya Sistemi)",
+    "desc": "Linux'ta bir disk bölümünü, ISO dosyasını veya paylaşılan ağ klasörünü erişilebilir bir dizine bağlama işlemidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unmount",
+    "tr": "Ayırmak (Disk/Dosya Sistemi)",
+    "desc": "Bağlı bir disk bölümünü veya harici medyayı veri kaybı olmadan güvenli şekilde dosya sisteminden çıkarmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Elevate",
+    "tr": "Yetki Yükseltmek",
+    "desc": "Windows'ta yönetici (Administrator) veya Linux'ta sudo kullanarak bir komutu daha yüksek sistem yetkileriyle çalıştırmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Impersonate",
+    "tr": "Kimliğine Bürünmek",
+    "desc": "Bir sürecin veya yöneticinin sorun giderme ya da erişim amacıyla başka bir kullanıcının güvenlik belirteciyle işlem yapmasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Authenticate",
+    "tr": "Kimlik Doğrulamak",
+    "desc": "Bir kullanıcının, cihazın veya API istemcisinin parola, sertifika ya da anahtar kullanarak kimliğini kanıtlamasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Authorize",
+    "tr": "Yetkilendirmek",
+    "desc": "Kimliği doğrulanmış bir kullanıcının belirli bir kaynağa erişip erişemeyeceğini veya bir işlemi yapıp yapamayacağını onaylamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Grant",
+    "tr": "Hak / İzin Vermek",
+    "desc": "Veritabanı, Active Directory veya bulut IAM ekranında bir kullanıcıya ya da role belirli erişim hakları tanımlamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Delegate",
+    "tr": "Yetki Devretmek",
+    "desc": "Bir yönetim görevini veya kimlik doğrulama yetkisini sınırlı kapsamla başka bir kullanıcıya ya da servise devretmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Renew",
+    "tr": "Yenilemek",
+    "desc": "Süresi dolmak üzere olan bir TLS sertifikasını, DHCP IP kirasını veya erişim belirtecini uzatmak için kullanılır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rotate (Keys)",
+    "tr": "Anahtar Döndürmek",
+    "desc": "Sızıntı riskini azaltmak için mevcut API anahtarlarını, parolaları veya şifreleme anahtarlarını düzenli olarak yenileriyle değiştirmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Issue",
+    "tr": "Düzenlemek / Üretmek (Sertifika/Token)",
+    "desc": "Bir sertifika otoritesinin (CA) veya kimlik sağlayıcısının yeni bir dijital sertifika ya da erişim bileti üretip vermesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Validate",
+    "tr": "Geçerliliğini Kontrol Etmek",
+    "desc": "Kullanıcı girdisinin, YAML/JSON sözdiziminin veya bir sertifika zincirinin belirlenen kurallara uygunluğunu denetlemektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Revoke",
+    "tr": "İptal Etmek / Geri Almak",
+    "desc": "Ele geçirilmiş bir sertifikayı, API anahtarını, aktif oturumu veya kullanıcı yetkisini anında geçersiz kılmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Release",
+    "tr": "Serbest Bırakmak",
+    "desc": "Karantinaya alınmış temiz bir e-postayı veya dosyayı kullanıcıya teslim etmek ya da DHCP IP adresini iade etmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Block",
+    "tr": "Engellemek",
+    "desc": "Zararlı bir IP adresinin, alan adının veya uygulamanın ağa ya da sisteme erişimini güvenlik duvarı/EDR üzerinden kesmektir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unblock",
+    "tr": "Engeli Kaldırmak",
+    "desc": "Yanlışlıkla engellenmiş bir IP adresinin, kullanıcının veya indirilen dosyanın erişim kısıtlamasını kaldırmaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Ban",
+    "tr": "Yasaklamak",
+    "desc": "Fail2ban veya WAF gibi araçlarla çok sayıda başarısız giriş yapan saldırgan IP adresini belirli süre ya da kalıcı olarak yasaklamaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Dashboard",
+    "tr": "Gösterge Paneli",
+    "desc": "SIEM, güvenlik duvarı veya bulut konsolunda kritik alarmları, trafik grafiklerini ve sistem sağlığını tek ekranda özetleyen ana sayfadır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Overview",
+    "tr": "Genel Bakış",
+    "desc": "Bir aracın veya kaynağın temel durum bilgilerini, özet istatistiklerini ve son olaylarını ilk bakışta gösteren sekmedir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Settings",
+    "tr": "Ayarlar",
+    "desc": "Uygulamanın genel davranışını, entegrasyonlarını, bildirimlerini ve güvenlik seçeneklerini düzenlediğiniz yönetim menüsüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Preferences",
+    "tr": "Tercihler",
+    "desc": "Kişisel arayüz temasını, saat dilimini, klavye kısayollarını ve görünüm alışkanlıklarını özelleştirdiğiniz bölümdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Configuration",
+    "tr": "Yapılandırma",
+    "desc": "Bir güvenlik cihazının, sunucunun veya uygulamanın nasıl çalışacağını tanımlayan teknik parametreler ve ayar dosyası bütünüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Policy",
+    "tr": "İlke / Politika",
+    "desc": "Firewall, EDR veya bulut platformunda hangi trafiğe, kullanıcıya ya da eyleme izin verileceğini belirleyen kurallar bütünüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rule Set",
+    "tr": "Kural Seti",
+    "desc": "WAF, IDS/IPS veya güvenlik duvarında belirli tehdit kategorilerini tespit etmek için gruplanmış hazır veya özel kurallar koleksiyonudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Profile",
+    "tr": "Profil",
+    "desc": "Belirli bir tarama türü, kullanıcı grubu veya cihaz sınıfı için önceden kaydedilmiş ayarlar kümesidir (örn. Nessus scan profile).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Template",
+    "tr": "Şablon",
+    "desc": "Yeni bir rapor, tarama görevi veya bulut kaynağı oluştururken başlangıç noktası olarak kullanılan yeniden kullanılabilir kalıptır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Preset",
+    "tr": "Ön Ayar",
+    "desc": "Güvenlik araçlarında hızlı başlangıç için sık kullanılan parametrelerin tek tıkla seçilebilir biçimde hazırlanmış kombinasyonudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Default",
+    "tr": "Varsayılan",
+    "desc": "Kullanıcı özel bir değer girmediğinde uygulamanın veya cihazın fabrika çıkışı olarak otomatik kullandığı standart ayardır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Custom",
+    "tr": "Özel / Özelleştirilmiş",
+    "desc": "Hazır şablonlar yerine analistin kendi ihtiyacına göre elle oluşturduğu kural, filtre, port listesi veya gösterge panelidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Advanced",
+    "tr": "Gelişmiş",
+    "desc": "Arayüzlerde genellikle uzman kullanıcıların ihtiyaç duyduğu detaylı performans, protokol veya hata ayıklama seçeneklerini barındıran sekmedir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Summary",
+    "tr": "Özet",
+    "desc": "Bir zafiyet taraması veya olay incelemesi sonunda toplam bulgu sayılarını ve kritik riskleri kısaca sunan bölümdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Properties",
+    "tr": "Özellikler",
+    "desc": "Windows veya yönetim konsollarında bir dosyanın, kullanıcının ya da ağ bağdaştırıcısının izin, boyut ve sahiplik bilgilerini gösteren penceredir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Attributes",
+    "tr": "Öznitelikler",
+    "desc": "Active Directory kullanıcı nesnelerinde, dosyalarda veya SAML/JWT kayıtlarında nesneyi tanımlayan tekil veri alanlarıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Header",
+    "tr": "Üst Bilgi / Başlık",
+    "desc": "HTTP isteğinde, e-postada veya ağ paketinde kaynak, hedef, tarayıcı bilgisi ve güvenlik kurallarını taşıyan başlangıç bölümüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Body",
+    "tr": "Gövde / İçerik",
+    "desc": "HTTP POST isteklerinde veya e-postalarda başlıkların ardından gelen ve asıl veri, JSON ya da mesaj içeriğini taşıyan kısımdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Path",
+    "tr": "Yol (Dosya veya URL Yolu)",
+    "desc": "Bir dosyanın disk üzerindeki konumunu veya bir web kaynağının alan adından sonraki dizin adresini belirten ifadedir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Parameter",
+    "tr": "Parametre",
+    "desc": "Bir web isteğinde, API çağrısında veya güvenlik aracı komutunda davranışını belirlemek için geçirilen isimlendirilmiş değerdir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Argument",
+    "tr": "Argüman",
+    "desc": "Komut satırında bir aracı çalıştırırken komut adının yanına yazılan hedef IP, dosya adı veya değer bilgisidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Option",
+    "tr": "Seçenek",
+    "desc": "CLI araçlarında (örn. Nmap `-sV`) veya Metasploit modüllerinde (`set RHOSTS`) aracın çalışma biçimini değiştiren ayardır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Wildcard",
+    "tr": "Joker Karakter",
+    "desc": "Arama sorgularında, DNS kayıtlarında veya dosya yollarında herhangi bir karakter dizisinin yerine geçen `*` ve `?` işaretleridir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Placeholder",
+    "tr": "Yer Tutucu",
+    "desc": "Girdi kutularında veya komut örneklerinde kullanıcının kendi değerini (örn. `<TARGET_IP>`) yazması gereken alanı gösteren geçici metindir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Delimiter",
+    "tr": "Ayırıcı Karakter",
+    "desc": "CSV veya log dosyalarında sütunları ve veri alanlarını birbirinden ayırmak için kullanılan virgül, sekme veya dikey çizgi karakteridir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Encoding",
+    "tr": "Kodlama Biçimi",
+    "desc": "Verinin UTF-8, Base64 veya URL kodlaması gibi belirli bir karakter ya da aktarım formatında temsil edilme şeklidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Charset",
+    "tr": "Karakter Kümesi",
+    "desc": "Bir metin dosyasının, veritabanının veya web sayfasının Türkçe karakterler dahil hangi sembolleri desteklediğini belirten tanımlamadır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Extension",
+    "tr": "Uzantı / Eklenti",
+    "desc": "Dosya türünü belirten son ek (`.exe`, `.pcap`) veya tarayıcı/Burp Suite/VS Code uygulamalarına yeni özellik ekleyen modüldür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Directory",
+    "tr": "Dizin / Klasör",
+    "desc": "Linux ve Windows dosya sistemlerinde dosyaları ve alt klasörleri hiyerarşik olarak düzenleyen konteyner yapıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Root Directory",
+    "tr": "Kök Dizin",
+    "desc": "Bir dosya sisteminin veya web sunucusunun en üst başlangıç noktasıdır (Linux'ta `/`, Windows'ta `C:\\`).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Working Directory",
+    "tr": "Çalışma Dizini",
+    "desc": "Terminalde veya bir betikte şu anda içinde bulunduğunuz ve göreli dosya yollarının baz alındığı aktif klasördür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Absolute Path",
+    "tr": "Tam (Mutlak) Yol",
+    "desc": "Kök dizinden başlayarak bir dosyanın sistemdeki eksiksiz konumunu belirten yoldur (örn. `/etc/ssh/sshd_config`).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Relative Path",
+    "tr": "Göreli Yol",
+    "desc": "Kök dizin yerine mevcut çalışma dizinine göre yazılan kısa dosya yoludur (örn. `../logs/auth.log`).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Environment",
+    "tr": "Ortam",
+    "desc": "Yazılımın çalıştığı geliştirme, test veya canlı (production) altyapısını ya da terminaldeki ortam değişkenlerini ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Workspace",
+    "tr": "Çalışma Alanı",
+    "desc": "VS Code, Metasploit veya Microsoft Sentinel'de bir projeye ait dosya, tarama veya log kaynaklarını bir arada tutan çalışma alanıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Session",
+    "tr": "Oturum",
+    "desc": "Bir kullanıcının web uygulamasına giriş yaptıktan sonraki aktif bağlantı süreci veya Metasploit'te hedef makinede açılan kontrol kanalıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Instance",
+    "tr": "Örnek / Çalışan Kopya",
+    "desc": "AWS/Azure üzerinde çalışan tek bir sanal sunucu veya bir veritabanı/uygulamanın bellekteki bağımsız çalışan kopyasıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Context",
+    "tr": "Bağlam",
+    "desc": "Bir olayın veya komutun hangi kullanıcı, yetki, ağ bölgesi ya da zaman dilimi içinde gerçekleştiğini gösteren çevre bilgisidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Target",
+    "tr": "Hedef",
+    "desc": "Nmap, Burp Suite veya zafiyet tarayıcılarında test edilecek ya da izlenecek IP adresi, alan adı veya sistemdir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Source",
+    "tr": "Kaynak",
+    "desc": "Firewall kurallarında ve log kayıtlarında ağ trafiğini veya isteği başlatan IP adresi, cihaz ya da veri sağlayıcısıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Destination",
+    "tr": "Varış / Hedef Adres",
+    "desc": "Ağ paketinin veya firewall kuralının ulaşmaya çalıştığı karşı IP adresi, port veya sunucu konumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Origin",
+    "tr": "Köken (Protokol+Alan Adı+Port)",
+    "desc": "Web tarayıcılarında CORS ve güvenlik politikalarını belirleyen şema, alan adı ve port üçlüsüdür (örn. `https://example.com:443`).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Endpoint",
+    "tr": "Uç Nokta",
+    "desc": "Ağa bağlı dizüstü/sunucu gibi son kullanıcı cihazları veya bir web API'sinde istek gönderilen belirli URL adresidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Hostname",
+    "tr": "Ana Bilgisayar Adı",
+    "desc": "Ağdaki bir bilgisayarı veya sunucuyu IP adresi yerine insan tarafından okunabilir biçimde tanımlayan cihaz adıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Port Range",
+    "tr": "Port Aralığı",
+    "desc": "Güvenlik duvarı kuralında veya Nmap taramasında tek tek yazmak yerine başlangıç ve bitişle belirtilen port grubudur (örn. `8000-8100`).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Interface",
+    "tr": "Arayüz (Ağ veya Kullanıcı Arayüzü)",
+    "desc": "Wireshark ve firewall ekranlarında trafiğin geçtiği fiziksel/sanal ağ kartını (`eth0`, `wan1`) veya programın görsel ekranını ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Adapter",
+    "tr": "Bağdaştırıcı",
+    "desc": "Windows ve sanal makine ayarlarında kablolu, kablosuz veya VPN bağlantısını sağlayan ağ donanımı ya da sanal sürücüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Tunnel",
+    "tr": "Tünel",
+    "desc": "VPN veya SSH üzerinden ağ trafiğini şifreli bir kapsül içinde güvenli biçimde başka bir ağa ileten sanal bağlantı kanalıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Bridge",
+    "tr": "Köprü",
+    "desc": "Sanal makinelerde veya ağ cihazlarında iki ayrı ağ arayüzünü aynı yerel ağ (Layer 2) gibi birbirine bağlayan yapıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Route",
+    "tr": "Yönlendirme / Rota",
+    "desc": "Belirli bir hedef IP alt ağına giden paketlerin hangi ağ geçidi ve arayüz üzerinden çıkacağını tanımlayan kuraldır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Next Hop",
+    "tr": "Sonraki Durak (Sıçrama)",
+    "desc": "Yönlendirme tablosunda paketin hedefine ulaşmak için bir sonraki adımda iletileceği komşu yönlendiricinin IP adresidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Metric",
+    "tr": "Metrik / Ölçüm Değeri",
+    "desc": "Sistem izleme panellerindeki sayısal performans göstergesi (CPU, gecikme) veya yönlendirme tablosunda rota öncelik maliyetidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Priority",
+    "tr": "Öncelik",
+    "desc": "Güvenlik duvarı kurallarının hangi sırayla işleneceğini veya bir SOC olayına ne kadar hızlı müdahale edileceğini belirleyen derecedir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Threshold",
+    "tr": "Eşik Değeri",
+    "desc": "SIEM veya IDS kuralında alarmın tetiklenmesi için aşılması gereken minimum sayı veya orandır (örn. 1 dakikada 5 başarısız giriş).",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Quota",
+    "tr": "Kota",
+    "desc": "Bir kullanıcının, API anahtarının veya bulut projesinin belirli sürede kullanabileceği maksimum kaynak ya da istek hakkıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Timeout",
+    "tr": "Zaman Aşımı",
+    "desc": "Bir ağ bağlantısının, tarama isteğinin veya oturumun yanıt gelmediğinde otomatik olarak kesileceği maksimum bekleme süresidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Interval",
+    "tr": "Aralık / Periyot",
+    "desc": "Bir sağlık kontrolünün, log toplama işinin veya zamanlanmış taramanın ne sıklıkla tekrarlanacağını belirleyen süredir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Delay",
+    "tr": "Gecikme",
+    "desc": "Hedef sistemi yormamak veya IPS'e takılmamak için iki tarama isteği arasına konulan kasıtlı bekleme süresidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Retries",
+    "tr": "Yeniden Deneme Sayısı",
+    "desc": "Başarısız olan bir bağlantı veya paket gönderimi iptal edilmeden önce aracın kaç kez daha deneme yapacağını gösteren ayardır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Threads",
+    "tr": "İş Parçacığı Sayısı",
+    "desc": "Gobuster, Hydra veya Burp Intruder gibi araçlarda aynı anda paralel olarak gönderilecek eşzamanlı istek sayısını belirler.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Batch Size",
+    "tr": "Toplu İşlem Boyutu",
+    "desc": "SIEM ajanlarının veya veri aktarımı araçlarının ağ üzerinden tek seferde gruplayarak gönderdiği kayıt sayısıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Offset",
+    "tr": "Konum Farkı / Kaydırma",
+    "desc": "Hex editörde bir baytın dosya başlangıcından uzaklığını veya sayfalanmış API/log sonuçlarında kaç kaydın atlanacağını gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Cursor",
+    "tr": "İmleç / Konum İşaretçisi",
+    "desc": "Büyük API veya SIEM log listelerinde bir sonraki sayfayı eksiksiz çekmek için kullanılan konum belirtecidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Filter Expression",
+    "tr": "Filtre İfadesi",
+    "desc": "Wireshark (`tcp.port == 443`) veya Kibana ekranında istenen paket ve logları süzmek için yazılan mantıksal sorgu cümlesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Search Query",
+    "tr": "Arama Sorgusu",
+    "desc": "Splunk, QRadar veya Elastic arayüzünde milyarlarca log arasından belirli olayları bulmak için girilen arama komutudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Time Range",
+    "tr": "Zaman Aralığı",
+    "desc": "SIEM ve izleme panellerinde yalnızca son 15 dakika, son 24 saat veya belirli iki tarih arasındaki logları göstermek için seçilen aralıktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Live Tail",
+    "tr": "Canlı Log Akışı",
+    "desc": "Yeni oluşan log satırlarını sayfayı yenilemeye gerek kalmadan gerçek zamanlı olarak ekranın altına akıtan izleme modudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Auto-Refresh",
+    "tr": "Otomatik Yenileme",
+    "desc": "SOC gösterge panellerinin ve alarm listelerinin belirlenen saniye aralıklarıyla kendi kendine güncellenmesini sağlayan ayardır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Raw View",
+    "tr": "Ham Görünüm",
+    "desc": "Bir HTTP isteğini, e-postayı veya log kaydını biçimlendirme ve renklendirme olmadan tam orijinal metin haliyle gösteren sekmedir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Pretty Print",
+    "tr": "Düzenli / Okunaklı Biçimlendirme",
+    "desc": "Tek satıra sıkıştırılmış JSON, XML veya JavaScript kodunu girintilerle kolay okunur hale getiren Burp/VS Code özelliğidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Hex View",
+    "tr": "Onaltılık (Hex) Görünüm",
+    "desc": "Wireshark veya Burp Suite'te bir paketin ya da ikili dosyanın içeriğini bayt bayt onaltılık (hexadecimal) kodlar halinde gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Tree View",
+    "tr": "Ağaç Görünümü",
+    "desc": "Dizinleri, Active Directory birimlerini veya web sitesi klasör yapısını iç içe açılıp kapanabilen hiyerarşik dallar halinde sunar.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Timeline View",
+    "tr": "Zaman Çizelgesi Görünümü",
+    "desc": "Bir siber saldırının başlangıcından sonuna kadar gerçekleşen olayları kronolojik sırayla görselleştiren analiz ekranıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Diff View",
+    "tr": "Fark Görünümü",
+    "desc": "İki sürüm veya yapılandırma dosyası arasındaki eklenen ve çıkarılan satırları renkli olarak karşılaştıran ekrandır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Context Menu",
+    "tr": "Sağ Tık Menüsü (Bağlam Menüsü)",
+    "desc": "Wireshark paketine veya Burp isteğine sağ tıkladığınızda o öğeye özel hızlı eylemleri (örn. Send to Repeater) sunan menüdür.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Active",
+    "tr": "Aktif / Etkin",
+    "desc": "Bir servisin, VPN tünelinin, güvenlik kuralının veya kullanıcı oturumunun şu anda çalışır ve geçerli durumda olduğunu gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Inactive",
+    "tr": "Pasif / Etkin Değil",
+    "desc": "Sistemde tanımlı olan bir hesabın, kuralın veya servisin şu anda çalışmadığını ya da kullanılmadığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Running",
+    "tr": "Çalışıyor",
+    "desc": "Bir sistem servisinin, konteynerin veya zafiyet taramasının halihazırda işlem yürütmekte olduğunu gösteren durum etiketidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Stopped",
+    "tr": "Durduruldu",
+    "desc": "Bir servisin, sanal makinenin veya paket yakalama işleminin durduğunu ve şu anda çalışmadığını ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Paused",
+    "tr": "Duraklatıldı",
+    "desc": "Devam eden bir taramanın, log akışının veya sanal makinenin daha sonra devam ettirilmek üzere geçici olarak bekletildiğini gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Pending",
+    "tr": "Beklemede",
+    "desc": "Bir güvenlik politikası değişikliğinin, onay isteğinin veya yama kurulumunun henüz tamamlanmadığını ve işlem beklediğini belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Queued",
+    "tr": "Sırada / Kuyrukta",
+    "desc": "Başlatılan bir tarama veya rapor işinin sistem kaynakları uygun olunca çalışmak üzere bekleme sırasına alındığını gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Processing",
+    "tr": "İşleniyor",
+    "desc": "Yüklenen bir dosyanın, log paketinin veya SIEM sorgusunun sistem tarafından şu anda analiz edilmekte olduğunu bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Completed",
+    "tr": "Tamamlandı",
+    "desc": "Bir tarama, yedekleme veya otomasyon görevinin baştan sona bitirildiğini gösteren durum etiketidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Succeeded",
+    "tr": "Başarılı Oldu",
+    "desc": "Kimlik doğrulama, komut yürütme veya dağıtım işleminin herhangi bir hata olmadan olumlu sonuçlandığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Failed",
+    "tr": "Başarısız Oldu",
+    "desc": "Giriş denemesi, yedekleme veya servis başlatma işleminin bir hata nedeniyle gerçekleşemediğini gösteren uyarı durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Aborted",
+    "tr": "Yarıda Kesildi",
+    "desc": "Bir işlemin kritik bir hata veya kullanıcı müdahalesi nedeniyle tamamlanamadan aniden sonlandırıldığını gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Cancelled",
+    "tr": "İptal Edildi",
+    "desc": "Planlanmış veya devam eden bir görevin kullanıcı ya da yönetici tarafından isteğe bağlı olarak iptal edildiğini belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Timed Out",
+    "tr": "Zaman Aşımına Uğradı",
+    "desc": "Hedef sunucudan belirlenen süre içinde yanıt alınamadığı için bağlantının veya sorgunun kesildiğini bildiren hata durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Skipped",
+    "tr": "Atlandı",
+    "desc": "Bir tarama veya betik çalışırken koşula uymadığı ya da çevrimdışı olduğu için belirli bir hedefin işlenmeden geçildiğini gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Ignored",
+    "tr": "Göz Ardı Edildi",
+    "desc": "Bir uyarının, kural istisnasının veya dosya değişikliğinin tanımlı ayarlar gereği dikkate alınmadığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Blocked",
+    "tr": "Engellendi",
+    "desc": "Ağ bağlantısının, zararlı dosyanın veya web isteğinin firewall, WAF ya da EDR tarafından durdurulduğunu gösteren log sonucudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Allowed",
+    "tr": "İzin Verildi",
+    "desc": "Gelen veya giden trafiğin güvenlik politikasına uygun bulunarak geçişine onay verildiğini gösteren firewall log alanıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Denied",
+    "tr": "Reddedildi / Erişim Engellendi",
+    "desc": "Kullanıcının veya trafiğin yetki eksikliği ya da yasak kuralı nedeniyle erişiminin reddedildiğini bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Dropped",
+    "tr": "Düşürüldü",
+    "desc": "Ağ paketinin güvenlik duvarı tarafından yanıt dönülmeden atıldığını veya ağ yoğunluğu nedeniyle kaybolduğunu ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rejected",
+    "tr": "Reddedildi (Yanıtlı)",
+    "desc": "İsteğin veya paketin kabul edilmeyip karşı tarafa reddedilme mesajıyla geri çevrildiğini gösteren durum bilgisidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Accepted",
+    "tr": "Kabul Edildi",
+    "desc": "Bağlantı isteğinin, SSL sertifikasının veya güvenlik duvarından geçen paketin onaylanarak işleme alındığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Approved",
+    "tr": "Onaylandı",
+    "desc": "Değişiklik talebinin, yazılım kurulumunun veya yeni cihaz erişiminin yönetici tarafından resmi olarak onaylandığını gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Enabled",
+    "tr": "Etkinleştirildi / Açık",
+    "desc": "Bir güvenlik özelliğinin, kuralın veya kullanıcı hesabının şu anda açık ve kullanılabilir durumda olduğunu belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Disabled",
+    "tr": "Devre Dışı / Kapalı",
+    "desc": "Bir portun, servisin, kuralın veya hesabın kapatıldığını ve aktif olarak çalışmadığını gösteren durum etiketidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Online",
+    "tr": "Çevrimiçi",
+    "desc": "Bir uç noktanın, EDR ajanının veya sunucunun ağa bağlı olduğunu ve yönetim konsoluyla iletişim kurabildiğini gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Offline",
+    "tr": "Çevrimdışı",
+    "desc": "Cihazın kapalı olduğunu veya ağ bağlantısı kesildiği için yönetim sunucusuyla iletişim kuramadığını bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Reachable",
+    "tr": "Erişilebilir",
+    "desc": "Hedef IP adresinin veya sunucunun ağ üzerinden paketlere yanıt verebildiğini gösteren bağlantı testi sonucudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unreachable",
+    "tr": "Erişilemiyor",
+    "desc": "Yönlendirme hatası, kapalı cihaz veya güvenlik duvarı engeli yüzünden hedef ağa ya da sunucuya ulaşılamadığını bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Connected",
+    "tr": "Bağlı",
+    "desc": "VPN, SSH, veritabanı veya ağ arayüzü bağlantısının başarıyla kurulduğunu ve veri aktarımına hazır olduğunu gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Disconnected",
+    "tr": "Bağlantı Kesildi",
+    "desc": "Daha önce kurulu olan bir oturumun, ağ kablosunun veya VPN bağlantısının koptuğunu gösteren durum mesajıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Established",
+    "tr": "Kurulu (Aktif TCP Bağlantısı)",
+    "desc": "Netstat veya ss çıktısında iki cihaz arasında üçlü el sıkışmanın tamamlandığını ve aktif veri alışverişi yapıldığını gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Listening",
+    "tr": "Dinlemede",
+    "desc": "Netstat/ss çıktısında bir servisin belirli bir portta dışarıdan gelecek yeni bağlantıları beklediğini gösteren soket durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Closed",
+    "tr": "Kapalı",
+    "desc": "Nmap taramasında hedefin erişilebilir olduğunu ancak o portta dinleyen bir uygulama bulunmadığını gösteren port durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Filtered",
+    "tr": "Filtrelenmiş",
+    "desc": "Nmap çıktısında bir güvenlik duvarının paketleri engellediği için portun açık mı kapalı mı olduğunun anlaşılamadığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Open|Filtered",
+    "tr": "Açık veya Filtrelenmiş",
+    "desc": "Nmap UDP veya gizli taramalarda hedef porttan hiç yanıt gelmediğinde portun açık ya da firewall ile engelli olabileceğini gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Healthy",
+    "tr": "Sağlıklı",
+    "desc": "Bulut yük dengeleyicisi, konteyner veya SIEM kümesinin tüm sağlık kontrollerinden sorunsuz geçtiğini gösteren durumdur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unhealthy",
+    "tr": "Sağlıksız / Arızalı",
+    "desc": "Bir servisin veya sunucunun sağlık testlerine yanıt veremediğini ve müdahale gerektirdiğini gösteren uyarı etiketidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Degraded",
+    "tr": "Performansı Düşük / Kısmen Sorunlu",
+    "desc": "Sistemin tamamen çökmediğini ancak disk arızası, yüksek gecikme veya yedek düğüm kaybı nedeniyle normalin altında çalıştığını bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Critical",
+    "tr": "Kritik",
+    "desc": "Acil müdahale gerektiren en yüksek önem derecesindeki güvenlik zafiyeti, saldırı alarmı veya sistem arızası seviyesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Warning",
+    "tr": "Uyarı",
+    "desc": "Sistemi hemen durdurmayan ancak ileride güvenlik veya performans sorununa yol açabilecek durumları bildiren log seviyesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Debug",
+    "tr": "Hata Ayıklama Seviyesi",
+    "desc": "Sorun giderme sırasında uygulamanın iç işleyişine dair en ayrıntılı teknik bilgileri üreten loglama modudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Fatal",
+    "tr": "Ölümcül / Durdurucu Hata",
+    "desc": "Uygulamanın veya servisin çalışmaya devam edemeyip tamamen kapanmasına neden olan en ağır hata log seviyesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Valid",
+    "tr": "Geçerli",
+    "desc": "Bir SSL sertifikasının, erişim belirtecinin, kural sözdiziminin veya kullanıcı girdisinin kurallara uygun ve aktif olduğunu gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Invalid",
+    "tr": "Geçersiz",
+    "desc": "Hatalı biçimlendirilmiş bir parametre, yanlış kimlik bilgisi veya doğrulanamayan bir sertifika için dönen hata durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Expired",
+    "tr": "Süresi Dolmuş",
+    "desc": "Geçerlilik tarihi geçmiş bir sertifika, parola, lisans veya oturum anahtarının artık kullanılamayacağını bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Revoked",
+    "tr": "İptal Edilmiş",
+    "desc": "Süresi dolmadan önce güvenlik gerekçesiyle geçersiz kılınmış bir dijital sertifika veya erişim anahtarının durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Trusted",
+    "tr": "Güvenilen",
+    "desc": "Sistemin veya tarayıcının güvenli olarak tanıdığı sertifika otoritesi, iç ağ bölgesi ya da doğrulanmış yazılım yayıncısıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Untrusted",
+    "tr": "Güvenilmeyen",
+    "desc": "Kendi kendine imzalanmış sertifika, bilinmeyen kaynak veya dış internet bölgesi gibi doğrulama gerektiren riskli kaynaktır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Verified",
+    "tr": "Doğrulanmış",
+    "desc": "Dijital imzası, alan adı sahipliği veya dosya bütünlüğü başarıyla kontrol edilip onaylanmış öğeyi ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unverified",
+    "tr": "Doğrulanmamış",
+    "desc": "Kaynağı veya imzası henüz teyit edilmediği için temkinli yaklaşılması gereken dosya, yayıncı ya da e-posta durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Signed",
+    "tr": "İmzalı",
+    "desc": "Çalıştırılabilir bir dosyanın, sürücünün veya e-postanın geçerli bir dijital imza taşıdığını gösteren güvenlik özelliğidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Unsigned",
+    "tr": "İmzasız",
+    "desc": "Dijital imzası bulunmayan ve EDR/Windows tarafından sıklıkla şüpheli olarak işaretlenen çalıştırılabilir dosya veya betiktir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Encrypted",
+    "tr": "Şifrelenmiş",
+    "desc": "Disk bölümünün, ağ trafiğinin veya dosyanın şifreleme ile korunduğunu ve düz metin olarak okunamayacağını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Corrupted",
+    "tr": "Bozulmuş / Hasarlı",
+    "desc": "Eksik indirme, disk hatası veya saldırı nedeniyle yapısı bozulduğu için açılamayan ya da doğrulanamayan dosya ve veritabanı durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Truncated",
+    "tr": "Kırpılmış / Eksik Kesilmiş",
+    "desc": "Bir log mesajının, DNS yanıtının veya ağ paketinin boyut sınırına takıldığı için son kısmının kesildiğini gösterir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Read-Only",
+    "tr": "Salt Okunur",
+    "desc": "Bir dosyanın, diskin veya konsol hesabının yalnızca görüntülenebildiğini ancak üzerinde değişiklik yapılamadığını belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Executable",
+    "tr": "Çalıştırılabilir",
+    "desc": "İşletim sistemi tarafından program olarak yürütülebilen dosya iznini (`+x`) veya `.exe`/ELF dosya türünü ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Hidden",
+    "tr": "Gizli",
+    "desc": "Dosya yöneticisinde varsayılan olarak görünmeyen (Linux'ta `.` ile başlayan) dosya, klasör veya gizli ağ paylaşımı durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Locked",
+    "tr": "Kilitli",
+    "desc": "Çok sayıda hatalı parola denemesi sonucu kilitlenmiş kullanıcı hesabını veya başka bir süreç tarafından kullanılan dosyayı belirtir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 1,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Idle",
+    "tr": "Boşta / Hareketsiz",
+    "desc": "Bir kullanıcı oturumunun, CPU'nun veya ağ bağlantısının belirli süredir herhangi bir etkinlik göstermediğini ifade eder.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Overloaded",
+    "tr": "Aşırı Yüklü",
+    "desc": "Bir sunucunun, SIEM indeksleyicisinin veya güvenlik duvarının kapasitesinin üzerinde trafik ya da işlem yükü aldığını bildirir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Throttled",
+    "tr": "Hızı Kısıtlanmış",
+    "desc": "Aşırı kaynak tüketimini önlemek için bir uygulamanın, kullanıcının veya API bağlantısının bant genişliği/hızının sistemce düşürülmesidir.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 3,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Rate-Limited",
+    "tr": "İstek Sınırına Takılmış",
+    "desc": "Kısa sürede çok fazla istek gönderildiği için WAF veya API tarafından geçici olarak engellenen (HTTP 429) bağlantı durumudur.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  },
+  {
+    "term": "Out of Sync",
+    "tr": "Eşitlenmemiş / Senkron Dışı",
+    "desc": "Yedekli güvenlik duvarı düğümleri, saat ayarları veya yapılandırma kopyaları arasında tutarsızlık oluştuğunu gösteren uyarıdır.",
+    "unit": "uygulama-arayuz-fiiller",
+    "level": 2,
+    "source": "SiberLingo Uygulama İngilizcesi"
+  }
+]

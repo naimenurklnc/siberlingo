@@ -1,0 +1,522 @@
+[
+  {
+    "term": "iptables",
+    "tr": "Linux Paket Filtreleme Aracı",
+    "desc": "Linux çekirdeğindeki Netfilter altyapısını kullanarak gelen, giden ve yönlendirilen ağ paketlerini zincir ve tablo kurallarıyla denetleyen klasik güvenlik duvarı aracıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "nftables",
+    "tr": "Modern Linux Güvenlik Duvarı Altyapısı",
+    "desc": "iptables, ip6tables ve arptables araçlarının yerini alan, daha sade sözdizimi ve yüksek performansla paket filtreleme ile NAT kuralları yöneten yeni nesil Linux çerçevesidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "UFW (Uncomplicated Firewall)",
+    "tr": "Basitleştirilmiş Linux Güvenlik Duvarı",
+    "desc": "Özellikle Ubuntu ve Debian sistemlerde karmaşık iptables veya nftables kurallarını anlaşılır komutlarla hızlıca yapılandırmayı sağlayan kullanıcı dostu arayüzdür.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Fail2ban",
+    "tr": "Otomatik IP Engelleme Servisi",
+    "desc": "SSH ve web sunucusu günlüklerini izleyerek kısa sürede çok sayıda başarısız giriş denemesi yapan IP adreslerini güvenlik duvarı kurallarıyla geçici olarak engelleyen araçtır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Auditd",
+    "tr": "Linux Güvenlik Denetim Servisi",
+    "desc": "Linux sistemlerde dosya erişimleri, sistem çağrıları, kullanıcı yetki değişiklikleri ve kritik komut yürütmelerini ayrıntılı biçimde kaydeden çekirdek destekli denetim servisidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Journalctl",
+    "tr": "Systemd Günlük Sorgulama Aracı",
+    "desc": "systemd-journald tarafından toplanan çekirdek, servis ve sistem günlüklerini tarih, birim veya öncelik filtresiyle incelemeye yarayan komut satırı aracıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Sysctl",
+    "tr": "Çekirdek Parametre Yönetim Aracı",
+    "desc": "IP yönlendirme, SYN çerezleri ve ASLR gibi Linux çekirdek güvenlik ve ağ parametrelerini çalışma zamanında görüntülemek veya değiştirmek için kullanılan komuttur.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "/etc/passwd",
+    "tr": "Linux Kullanıcı Hesap Dosyası",
+    "desc": "Sistemdeki tüm kullanıcı adlarını, UID/GID numaralarını, ev dizinlerini ve varsayılan kabuk bilgilerini tüm kullanıcıların okuyabileceği şekilde tutan metin dosyasıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "/etc/shadow",
+    "tr": "Gölge Parola Özet Dosyası",
+    "desc": "Linux kullanıcılarının tuzlanmış parola özetlerini ve parola geçerlilik politikalarını yalnızca root yetkisiyle okunabilecek biçimde saklayan kritik güvenlik dosyasıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "/etc/sudoers",
+    "tr": "Sudo Yetkilendirme Dosyası",
+    "desc": "Hangi kullanıcı veya grupların hangi komutları yönetici yetkisiyle çalıştırabileceğini belirleyen ve sözdizimi güvenliği için visudo ile düzenlenmesi gereken yapılandırma dosyasıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "SSH Key Authentication",
+    "tr": "SSH Anahtar Tabanlı Kimlik Doğrulama",
+    "desc": "Parola yerine açık ve özel kriptografik anahtar çifti kullanarak uzak Linux sunucularına kaba kuvvet saldırılarına dayanıklı güvenli oturum açma yöntemidir.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "SSH Hardening",
+    "tr": "SSH Servisi Sıkılaştırma",
+    "desc": "Root girişini kapatma, parola doğrulamasını devre dışı bırakma, izinli kullanıcıları sınırlama ve güçlü şifreleme algoritmaları seçerek SSH servisini güvenli hale getirme işlemidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "SUID / SGID / Sticky Bit",
+    "tr": "Özel Linux Dosya İzin Bitleri",
+    "desc": "Çalıştırılabilir dosyaların dosya sahibi veya grup yetkisiyle yürütülmesini (SUID/SGID) ya da paylaşılan dizinlerde dosyaları yalnızca sahibinin silebilmesini (Sticky Bit) sağlayan özel izinlerdir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Umask",
+    "tr": "Varsayılan İzin Maskesi",
+    "desc": "Linux ortamında yeni oluşturulan dosya ve dizinlerin başlangıç erişim izinlerinden hangi yetkilerin çıkarılacağını belirleyen güvenlik ayarıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Chroot Jail",
+    "tr": "Kök Dizin Yalıtım Kafesi",
+    "desc": "Bir sürecin gördüğü kök dizini belirli bir klasörle sınırlandırarak dosya sisteminin geri kalanına erişmesini kısıtlayan temel Linux yalıtım mekanizmasıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Cgroups (Control Groups)",
+    "tr": "Linux Kaynak Kontrol Grupları",
+    "desc": "Süreç gruplarının ve konteynerlerin CPU, bellek, disk G/Ç ve ağ bant genişliği tüketimini sınırlandıran ve izleyen Linux çekirdek özelliğidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Linux Capabilities",
+    "tr": "Parçalı Root Yetkileri",
+    "desc": "Tam root ayrıcalığını küçük ve belirli yetki birimlerine bölerek bir sürece yalnızca ihtiyaç duyduğu düşük port bağlama veya paket yakalama gibi sınırlı hakları verme mekanizmasıdır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Kernel Module (LKM)",
+    "tr": "Yüklenebilir Çekirdek Modülü",
+    "desc": "Sistemi yeniden başlatmadan Linux çekirdeğine sürücü veya özellik ekleyen, ancak kötüye kullanıldığında çekirdek seviyesi rootkit oluşturmak için de hedeflenen kod parçasıdır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "PAM (Pluggable Authentication Modules)",
+    "tr": "Takılabilir Kimlik Doğrulama Modülleri",
+    "desc": "Linux uygulamalarının parola karmaşıklığı, hesap kilitleme, LDAP ve MFA gibi kimlik doğrulama kurallarını merkezi ve modüler biçimde uygulamasını sağlayan altyapıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Netstat / ss",
+    "tr": "Ağ Bağlantısı ve Soket İzleme Araçları",
+    "desc": "Sistemde dinlenen portları, aktif TCP/UDP bağlantılarını ve bunlara sahip süreçleri hızlıca listeleyerek şüpheli arka kapı veya dinleyicileri tespit eden araçlardır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Tcpdump",
+    "tr": "Komut Satırı Paket Yakalayıcı",
+    "desc": "Linux ağ arayüzlerinden geçen paketleri gerçek zamanlı filtreleyip incelemeye veya Wireshark analizine uygun PCAP dosyasına kaydetmeye yarayan araçtır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Lsof",
+    "tr": "Açık Dosya ve Soket Listeleme Aracı",
+    "desc": "Çalışan süreçlerin hangi dosyaları, kütüphaneleri ve ağ soketlerini açık tuttuğunu göstererek olay müdahalesinde silinmiş ama bellekte çalışan zararlıları yakalamaya yardımcı olan araçtır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Strace",
+    "tr": "Sistem Çağrısı İzleme Aracı",
+    "desc": "Bir Linux sürecinin çekirdeğe yaptığı dosya açma, ağ bağlantısı ve bellek ayırma gibi sistem çağrılarını canlı izleyerek hata ayıklama ve zararlı analizi sağlayan araçtır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Top / Htop",
+    "tr": "Canlı Süreç ve Kaynak İzleyicisi",
+    "desc": "Linux sunucuda çalışan süreçlerin CPU ve bellek tüketimini anlık göstererek kripto madenciliği veya anormal kaynak kullanımı yapan işlemleri fark etmeyi sağlayan araçlardır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Package Manager (apt / yum)",
+    "tr": "Linux Paket Yöneticisi",
+    "desc": "Yazılımların resmi depolardan dijital imza doğrulamasıyla kurulmasını, güncellenmesini ve güvenlik yamalarının merkezi biçimde uygulanmasını sağlayan araçlardır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Logrotate",
+    "tr": "Günlük Döndürme Aracı",
+    "desc": "Büyüyen sistem ve uygulama günlüklerini belirli periyotlarla arşivleyip sıkıştırarak diskin dolmasını ve güvenlik kayıtlarının kesintiye uğramasını önleyen servistir.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Rsync",
+    "tr": "Artımlı Dosya Eşitleme Aracı",
+    "desc": "Yalnızca değişen dosya bloklarını SSH üzerinden güvenli ve hızlı biçimde aktararak yedekleme ve sunucular arası senkronizasyon sağlayan Linux aracıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Tar / Gzip",
+    "tr": "Arşivleme ve Sıkıştırma Araçları",
+    "desc": "Birden fazla dosya ve dizini izin bilgileriyle birlikte tek arşivde toplayan (tar) ve depolama ya da aktarım için sıkıştıran (gzip) temel Linux araçlarıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "File Permissions (rwx)",
+    "tr": "Okuma, Yazma ve Çalıştırma İzinleri",
+    "desc": "Linux dosya sisteminde dosya sahibi, grup ve diğer kullanıcılar için okuma (r), yazma (w) ve çalıştırma (x) haklarını belirleyen temel erişim denetimi modelidir.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Linux Namespaces",
+    "tr": "Linux Çekirdek Ad Alanları",
+    "desc": "Süreç kimlikleri, ağ arayüzleri, dosya bağlama noktaları ve kullanıcı kimliklerini birbirinden yalıtarak konteyner teknolojisinin temelini oluşturan çekirdek özelliğidir.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Rootkit Hunter (rkhunter)",
+    "tr": "Linux Rootkit Tarama Aracı",
+    "desc": "Sistem ikili dosyalarındaki beklenmedik değişiklikleri, gizli dosyaları ve bilinen rootkit imzalarını tarayarak bütünlük ihlallerini raporlayan güvenlik aracıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "SSH Tunneling (Port Forwarding)",
+    "tr": "SSH Tüneli ve Port Yönlendirme",
+    "desc": "Şifreli bir SSH bağlantısı içinden yerel veya uzak ağ portlarını güvenli biçimde aktararak iç servislere erişim veya trafik gizleme sağlayan tekniktir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Lynis",
+    "tr": "Linux Güvenlik Denetim Aracı",
+    "desc": "Linux sistemlerin çekirdek, SSH, dosya izinleri ve servis yapılandırmalarını tarayarak sıkılaştırma skoru ve iyileştirme önerileri sunan açık kaynak denetim aracıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Container Escape",
+    "tr": "Konteynerden Kaçış Saldırısı",
+    "desc": "Yanlış yapılandırılmış yetkiler, hassas bağlama noktaları veya çekirdek açıkları kullanılarak yalıtılmış konteyner sınırını aşıp ana makineye (host) erişme saldırısıdır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Privileged Container",
+    "tr": "Ayrıcalıklı Konteyner",
+    "desc": "Ana makinedeki neredeyse tüm Linux yetkilerine ve donanım aygıtlarına erişimle çalıştırılan, ele geçirildiğinde doğrudan host kontrolüne yol açabilen yüksek riskli konteynerdir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Image Scanning",
+    "tr": "Konteyner İmajı Zafiyet Taraması",
+    "desc": "Konteyner imajlarını üretime almadan önce içindeki işletim sistemi paketleri, kütüphaneler ve gömülü sırlar açısından bilinen CVE açıklarına karşı tarama sürecidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "SBOM (Software Bill of Materials)",
+    "tr": "Yazılım Bileşen Listesi",
+    "desc": "Bir uygulama veya konteyner imajında yer alan tüm açık kaynak kütüphane, sürüm ve bağımlılıkların tedarik zinciri güvenliği için çıkarılan makine okunabilir envanteridir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Kubernetes RBAC",
+    "tr": "Kubernetes Rol Tabanlı Erişim Denetimi",
+    "desc": "Kubernetes kümesinde kullanıcıların ve servis hesaplarının hangi API kaynakları üzerinde hangi işlemleri yapabileceğini Role ve RoleBinding nesneleriyle sınırlayan yetkilendirme sistemidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Network Policy (Kubernetes)",
+    "tr": "Kubernetes Ağ Politikası",
+    "desc": "Küme içindeki Pod'ların birbirleriyle ve dış ağlarla hangi port ve etiket kurallarına göre haberleşebileceğini belirleyerek mikro segmentasyon sağlayan ağ güvenlik kuralıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Pod Security Standards",
+    "tr": "Pod Güvenlik Standartları",
+    "desc": "Kubernetes ortamında konteynerlerin root olarak çalışmasını veya ayrıcalık yükseltmesini önlemek için Privileged, Baseline ve Restricted düzeylerini tanımlayan güvenlik kılavuzudur.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "CloudTrail",
+    "tr": "Bulut API Denetim Günlüğü",
+    "desc": "AWS hesabında konsol, CLI veya SDK üzerinden yapılan tüm API çağrılarını kim, ne zaman ve hangi IP'den yaptı bilgileriyle kaydeden temel izleme servisidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "AWS IAM Role",
+    "tr": "Geçici Bulut Yetki Rolü",
+    "desc": "Kalıcı erişim anahtarı saklamadan bulut servislerine, EC2 sunucularına veya kullanıcılara kısa ömürlü geçici kimlik bilgileriyle yetki devreden güvenlik nesnesidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "S3 Bucket Misconfiguration",
+    "tr": "Nesne Depolama Yanlış Yapılandırması",
+    "desc": "Bulut depolama kovalarının yanlışlıkla herkese açık okuma veya yazma izniyle bırakılması sonucu hassas verilerin sızmasına neden olan yaygın bulut güvenlik hatasıdır.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Security Group",
+    "tr": "Bulut Güvenlik Grubu",
+    "desc": "Buluttaki sanal sunucu veya servislerin önünde durum bilgili (stateful) sanal güvenlik duvarı gibi çalışarak izin verilen gelen ve giden port trafiğini denetleyen kural kümesidir.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "NACL (Network ACL)",
+    "tr": "Alt Ağ Erişim Kontrol Listesi",
+    "desc": "VPC içindeki alt ağ sınırında çalışan, durum bilgisiz (stateless) izin ver ve engelle kurallarıyla gelen ve giden trafiği sırayla filtreleyen ağ güvenlik katmanıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "KMS (Key Management Service)",
+    "tr": "Bulut Anahtar Yönetim Servisi",
+    "desc": "Buluttaki disk, veritabanı ve nesne depolama verilerini şifrelemek için kullanılan kriptografik anahtarların güvenli üretimi, döndürülmesi ve erişim denetimini yöneten servistir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Secrets Manager",
+    "tr": "Merkezi Sır Yönetim Servisi",
+    "desc": "Veritabanı parolaları, API anahtarları ve sertifikaları kaynak koddan uzak tutarak şifreli biçimde saklayan ve otomatik döndüren bulut güvenlik servisidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "CSPM (Cloud Security Posture Management)",
+    "tr": "Bulut Güvenlik Duruşu Yönetimi",
+    "desc": "Çoklu bulut ortamlarındaki yanlış yapılandırmaları, açık depolama kovalarını ve uyumluluk ihlallerini sürekli tarayıp raporlayan güvenlik platformudur.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "CWPP (Cloud Workload Protection Platform)",
+    "tr": "Bulut İş Yükü Koruma Platformu",
+    "desc": "Sanal makineler, konteynerler ve sunucusuz işlevler üzerinde çalışma zamanı tehdit tespiti, zafiyet yönetimi ve davranış koruması sağlayan güvenlik çözümüdür.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "CNAPP (Cloud-Native Application Protection Platform)",
+    "tr": "Bulut Yerel Uygulama Koruma Platformu",
+    "desc": "CSPM, CWPP, IaC taraması ve kimlik yetki analizini tek çatı altında birleştirerek uygulamayı geliştirmeden çalışma zamanına kadar koruyan bütüncül bulut güvenlik platformudur.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Shared Responsibility Model",
+    "tr": "Paylaşımlı Sorumluluk Modeli",
+    "desc": "Bulut sağlayıcısının fiziksel altyapı ve bulutun güvenliğinden, müşterinin ise bulut içindeki veri, kimlik ve yapılandırma güvenliğinden sorumlu olduğunu tanımlayan çerçevedir.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Metadata Service (IMDS)",
+    "tr": "Bulut Örnek Üstveri Servisi",
+    "desc": "Bulut sunucularının 169.254.169.254 adresinden kendi yapılandırma ve geçici IAM rol bilgilerini aldığı, SSRF açıklarıyla istismar edilebildiği için IMDSv2 ile korunması gereken servistir.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Cloud-Native Security",
+    "tr": "Bulut Yerel Güvenlik Yaklaşımı",
+    "desc": "Mikroservisler, konteynerler ve dinamik bulut altyapılarına özgü olarak kod aşamasından itibaren otomatikleştirilmiş ve kimlik merkezli güvenlik kontrolleri uygulama disiplinidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "DevSecOps",
+    "tr": "Güvenlik Odaklı Geliştirme ve Operasyon",
+    "desc": "Statik kod analizi, bağımlılık taraması ve altyapı güvenlik kontrollerini CI/CD hattına entegre ederek güvenliği yazılım yaşam döngüsünün her adımına yayan kültürdür.",
+    "unit": "linux-bulut",
+    "level": 1,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Infrastructure Drift",
+    "tr": "Altyapı Yapılandırma Sapması",
+    "desc": "Bulut konsolundan yapılan manuel müdahaleler nedeniyle canlı bulut kaynaklarının Terraform gibi kodla tanımlanmış güvenli durumdan zamanla uzaklaşmasıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Immutable Infrastructure",
+    "tr": "Değiştirilemez Altyapı",
+    "desc": "Çalışan sunucu veya konteynerlerde yerinde değişiklik yapmak yerine güncelleme gerektiğinde sıfırdan yeni ve doğrulanmış imajlarla değişim yaparak kalıcılık riskini azaltan yaklaşımdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Bastion Subnet",
+    "tr": "Yönetim Geçiş Alt Ağı",
+    "desc": "Özel alt ağlardaki veritabanı ve uygulama sunucularına doğrudan internet erişimi açmadan yalnızca denetimli sıçrama sunucusu üzerinden güvenli yönetim bağlantısı sağlayan ağ bölümüdür.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "WAF Cloud Rules",
+    "tr": "Yönetilen Bulut WAF Kuralları",
+    "desc": "Bulut sağlayıcısı tarafından sürekli güncellenen ve SQL enjeksiyonu, XSS, bot trafiği gibi bilinen web saldırılarını uç noktada otomatik engelleyen hazır kural setleridir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Trivy",
+    "tr": "Açık Kaynak Bulut ve İmaj Tarayıcısı",
+    "desc": "Konteyner imajları, dosya sistemleri, Git depoları ve Kubernetes yapılandırmalarındaki güvenlik açıkları ile yanlış ayarları hızlıca tespit eden tarama aracıdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Falco",
+    "tr": "Çalışma Zamanı Konteyner Tehdit İzleyici",
+    "desc": "Linux çekirdeği ve eBPF üzerinden konteynerlerdeki şüpheli kabuk açma, hassas dosya okuma ve beklenmedik ağ davranışlarını anlık alarm üreterek yakalayan CNCF aracıdır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Seccomp",
+    "tr": "Güvenli Bilgi İşlem Modu",
+    "desc": "Bir Linux sürecinin veya konteynerin çekirdeğe yapabileceği sistem çağrılarını izinli listeyle sınırlandırarak çekirdek istismarı riskini düşüren güvenlik mekanizmasıdır.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Distroless Image",
+    "tr": "Minimal Dağıtımsız Konteyner İmajı",
+    "desc": "İçinde paket yöneticisi, kabuk (sh/bash) ve gereksiz işletim sistemi araçları barındırmayan, yalnızca uygulamayı ve çalışma bağımlılıklarını içeren dar saldırı yüzeyli imajdır.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Admission Controller",
+    "tr": "Kubernetes Kabul Denetleyicisi",
+    "desc": "Kubernetes API sunucusuna gelen istekleri veritabanına yazılmadan önce denetleyip güvenlik politikalarına aykırı Pod veya kaynak dağıtımlarını engelleyen bileşendir.",
+    "unit": "linux-bulut",
+    "level": 3,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "Cloud SIEM",
+    "tr": "Bulut Tabanlı Olay ve Günlük Yönetimi",
+    "desc": "Bulut servisleri, kimlik sağlayıcıları ve uç noktalardan gelen büyük ölçekli güvenlik günlüklerini bulut ortamında toplayıp korelasyon kurallarıyla tehdit tespiti yapan platformdur.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  },
+  {
+    "term": "IAM Policy Least Privilege",
+    "tr": "Bulut Kimlik Politikasında En Az Yetki",
+    "desc": "Bulut kullanıcı ve rollerine joker karakterli (*) geniş yetkiler yerine yalnızca görevlerini yerine getirmek için gereken spesifik kaynak ve işlem izinlerini tanımlama prensibidir.",
+    "unit": "linux-bulut",
+    "level": 2,
+    "source": "SiberLingo Linux & Bulut"
+  }
+]

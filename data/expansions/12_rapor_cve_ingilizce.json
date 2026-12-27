@@ -1,0 +1,2082 @@
+[
+  {
+    "term": "Executive Summary",
+    "tr": "Yönetici Özeti",
+    "desc": "Pentest veya olay müdahale raporlarının başında, teknik olmayan yöneticilere temel riskleri ve öncelikli aksiyonları özetleyen bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Technical Summary",
+    "tr": "Teknik Özet",
+    "desc": "Raporun başında güvenlik mühendisleri için zafiyet dağılımını, test kapsamını ve öne çıkan teknik bulguları özetleyen bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Scope of Assessment",
+    "tr": "Değerlendirme Kapsamı",
+    "desc": "Sızma testi raporunda hangi IP aralıklarının, alan adlarının ve uygulamaların test edilmesine izin verildiğini tanımlayan bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Out of Scope",
+    "tr": "Kapsam Dışı",
+    "desc": "Test veya inceleme sözleşmesine dahil edilmeyen, bu nedenle güvenlik raporunda değerlendirilmeyen sistem ve varlıkları belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Methodology",
+    "tr": "Metodoloji / Yöntem",
+    "desc": "Pentest raporunda testin OWASP, PTES veya NIST gibi hangi standart ve adımlar izlenerek yapıldığını açıklayan bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Engagement Timeline",
+    "tr": "Çalışma Takvimi",
+    "desc": "Güvenlik değerlendirmesinin başlangıç, aktif test, raporlama ve yeniden test tarihlerini gösteren zaman çizelgesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Affected Assets",
+    "tr": "Etkilenen Varlıklar",
+    "desc": "Bir zafiyet bulgusunda veya SOC biletinde sorunun tespit edildiği sunucu, URL, uç nokta veya hesapların listesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Asset Inventory",
+    "tr": "Varlık Envanteri",
+    "desc": "Tarama ve değerlendirme raporlarında kurumun tespit edilen tüm cihaz, servis ve uygulamalarının kayıtlı listesini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Vulnerability Summary",
+    "tr": "Zafiyet Özeti",
+    "desc": "Nessus, Qualys veya pentest raporlarında tüm bulguların önem derecesine göre sayısını ve kısa başlıklarını sunan özet tablodur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Risk Rating",
+    "tr": "Risk Derecelendirmesi",
+    "desc": "Bir bulgunun gerçekleşme olasılığı ile iş etkisinin birleştirilerek Kritik, Yüksek, Orta veya Düşük olarak sınıflandırılmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Risk Score",
+    "tr": "Risk Puanı",
+    "desc": "Zafiyet tarama araçlarının veya CVE kayıtlarının bir açığın ciddiyetini CVSS gibi sayısal bir değerle ifade etmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Severity Level",
+    "tr": "Önem / Ciddiyet Seviyesi",
+    "desc": "Raporlarda ve SIEM alarmlarında bir zafiyetin veya olayın aciliyetini gösteren derecelendirme etiketidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Informational Finding",
+    "tr": "Bilgilendirme Bulgusu",
+    "desc": "Doğrudan istismar edilebilir bir risk oluşturmayan ancak sıkılaştırma veya iyi uygulama amacıyla rapora eklenen gözlemdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Low Severity",
+    "tr": "Düşük Önem Seviyesi",
+    "desc": "İstismar edilmesi zor veya sisteme etkisi sınırlı olan, acil müdahale gerektirmeyen zafiyet kategorisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Medium Severity",
+    "tr": "Orta Önem Seviyesi",
+    "desc": "Belirli koşullar altında istismar edilebilen ve planlı bakım penceresinde giderilmesi önerilen bulgu seviyesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Critical Finding",
+    "tr": "Kritik Bulgu",
+    "desc": "Kimlik doğrulamasız sistem ele geçirme gibi yüksek risk taşıyan ve raporda acil müdahale gerektiren en üst seviye bulgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Proof of Exploitation",
+    "tr": "İstismar Kanıtı",
+    "desc": "Pentest raporunda zafiyetin teorik olmadığını, başarıyla sömürüldüğünü gösteren ekran görüntüsü veya komut çıktısıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Steps to Reproduce",
+    "tr": "Yeniden Üretme Adımları",
+    "desc": "Geliştiricinin veya analistin rapordaki zafiyeti kendi ortamında birebir doğrulayabilmesi için yazılan adım adım talimatlardır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Observed Behavior",
+    "tr": "Gözlemlenen Davranış",
+    "desc": "Bulgu açıklamalarında sistemin beklenmedik veya güvensiz şekilde fiilen nasıl tepki verdiğini anlatan ifadedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Expected Behavior",
+    "tr": "Beklenen Davranış",
+    "desc": "Zafiyet raporunda sistemin güvenlik gereksinimlerine göre normalde nasıl davranması gerektiğini tanımlayan bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Business Impact",
+    "tr": "İş Etkisi",
+    "desc": "Bir zafiyetin veya güvenlik olayının kuruma verebileceği mali kayıp, itibar zedelenmesi ve operasyonel kesinti analizidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Technical Impact",
+    "tr": "Teknik Etki",
+    "desc": "Bir açığın istismarı sonucu sistem düzeyinde yetki yükseltme, veri sızıntısı veya servis kesintisi gibi doğrudan sonuçları açıklar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Root Cause",
+    "tr": "Kök Neden",
+    "desc": "Olay sonrası veya zafiyet raporlarında sorunun yüzeydeki belirtisi yerine ortaya çıkmasına yol açan asıl temel hatayı belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Attack Scenario",
+    "tr": "Saldırı Senaryosu",
+    "desc": "Raporda bir saldırganın tespit edilen zafiyeti gerçek dünyada nasıl kullanarak hedefe ulaşabileceğini anlatan kurgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Exploitation Path",
+    "tr": "İstismar Yolu",
+    "desc": "Birden fazla zafiyetin veya yanlış yapılandırmanın zincirlenerek ilk erişimden hedef varlığa nasıl gidildiğini gösteren rotadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Remediation Guidance",
+    "tr": "İyileştirme / Giderme Rehberi",
+    "desc": "Pentest ve tarama raporlarında tespit edilen açığın kalıcı olarak nasıl kapatılacağını anlatan teknik çözüm önerileridir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Short-Term Mitigation",
+    "tr": "Kısa Vadeli Risk Azaltma",
+    "desc": "Kalıcı yama uygulanana kadar WAF kuralı veya erişim kısıtlaması gibi hızlıca devreye alınabilen geçici önlemdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Long-Term Remediation",
+    "tr": "Uzun Vadeli Kalıcı Çözüm",
+    "desc": "Kod değişikliği veya mimari güncelleme gibi zafiyetin kök nedenini tamamen ortadan kaldıran kalıcı iyileştirmedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Compensating Control",
+    "tr": "Telafi Edici Kontrol",
+    "desc": "Bir zafiyet doğrudan yamalanamadığında riski kabul edilebilir seviyeye indirmek için uygulanan alternatif güvenlik önlemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Workaround",
+    "tr": "Geçici Çözüm",
+    "desc": "Üretici bültenlerinde resmi yama yayınlanana kadar açığın istismar edilmesini engelleyen geçici yapılandırma adımıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Retest / Verification",
+    "tr": "Yeniden Test / Doğrulama",
+    "desc": "Raporlanan zafiyetler kapatıldıktan sonra düzeltmenin gerçekten işe yaradığını teyit etmek için yapılan kontrol testidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Sign-Off",
+    "tr": "Onay / Kapanış İmzası",
+    "desc": "Değerlendirme kapsamının, risk kabulünün veya olay kapanışının yetkili yönetici tarafından resmen onaylanmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Disclaimer",
+    "tr": "Sorumluluk Reddi Beyanı",
+    "desc": "Güvenlik raporunun yalnızca testin yapıldığı andaki durumu yansıttığını ve mutlak güvenlik garantisi vermediğini belirten metindir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Limitations",
+    "tr": "Kısıtlamalar",
+    "desc": "Test sırasında zaman darlığı, erişim eksikliği veya WAF engeli nedeniyle incelenemeyen alanları açıklayan rapor bölümüdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Caveats",
+    "tr": "Önemli Şerhler / Uyarılar",
+    "desc": "Rapordaki sonuçlar yorumlanırken göz önünde bulundurulması gereken özel koşulları ve istisnaları belirten notlardır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Appendix",
+    "tr": "Ekler Bölümü",
+    "desc": "Ham tarama çıktıları, uzun HTTP istekleri veya detaylı IP listeleri gibi destekleyici verilerin yer aldığı rapor sonu bölümüdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "References",
+    "tr": "Kaynaklar / Referanslar",
+    "desc": "Bulgu açıklamasının sonunda yer alan ilgili CVE, CWE, OWASP veya üretici dokümantasyonu bağlantılarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Compliance Mapping",
+    "tr": "Uyumluluk Eşleştirmesi",
+    "desc": "Tespit edilen güvenlik bulgularının ISO 27001, PCI-DSS veya KVKK gibi standart maddeleriyle ilişkilendirilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Gap Analysis",
+    "tr": "Boşluk Analizi",
+    "desc": "Kurumun mevcut güvenlik durumu ile hedeflenen standart veya politika gereksinimleri arasındaki eksiklikleri ortaya koyan rapordur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Security Advisory",
+    "tr": "Güvenlik Duyurusu / Bülteni",
+    "desc": "Yazılım üreticisinin veya CERT kurumunun yeni keşfedilen bir zafiyeti, etkilenen sürümleri ve çözümü açıkladığı resmi bildiridir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Security Bulletin",
+    "tr": "Güvenlik Bülteni",
+    "desc": "Üreticilerin periyodik veya acil olarak birden fazla CVE ve yama bilgisini topluca paylaştığı teknik yayındır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Vendor Patch",
+    "tr": "Üretici Yaması",
+    "desc": "Zafiyeti gidermek amacıyla doğrudan yazılım veya donanım sağlayıcısı tarafından yayınlanan resmi güvenlik güncellemesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Hotfix",
+    "tr": "Acil Yama",
+    "desc": "Normal güncelleme döngüsünü beklemeden kritik bir güvenlik açığını veya hatayı hemen kapatmak için çıkarılan küçük yamadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Rollup Update",
+    "tr": "Toplu Güncelleme Paketi",
+    "desc": "Önceki bireysel güvenlik yamalarını ve hata düzeltmelerini tek bir kurulum paketinde birleştiren üretici güncellemesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Affected Versions",
+    "tr": "Etkilenen Sürümler",
+    "desc": "CVE kaydında veya NVD sayfasında ilgili güvenlik açığını barındıran yazılım sürüm aralıklarını gösteren alandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Fixed Version",
+    "tr": "Düzeltilmiş Sürüm",
+    "desc": "Güvenlik duyurularında zafiyetin giderildiği ve kurumların yükseltme yapması gereken minimum yazılım sürümüdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Vulnerable Component",
+    "tr": "Zafiyetli Bileşen",
+    "desc": "Bir uygulama veya cihaz içinde güvenlik açığının doğrudan bulunduğu belirli kütüphane, modül veya servistir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Upstream Dependency",
+    "tr": "Üst Akış Bağımlılığı",
+    "desc": "Yazılımın temel aldığı ve bir CVE barındırdığında kendi ürününü de etkileyen harici açık kaynak kütüphane veya pakettir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Downstream Impact",
+    "tr": "Alt Akış Etkisi",
+    "desc": "Temel bir kütüphanede çıkan zafiyetin bu kütüphaneyi kullanan diğer uygulamalara ve müşterilere yansıyan etkisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Remote Attacker",
+    "tr": "Uzaktan Saldırgan",
+    "desc": "CVE açıklamalarında hedef sisteme fiziksel veya yerel erişimi olmadan ağ üzerinden saldırabilen tehdit aktörünü tanımlar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Local Attacker",
+    "tr": "Yerel Saldırgan",
+    "desc": "Bir zafiyeti istismar etmek için hedef makinede zaten oturum açmış veya kod çalıştırabiliyor olması gereken saldırgandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Unauthenticated Attacker",
+    "tr": "Kimlik Doğrulamasız Saldırgan",
+    "desc": "Hiçbir kullanıcı adı, parola veya oturum bilgisi olmadan zafiyeti tetikleyebilen yüksek riskli saldırgan profilidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Authenticated User",
+    "tr": "Kimliği Doğrulanmış Kullanıcı",
+    "desc": "CVE metinlerinde açığın sömürülmesi için sisteme geçerli bir hesapla giriş yapılmış olması gerektiğini belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Privileged User",
+    "tr": "Yetkili Kullanıcı",
+    "desc": "Zafiyeti tetiklemek için yönetici veya yüksek sistem haklarına sahip olması gereken kullanıcı düzeyini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Low-Privileged Account",
+    "tr": "Düşük Yetkili Hesap",
+    "desc": "Yetki yükseltme CVE'lerinde saldırganın başlangıçta sahip olduğu standart, kısıtlı kullanıcı hesabını tanımlar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Adjacent Network",
+    "tr": "Komşu / Yerel Ağ",
+    "desc": "CVSS saldırı vektöründe zafiyetin yalnızca aynı yerel ağ, Wi-Fi veya Bluetooth segmentinden istismar edilebileceğini gösterir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Physical Access",
+    "tr": "Fiziksel Erişim",
+    "desc": "CVSS metriğinde saldırganın açığı kullanabilmesi için hedef cihaza doğrudan dokunması veya USB takması gerektiğini belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "User Interaction Required",
+    "tr": "Kullanıcı Etkileşimi Gerekli",
+    "desc": "CVE puanlamasında saldırının gerçekleşmesi için kurbanın bir bağlantıya tıklaması veya dosya açması gerektiğini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Attack Complexity",
+    "tr": "Saldırı Karmaşıklığı",
+    "desc": "CVSS'te zafiyetin istismar edilmesi için özel koşullar, zamanlama veya ek hazırlık gerekip gerekmediğini ölçen metriktir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Scope Changed",
+    "tr": "Kapsam Değişikliği",
+    "desc": "CVSS'te zafiyetin bulunduğu bileşenin dışındaki başka bir güvenlik otoritesini veya kaynağı da etkileyebildiğini gösterir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Confidentiality Impact",
+    "tr": "Gizlilik Etkisi",
+    "desc": "CVSS metriğinde bir zafiyetin yetkisiz veri okuma veya bilgi sızıntısına yol açma derecesini belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Integrity Impact",
+    "tr": "Bütünlük Etkisi",
+    "desc": "CVSS metriğinde saldırganın sistemdeki veri, dosya veya yapılandırmaları yetkisiz şekilde değiştirebilme düzeyini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Availability Impact",
+    "tr": "Erişilebilirlik Etkisi",
+    "desc": "CVSS metriğinde açığın sistemin çökmesine, yavaşlamasına veya hizmet veremez hale gelmesine etkisini ölçer.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Arbitrary Code Execution",
+    "tr": "Rastgele Kod Çalıştırma",
+    "desc": "CVE bültenlerinde saldırganın hedef sistemde kendi seçtiği herhangi bir komutu veya programı yürütebilmesini tanımlar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Arbitrary File Read",
+    "tr": "Rastgele Dosya Okuma",
+    "desc": "Saldırganın sunucu üzerindeki yetkisiz yapılandırma dosyalarını veya parolaları okuyabilmesine yol açan zafiyet türüdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Arbitrary File Write",
+    "tr": "Rastgele Dosya Yazma",
+    "desc": "Saldırganın hedef sistemde istediği konuma zararlı dosya veya web shell yazabilmesine imkan veren kritik açıktır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Arbitrary File Deletion",
+    "tr": "Rastgele Dosya Silme",
+    "desc": "Saldırganın sunucudaki kritik sistem veya uygulama dosyalarını silerek servis kesintisine ya da güvenlik atlatmaya yol açmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Denial of Service Condition",
+    "tr": "Hizmet Reddi Durumu",
+    "desc": "CVE açıklamalarında belirli bir girdi veya paket gönderilerek servisin kilitlenmesi ya da çökmesi durumunu ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Information Disclosure",
+    "tr": "Bilgi İfşası",
+    "desc": "Hata mesajları, sürüm başlıkları veya bellek sızıntısı yoluyla sistem hakkında gizli bilgilerin dışarı sızması bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Credential Exposure",
+    "tr": "Kimlik Bilgisi İfşası",
+    "desc": "Parola, API anahtarı veya oturum belirteçlerinin loglarda, kodda ya da yanıt başlıklarında açıkça görünmesi bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Privilege Boundary",
+    "tr": "Yetki Sınırı",
+    "desc": "Farklı yetki düzeylerine sahip kullanıcılar veya süreçler arasındaki izolasyonu tanımlayan ve aşılması kritik sayılan sınırdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Sandbox Bypass",
+    "tr": "Korumalı Alan Atlama",
+    "desc": "Tarayıcı veya sanallaştırma içindeki kısıtlı ortamdan kaçarak ana işletim sistemine erişim sağlayan zafiyet sınıfıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Authentication Bypass",
+    "tr": "Kimlik Doğrulama Atlama",
+    "desc": "Saldırganın geçerli parola veya oturum bilgisi olmadan korunan bir sisteme giriş yapabilmesini anlatan kritik CVE ifadesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Authorization Bypass",
+    "tr": "Yetkilendirme Atlama",
+    "desc": "Sisteme giriş yapmış bir kullanıcının erişim hakkı olmayan başka hesap veya yönetici işlevlerine ulaşabilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Access Control Flaw",
+    "tr": "Erişim Kontrolü Kusuru",
+    "desc": "Uygulamanın kullanıcı rollerini ve nesne izinlerini doğru denetlememesi sonucu oluşan genel zafiyet kategorisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Improper Input Validation",
+    "tr": "Yetersiz Girdi Doğrulaması",
+    "desc": "CVE ve CWE kayıtlarında kullanıcıdan gelen verilerin beklenen format ve sınırlar açısından kontrol edilmemesini tanımlar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Insufficient Sanitization",
+    "tr": "Yetersiz Veri Temizleme",
+    "desc": "Girdilerdeki tehlikeli karakterlerin yeterince ayıklanmaması nedeniyle XSS veya enjeksiyon oluştuğunu belirten rapor ifadesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Missing Encryption",
+    "tr": "Eksik Şifreleme",
+    "desc": "Hassas verilerin iletim veya depolama sırasında şifrelenmeden saklandığını gösteren uyumluluk ve pentest bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Weak Cryptography",
+    "tr": "Zayıf Kriptografi",
+    "desc": "MD5, SHA-1 veya eski TLS sürümleri gibi kırılmış ya da güvensiz algoritmaların kullanıldığını belirten tarama bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Broken Authentication",
+    "tr": "Bozuk Kimlik Doğrulama",
+    "desc": "Oturum yönetimi veya giriş mekanizmasındaki kusurlar nedeniyle hesapların ele geçirilebildiğini anlatan OWASP bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Insecure Default Configuration",
+    "tr": "Güvensiz Varsayılan Yapılandırma",
+    "desc": "Kurulum sonrası varsayılan parolaların, gereksiz servislerin veya açık hata sayfalarının değiştirilmeden bırakılması bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Excessive Permissions",
+    "tr": "Aşırı Yetkilendirme",
+    "desc": "Kullanıcıya, servis hesabına veya dosya sistemine görevini yapmak için gerekenden fazla hak tanındığını belirten bulgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Race Condition Window",
+    "tr": "Yarış Durumu Penceresi",
+    "desc": "Eşzamanlı iki işlem arasındaki çok kısa zaman aralığında durumun değiştirilerek açığın tetiklenebildiği süreyi anlatır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Out-of-Bounds Read",
+    "tr": "Sınır Dışı Bellek Okuma",
+    "desc": "Bir programın ayrılan bellek tamponunun dışındaki verileri okuyarak bilgi ifşasına veya çökmeye yol açtığı CWE/CVE bulgusudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Out-of-Bounds Write",
+    "tr": "Sınır Dışı Bellek Yazma",
+    "desc": "Ayrılan bellek alanının dışına veri yazılarak bellek bozulmasına veya uzaktan kod çalıştırmaya neden olan kritik CWE sınıfıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Null Pointer Dereference",
+    "tr": "Boş İşaretçi Başvurusu",
+    "desc": "Uygulamanın geçersiz boş bir bellek adresine erişmeye çalışarak çökmesine ve hizmet reddine yol açan CVE nedenidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Memory Corruption",
+    "tr": "Bellek Bozulması",
+    "desc": "Programın bellek içeriğinin beklenmedik şekilde bozulmasıyla çökme veya kod çalıştırma riski doğuran düşük seviye zafiyettir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Stack Exhaustion",
+    "tr": "Yığın Bellek Tükenmesi",
+    "desc": "Aşırı derin çağrılar nedeniyle çağrı yığınının dolması ve uygulamanın çökmesiyle sonuçlanan CVE durumudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Resource Exhaustion",
+    "tr": "Kaynak Tükenmesi",
+    "desc": "Özel hazırlanmış isteklerle CPU, RAM veya disk alanının tüketilerek servisin erişilemez hale getirilmesi açığıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Infinite Loop",
+    "tr": "Sonsuz Döngü",
+    "desc": "CVE açıklamalarında hatalı bir girdinin uygulamayı hiç bitmeyen bir döngüye sokarak işlemciyi kilitlemesini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Uncontrolled Recursion",
+    "tr": "Kontrolsüz Özyineleme",
+    "desc": "Bir fonksiyonun derinlik sınırı olmadan kendini sürekli çağırması sonucu oluşan çökme ve hizmet reddi zafiyetidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Cleartext Transmission",
+    "tr": "Açık Metin İletimi",
+    "desc": "Parola veya hassas verilerin HTTP, Telnet ya da şifresiz protokoller üzerinden ağda okunabilir biçimde gönderilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Cleartext Storage",
+    "tr": "Açık Metin Depolama",
+    "desc": "Gizli bilgilerin veritabanında veya yapılandırma dosyalarında şifrelenmeden ya da özetlenmeden düz metin olarak saklanmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Hardcoded Secret",
+    "tr": "Koda Gömülü Gizli Bilgi",
+    "desc": "API anahtarı, parola veya şifreleme anahtarının doğrudan kaynak kodun içine sabit yazılmasıyla oluşan kritik bulgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Predictable Token",
+    "tr": "Tahmin Edilebilir Belirteç",
+    "desc": "Oturum kimliği veya parola sıfırlama kodunun zayıf rastgelelikle üretilerek saldırgan tarafından tahmin edilebilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Insufficient Entropy",
+    "tr": "Yetersiz Rastgelelik (Entropi)",
+    "desc": "Şifreleme anahtarı veya oturum jetonu üretiminde kullanılan rastgelelik kaynağının tahmin edilebilir düzeyde zayıf olmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Improper Certificate Validation",
+    "tr": "Hatalı Sertifika Doğrulaması",
+    "desc": "Uygulamanın TLS/SSL sertifikasının geçerliliğini veya alan adını doğru denetlememesi sonucu ortadaki adam riskine yol açmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Trust Boundary Violation",
+    "tr": "Güven Sınırı İhlali",
+    "desc": "Güvenilmeyen kullanıcı verilerinin doğrulanmadan güvenilir sistem verileriyle aynı yapı veya oturum içinde karıştırılmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Coordinated Disclosure",
+    "tr": "Koordineli Zafiyet Açıklama",
+    "desc": "Araştırmacı ile üreticinin yama hazır olana kadar zafiyet detaylarını gizli tutup birlikte yayınladığı sorumlu süreçtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Embargo Period",
+    "tr": "Yayın Yasağı / Ambargo Süresi",
+    "desc": "Bir CVE'nin kamuoyuna duyurulmasından önce üretici ve iş ortaklarına yama hazırlamaları için tanınan gizlilik dönemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Actively Exploited in the Wild",
+    "tr": "Sahada Aktif İstismar Edilen",
+    "desc": "CISA KEV ve güvenlik bültenlerinde zafiyetin saldırganlar tarafından gerçek dünyada halihazırda kullanıldığını belirten acil uyarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Proof of Concept Available",
+    "tr": "Kavram Kanıtı (PoC) Mevcut",
+    "desc": "Zafiyetin nasıl tetikleneceğini gösteren örnek kodun internette yayınlandığını ve risk aciliyetinin arttığını belirten ifadedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Weaponized Exploit",
+    "tr": "Silahlandırılmış İstismar Kodu",
+    "desc": "Sadece açığı göstermekle kalmayıp doğrudan zararlı yük çalıştıracak ve hedefi ele geçirecek şekilde hazır hale getirilmiş istismardır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Patch Tuesday",
+    "tr": "Yama Salısı",
+    "desc": "Microsoft ve bazı büyük üreticilerin her ayın ikinci salı günü düzenli güvenlik güncellemelerini yayınladığı gündür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "End of Life (EOL)",
+    "tr": "Kullanım Ömrü Sonu",
+    "desc": "Bir yazılım veya donanımın üretici tarafından artık satılmadığını ve geliştirilmediğini belirten rapor risk etiketidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "End of Support (EOS)",
+    "tr": "Destek Sonu",
+    "desc": "Ürünün artık güvenlik yaması ve teknik destek almadığını, bu nedenle tarama raporlarında yüksek risk sayıldığını belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Incident Summary",
+    "tr": "Olay Özeti",
+    "desc": "SOC olay raporunun başında ne olduğunu, ne zaman tespit edildiğini ve nasıl kontrol altına alındığını kısaca aktaran bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Initial Access Vector",
+    "tr": "İlk Erişim Vektörü",
+    "desc": "Olay raporunda saldırganın kurum ağına ilk kez nasıl girdiğini (örneğin oltalama veya açık servis) tanımlayan alandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Dwell Period",
+    "tr": "Ağda Kalma Süresi",
+    "desc": "Saldırganın sisteme ilk eriştiği an ile SOC ekibi tarafından tespit edildiği an arasında geçen toplam süredir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Detection Source",
+    "tr": "Tespit Kaynağı",
+    "desc": "Bir SOC biletinde alarmı üreten EDR, SIEM, güvenlik duvarı veya kullanıcı bildirimi gibi sistem kaynağını belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Alert Trigger",
+    "tr": "Alarm Tetikleyicisi",
+    "desc": "Güvenlik olay kaydının açılmasına neden olan spesifik log olayı, imza eşleşmesi veya anomali koşuludur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Triggered Rule",
+    "tr": "Tetiklenen Kural",
+    "desc": "SIEM veya IDS üzerinde alarm üreten korelasyon ya da tespit kuralının bilet içinde belirtilen adıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Supporting Evidence",
+    "tr": "Destekleyici Kanıt",
+    "desc": "Analistin verdiği kararı doğrulamak için bilete eklediği log satırları, süreç ağaçları ve ağ kayıtlarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Verdict",
+    "tr": "Karar / Hüküm",
+    "desc": "SOC analistinin inceleme sonucunda alarmın zararlı mı yoksa zararsız mı olduğuna dair bilete işlediği nihai sınıflandırmadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Confirmed Malicious",
+    "tr": "Doğrulanmış Zararlı",
+    "desc": "Kanıtlarla gerçek bir saldırı veya zararlı faaliyet olduğu kesinleşmiş olaylar için seçilen bilet kararıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Likely Benign",
+    "tr": "Muhtemelen Zararsız",
+    "desc": "Mevcut bulgulara göre normal kullanıcı veya sistem davranışı gibi görünen ancak izlenmesi önerilen inceleme sonucudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Inconclusive",
+    "tr": "Kesinleşmemiş / Belirsiz",
+    "desc": "Yetersiz log veya kanıt nedeniyle olayın zararlı ya da zararsız olduğuna net karar verilemediğini belirten bilet durumudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Under Investigation",
+    "tr": "İnceleme Altında",
+    "desc": "Bir SOC analistinin alarmı üstlendiğini ve aktif olarak analiz yaptığını gösteren bilet statüsüdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Escalated to Tier 2",
+    "tr": "2. Seviyeye Yükseltildi",
+    "desc": "İlk incelemede şüpheli bulunan veya derin analiz gerektiren olayın kıdemli SOC analistlerine aktarıldığını belirtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Closed as False Positive",
+    "tr": "Yanlış Pozitif Olarak Kapatıldı",
+    "desc": "Alarmın hatalı bir kural eşleşmesinden kaynaklandığı ve gerçek tehdit olmadığı belirlenerek biletin kapatılmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Closed as Benign Positive",
+    "tr": "Zararsız Pozitif Olarak Kapatıldı",
+    "desc": "Alarmın yetkili bir pentest veya yönetici betiği gibi gerçek ama iyi niyetli bir faaliyeti yakaladığını gösteren kapanış kodudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Containment Action",
+    "tr": "Çevreleme Aksiyonu",
+    "desc": "Saldırının yayılmasını durdurmak için hesap kilitleme veya cihaz izole etme gibi alınan acil müdahale adımıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Account Disabled",
+    "tr": "Hesap Devre Dışı Bırakıldı",
+    "desc": "Ele geçirildiği tespit edilen kullanıcı hesabının erişimini kesmek için uygulanan standart SOC müdahale kaydıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Host Quarantined",
+    "tr": "Uç Nokta Karantinaya Alındı",
+    "desc": "Zararlı bulaşmış bir bilgisayarın EDR üzerinden ağ iletişiminin kesilerek izole edildiğini belirten olay notudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "IP Blocked",
+    "tr": "IP Adresi Engellendi",
+    "desc": "Saldırgana ait zararlı IP adresinin güvenlik duvarı veya proxy üzerinde engelleme listesine eklendiğini gösterir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Domain Sinkholed",
+    "tr": "Alan Adı Kara Deliğe Yönlendirildi",
+    "desc": "Zararlı komuta kontrol alan adının DNS seviyesinde kontrollü bir iç sunucuya yönlendirilerek iletişimin kesilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Password Reset Enforced",
+    "tr": "Parola Sıfırlama Zorunlu Kılındı",
+    "desc": "Kimlik bilgisi sızan kullanıcının bir sonraki girişte yeni parola belirlemeye zorlandığını gösteren müdahale kaydıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Session Revoked",
+    "tr": "Oturum Sonlandırıldı",
+    "desc": "Çalınan çerez veya belirteçlerin geçersiz kılınması için kullanıcının tüm aktif oturumlarının iptal edilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Malware Sample",
+    "tr": "Zararlı Yazılım Örneği",
+    "desc": "Olay sırasında ele geçirilen ve tersine mühendislik veya kum havuzu analizi için saklanan zararlı dosyadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Hash Reputation",
+    "tr": "Özet (Hash) İtibarı",
+    "desc": "Bir dosyanın SHA-256 veya MD5 değerinin VirusTotal gibi tehdit istihbaratı kaynaklarındaki zararlılık skorudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Threat Actor Attribution",
+    "tr": "Tehdit Aktörü İlişkilendirmesi",
+    "desc": "Kullanılan teknikler ve altyapı üzerinden saldırının hangi APT grubuna veya siber suç örgütüne ait olduğunun belirlenmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Lateral Spread",
+    "tr": "Yanal Yayılım",
+    "desc": "Olay raporlarında saldırganın ele geçirdiği ilk sistemden ağ içindeki diğer sunucu ve iş istasyonlarına sıçramasını anlatır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Impacted Users",
+    "tr": "Etkilenen Kullanıcılar",
+    "desc": "Bir oltalama kampanyasında veya veri ihlalinde hesabı ya da verisi risk altına giren kişi listesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Compromised Host",
+    "tr": "Ele Geçirilmiş Sistem",
+    "desc": "Saldırganın yetkisiz erişim sağladığı veya zararlı yazılım çalıştırdığı doğrulanan sunucu ya da kullanıcı bilgisayarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Exfiltrated Data",
+    "tr": "Dışarı Sızdırılan Veri",
+    "desc": "Saldırgan tarafından kurum ağından dış sunuculara kopyalandığı tespit edilen dosya veya kayıtların kapsamıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Regulatory Notification",
+    "tr": "Düzenleyici Kurum Bildirimi",
+    "desc": "Veri ihlali sonrasında KVKK, GDPR veya BDDK gibi yasal otoritelere belirlenen sürede yapılan resmi bildiridir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Breach Notification",
+    "tr": "İhlal Bildirimi",
+    "desc": "Kişisel verileri etkilenen müşterilere, çalışanlara veya kurumlara güvenlik ihlalini duyuran resmi bilgilendirmedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Data Subject",
+    "tr": "İlgili Kişi / Veri Sahibi",
+    "desc": "İhlal raporlarında kişisel verisi işlenen veya sızdırılan gerçek kişiyi tanımlayan hukuki ve uyumluluk terimidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Post-Mortem",
+    "tr": "Olay Sonrası Değerlendirme",
+    "desc": "Büyük bir güvenlik olayı kapandıktan sonra neyin yanlış gittiğini ve neyin iyileştirileceğini inceleyen kapsamlı rapordur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Corrective Action",
+    "tr": "Düzeltici Aksiyon",
+    "desc": "Olay sonrası raporda mevcut sorunun ve kök nedeninin ortadan kaldırılması için atılan doğrudan iyileştirme adımıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Preventive Action",
+    "tr": "Önleyici Aksiyon",
+    "desc": "Benzer güvenlik olaylarının gelecekte tekrar yaşanmaması için süreç veya teknolojide yapılan proaktif değişikliktir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Action Item",
+    "tr": "Aksiyon Maddesi",
+    "desc": "Rapor veya toplantı sonunda belirli bir kişiye atanan, tamamlanması takip edilen somut görev maddesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Owner Assigned",
+    "tr": "Sorumlu Atandı",
+    "desc": "Bir zafiyetin giderilmesi veya biletin çözülmesi için ilgili ekip ya da kişinin sorumlu olarak belirlendiğini gösterir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Due Date",
+    "tr": "Son Tamamlanma Tarihi",
+    "desc": "Zafiyet yönetim raporlarında bir bulgunun SLA kurallarına göre kapatılması gereken hedef tarihtir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Follow-Up Required",
+    "tr": "Takip Gerekli",
+    "desc": "Olay veya bilet kapatılmadan önce kullanıcıdan teyit ya da ek doğrulama beklendiğini belirten durum notudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Visibility Gap",
+    "tr": "Görünürlük Boşluğu",
+    "desc": "Log toplanmayan veya EDR ajanı bulunmayan sistemler nedeniyle SOC ekibinin kör kaldığı alanları ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Threshold Adjustment",
+    "tr": "Eşik Değeri Ayarlaması",
+    "desc": "Yanlış alarmları azaltmak veya saldırıları daha hassas yakalamak için kuraldaki sayısal sınırın güncellenmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "False Positive Rate",
+    "tr": "Yanlış Pozitif Oranı",
+    "desc": "Üretilen toplam alarmlar içinde gerçek tehdit çıkmayan hatalı uyarıların yüzdesini gösteren SOC performans metriğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "True Positive Rate",
+    "tr": "Doğru Pozitif Oranı",
+    "desc": "Tespit kurallarının gerçek güvenlik tehditlerini ne kadar isabetli yakaladığını gösteren etkinlik metriğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Mean Time to Detect",
+    "tr": "Ortalama Tespit Süresi (MTTD)",
+    "desc": "Bir tehdidin ortaya çıkmasından SOC tarafından fark edilmesine kadar geçen ortalama süreyi ölçen yönetici metriğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Mean Time to Contain",
+    "tr": "Ortalama Çevreleme Süresi (MTTC)",
+    "desc": "Tespit edilen bir olayın yayılmasını durdurmak için geçen ortalama müdahale süresini gösteren SOC göstergesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Mean Time to Recover",
+    "tr": "Ortalama Kurtarma Süresi (MTTR)",
+    "desc": "Etkilenen sistemlerin güvenlik olayı sonrasında tamamen normal ve güvenli çalışma düzenine dönme ortalama süresidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Escalation Matrix",
+    "tr": "Yükseltme Matrisi",
+    "desc": "Olayın önem derecesine göre hangi saatte hangi yöneticiye veya uzman ekibe haber verileceğini gösteren tablodur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "On-Call Engineer",
+    "tr": "Nöbetçi Mühendis",
+    "desc": "Mesai saatleri dışında kritik güvenlik alarmlarına müdahale etmek üzere görevlendirilen teknik uzmandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Handover Notes",
+    "tr": "Vardiya Devir Notları",
+    "desc": "SOC vardiya değişiminde açık olayların durumunu ve devam eden incelemeleri sonraki ekibe aktaran yazılı özettir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Ticket Status",
+    "tr": "Bilet Durumu",
+    "desc": "Olay kaydının Yeni, İnceleniyor, Beklemede veya Kapalı gibi hangi aşamada olduğunu gösteren alandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Priority Level",
+    "tr": "Öncelik Seviyesi",
+    "desc": "Varlık kritikliği ve tehdit aciliyetine göre biletlerin hangi sırayla ele alınacağını belirleyen P1-P4 derecesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "SLA Target",
+    "tr": "SLA Hedefi",
+    "desc": "Hizmet düzeyi anlaşmasına göre bir alarma ilk yanıt verme veya zafiyeti kapatma için belirlenen azami süredir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "SLA Compliance",
+    "tr": "SLA Uyumluluğu",
+    "desc": "Belirlenen müdahale ve çözüm sürelerine yüzde kaç oranında uyulduğunu gösteren haftalık veya aylık SOC rapor metriğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Forensic Timeline",
+    "tr": "Adli Zaman Çizelgesi",
+    "desc": "Olay incelemesinde dosya, kayıt defteri ve log zaman damgalarının kronolojik sırayla birleştirildiği analiz tablosudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Chain of Events",
+    "tr": "Olaylar Zinciri",
+    "desc": "Saldırının başlangıcından tespitine kadar gerçekleşen tüm teknik adımların neden-sonuç ilişkisiyle anlatıldığı akıştır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Summary of Findings",
+    "tr": "Bulguların Özeti",
+    "desc": "Değerlendirme raporunda tespit edilen tüm açıkları, risk puanlarını ve etkilenen sistemleri topluca sunan ana tablodur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Strategic Recommendations",
+    "tr": "Stratejik Öneriler",
+    "desc": "Yönetici raporlarında kurumun güvenlik mimarisini ve süreçlerini uzun vadede güçlendirmeye yönelik üst düzey tavsiyelerdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Tactical Recommendations",
+    "tr": "Taktiksel Öneriler",
+    "desc": "Mevcut açıkları ve operasyonel eksiklikleri kısa sürede kapatmaya odaklanan doğrudan uygulanabilir teknik önerilerdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Quick Wins",
+    "tr": "Hızlı Kazanımlar",
+    "desc": "Düşük efor ve maliyetle kısa sürede büyük güvenlik artışı sağlayan, raporlarda öncelikli önerilen iyileştirmelerdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Maturity Assessment",
+    "tr": "Olgunluk Değerlendirmesi",
+    "desc": "Kurumun siber güvenlik süreçlerinin, araçlarının ve ekip yetkinliğinin belirli bir olgunluk modeline göre puanlanmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Security Posture",
+    "tr": "Güvenlik Duruşu",
+    "desc": "Bir kurumun tehditlere karşı genel hazırlık, savunma ve dayanıklılık seviyesini ifade eden rapor kavramıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Defense in Depth",
+    "tr": "Derinlemesine Savunma",
+    "desc": "Tek bir kontrol başarısız olsa bile saldırıyı durdurmak için birden fazla katmanlı güvenlik önlemi öneren mimari yaklaşımdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Attack Surface Reduction",
+    "tr": "Saldırı Yüzeyini Daraltma",
+    "desc": "Gereksiz portları, servisleri ve özellikleri kapatarak saldırganların kullanabileceği giriş noktalarını azaltma önerisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Hardening Checklist",
+    "tr": "Sıkılaştırma Kontrol Listesi",
+    "desc": "Sunucu, veritabanı veya ağ cihazlarını güvenli yapılandırmak için rapor ekinde sunulan adım adım ayar listesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Baseline Deviation",
+    "tr": "Temel Çizgiden Sapma",
+    "desc": "Bir sistemin onaylı güvenli yapılandırma standardından veya normal davranış profilinden farklılaştığını gösteren bulgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Policy Violation",
+    "tr": "Politika İhlali",
+    "desc": "Bir kullanıcının veya sistemin kurumun yazılı bilgi güvenliği kurallarına aykırı davrandığını belirten alarm kategorisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Acceptable Use Policy",
+    "tr": "Kabul Edilebilir Kullanım Politikası",
+    "desc": "Çalışanların kurumsal cihazları, interneti ve yazılımları hangi kurallar çerçevesinde kullanabileceğini belirleyen dokümandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Exception Request",
+    "tr": "İstisna Talebi",
+    "desc": "İş gerekliliği nedeniyle bir güvenlik kuralından veya yama süresinden geçici muafiyet istenmesi sürecidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Risk Waiver",
+    "tr": "Risk Feragati / İstisnası",
+    "desc": "Giderilemeyen bir güvenlik bulgusunun riskinin yönetim tarafından belirli süreliğine resmi olarak kabul edilmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Residual Exposure",
+    "tr": "Artık Maruziyet",
+    "desc": "Alınan tüm güvenlik önlemleri ve yamalar sonrasında sistemde hala kalan kaçınılmaz risk düzeyini ifade eder.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Attestation",
+    "tr": "Tasdik / Uyumluluk Beyanı",
+    "desc": "Belirli güvenlik kontrollerinin uygulandığını ve doğrulandığını gösteren resmi denetim veya uyumluluk belgesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Third-Party Risk",
+    "tr": "Üçüncü Taraf Riski",
+    "desc": "Tedarikçiler, iş ortakları veya dış hizmet sağlayıcılar üzerinden kuruma yansıyabilecek güvenlik risklerini tanımlar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Vendor Assessment",
+    "tr": "Tedarikçi Güvenlik Değerlendirmesi",
+    "desc": "Yeni bir yazılım veya hizmet alınmadan önce sağlayıcının güvenlik olgunluğunun ve raporlarının incelenmesi sürecidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Due Diligence",
+    "tr": "Gerekli Özen / Ön İnceleme",
+    "desc": "Bir iş birliği veya sistem geçişi öncesinde olası güvenlik ve uyumluluk risklerini araştırmak için yapılan kapsamlı incelemedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Incident Severity Matrix",
+    "tr": "Olay Ciddiyet Matrisi",
+    "desc": "Bir güvenlik olayının iş etkisi ve yayılımına göre hangi önem derecesine atanacağını belirleyen standart tablodur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Red Team Debrief",
+    "tr": "Kırmızı Takım Değerlendirme Toplantısı",
+    "desc": "Gerçekçi saldırı simülasyonu sonrasında saldırgan ekibin izlediği yolu ve savunma açıklarını paylaştığı kapanış oturumudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Purple Team Exercise",
+    "tr": "Mor Takım Tatbikatı",
+    "desc": "Saldırı ve savunma ekiplerinin birlikte çalışarak tespit kurallarını canlı olarak test edip geliştirdiği ortak çalışmadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Emerging Threats",
+    "tr": "Yeni Ortaya Çıkan Tehditler",
+    "desc": "Tehdit istihbaratı bültenlerinde son dönemde yaygınlaşan yeni saldırı tekniklerini ve zararlı ailelerini anlatan bölümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Zero-Day Advisory",
+    "tr": "Sıfırıncı Gün Duyurusu",
+    "desc": "Henüz resmi yaması bulunmayan yeni bir zafiyet için acil geçici önlemleri paylaşan yüksek öncelikli güvenlik bültenidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Indicators Summary",
+    "tr": "Göstergeler (IoC) Özeti",
+    "desc": "Olay veya tehdit raporunun sonunda engelleme ve tarama için listelenen zararlı IP, alan adı ve dosya özeti tablosudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Coverage Matrix",
+    "tr": "Kapsama Matrisi",
+    "desc": "Mevcut SIEM ve EDR kurallarının MITRE ATT&CK tekniklerinin ne kadarını tespit edebildiğini gösteren haritadır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Control Effectiveness",
+    "tr": "Kontrol Etkinliği",
+    "desc": "Kurulu güvenlik ürünlerinin ve kurallarının gerçek saldırıları engelleme veya tespit etme başarısını ölçen değerlendirmedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Control Failure",
+    "tr": "Kontrol Başarısızlığı",
+    "desc": "Bir olay sırasında beklenen güvenlik önleminin yanlış yapılandırma veya atlatma nedeniyle çalışmadığını gösteren bulgudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Segregation of Environments",
+    "tr": "Ortamların Ayrıştırılması",
+    "desc": "Geliştirme, test ve canlı sistemlerin ağ ve erişim olarak birbirinden izole edilmesini öngören güvenlik ilkesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Production Environment",
+    "tr": "Canlı / Üretim Ortamı",
+    "desc": "Gerçek müşterilerin ve verilerin bulunduğu, pentest veya yama çalışmalarında en yüksek hassasiyet gerektiren sistem ortamıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Staging Environment",
+    "tr": "Ön İzleme / Hazırlık Ortamı",
+    "desc": "Canlı ortama geçmeden önce yamaların ve güvenlik testlerinin birebir kopya üzerinde denendiği ara ortamdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Development Environment",
+    "tr": "Geliştirme Ortamı",
+    "desc": "Yazılımcıların kod yazdığı ve genellikle gerçek müşteri verisi barındırmaması gereken iç çalışma ortamıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Pre-Production",
+    "tr": "Üretim Öncesi Ortam",
+    "desc": "Canlı sistemin hemen öncesindeki son test ve doğrulama aşamalarının yürütüldüğü yapılandırma ortamıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Change Window",
+    "tr": "Değişiklik Penceresi",
+    "desc": "Güvenlik yamalarının veya güvenlik duvarı kurallarının canlı sistemlerde uygulanması için onaylanmış zaman dilimidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Maintenance Window",
+    "tr": "Bakım Penceresi",
+    "desc": "Sistem yeniden başlatma veya güncelleme nedeniyle planlı kesintiye izin verilen önceden duyurulmuş zaman aralığıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Rollback Plan",
+    "tr": "Geri Dönüş Planı",
+    "desc": "Uygulanan bir güvenlik yaması sistemde soruna yol açarsa bir önceki kararlı duruma nasıl dönüleceğini açıklayan plandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Impact Assessment",
+    "tr": "Etki Değerlendirmesi",
+    "desc": "Bir zafiyetin veya güvenlik olayının hangi iş süreçlerini ve verileri ne ölçüde etkilediğini belirleyen analizdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Stakeholder Communication",
+    "tr": "Paydaş İletişimi",
+    "desc": "Kriz veya olay sırasında yönetim, hukuk, BT ve müşterilere düzenli ve kontrollü bilgilendirme yapılması sürecidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Legal Hold",
+    "tr": "Hukuki Saklama Emri",
+    "desc": "Olası bir dava veya soruşturma nedeniyle olayla ilgili logların, e-postaların ve disklerin silinmesini yasaklayan talimattır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Law Enforcement Liaison",
+    "tr": "Kolluk Kuvvetleri İrtibatı",
+    "desc": "Fidye yazılımı veya büyük veri hırsızlığı gibi suç niteliğindeki olaylarda emniyet birimleriyle iletişimi yürüten roldür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "External Counsel",
+    "tr": "Dış Hukuk Danışmanı",
+    "desc": "Veri ihlali bildirimleri ve yasal sorumluluklar konusunda olay müdahale sürecine destek veren bağımsız hukuk ekibidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Cyber Insurance Claim",
+    "tr": "Siber Sigorta Talebi",
+    "desc": "Büyük bir siber olayın mali zararlarını ve müdahale masraflarını karşılamak için sigorta şirketine yapılan resmi başvurudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Threat Brief",
+    "tr": "Tehdit Özeti / Brifingi",
+    "desc": "Yeni bir saldırı kampanyası veya kritik CVE hakkında yönetim ve analistlere sunulan kısa, eyleme dönük istihbarat notudur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Daily Digest",
+    "tr": "Günlük Özet Raporu",
+    "desc": "Son 24 saatte oluşan alarmları, kapatılan biletleri ve öne çıkan tehditleri derleyen rutin SOC bildirimidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Weekly Metrics",
+    "tr": "Haftalık Metrikler",
+    "desc": "SOC performansını, bilet sayılarını ve SLA başarımını haftalık bazda takip eden operasyonel rapor setidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Executive Dashboard",
+    "tr": "Yönetici Gösterge Paneli",
+    "desc": "Üst yönetime kurumun güncel risk puanını, açık kritik bulgularını ve olay eğilimlerini görsel olarak sunan ekrandır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Trend Analysis",
+    "tr": "Eğilim Analizi",
+    "desc": "Haftalar veya aylar içinde belirli saldırı türlerinin ya da zafiyet sınıflarının artış ve azalışını inceleyen rapordur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Repeat Offender",
+    "tr": "Tekrarlayan İhlalci",
+    "desc": "Sürekli oltalama bağlantılarına tıklayan kullanıcıları veya sık sık alarm üreten sistemleri tanımlayan SOC rapor ifadesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Top Talkers",
+    "tr": "En Çok Trafik Üretenler",
+    "desc": "Ağ ve SIEM raporlarında en fazla bağlantı, bant genişliği veya log hacmi oluşturan kaynak IP ve sistemlerin listesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Top Targeted Assets",
+    "tr": "En Çok Hedeflenen Varlıklar",
+    "desc": "Saldırı girişimlerinin ve zafiyet taramalarının en yoğun şekilde yöneldiği sunucu veya kullanıcı hesaplarını gösteren listedir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Alert Volume",
+    "tr": "Alarm Hacmi",
+    "desc": "Belirli bir zaman diliminde SIEM veya EDR tarafından üretilen toplam uyarı sayısını ifade eden operasyon metriğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Ticket Backlog",
+    "tr": "Birikmiş Bilet Yükü",
+    "desc": "Henüz incelenmemiş veya kapatılmayı bekleyen açık SOC olay kayıtlarının toplam sayısıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Closure Rate",
+    "tr": "Kapanış Oranı",
+    "desc": "Belirli bir dönemde açılan güvenlik biletlerinin ne kadarının çözümlenip kapatıldığını gösteren verimlilik göstergesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Escalation Rate",
+    "tr": "Yükseltme Oranı",
+    "desc": "Birinci seviye analistlerin incelediği biletlerden yüzde kaçının üst seviye ekiplere aktarıldığını ölçen metriktir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Analyst Notes",
+    "tr": "Analist Notları",
+    "desc": "SOC biletinde analistin inceleme sırasında bulduğu kanıtları, yaptığı kontrolleri ve gerekçesini yazdığı açıklama alanıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Investigation Pivot",
+    "tr": "İnceleme Eksen Değişimi",
+    "desc": "Bir IP, hash veya kullanıcı adından yola çıkarak ilgili diğer log ve sistemlere geçiş yapıp analizi genişletme tekniğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Context Enrichment",
+    "tr": "Bağlam Zenginleştirme",
+    "desc": "Ham bir alarmı varlık bilgisi, kullanıcı rolü ve tehdit istihbaratı verileriyle birleştirerek anlamlı hale getirme işlemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Reputation Lookup",
+    "tr": "İtibar Sorgusu",
+    "desc": "Şüpheli bir IP, alan adı veya dosya özetinin harici tehdit veritabanlarında daha önce zararlı işaretlenip işaretlenmediğini kontrol etmektir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Passive DNS Lookup",
+    "tr": "Pasif DNS Sorgusu",
+    "desc": "Bir alan adının geçmişte hangi IP adreslerine çözümlendiğini veya bir IP'ye bağlı diğer alan adlarını inceleme yöntemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Whois Record",
+    "tr": "Whois Kaydı",
+    "desc": "Bir alan adının veya IP bloğunun kayıt tarihini, sahibi görünen kurumu ve kayıt firmasını gösteren inceleme verisidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "ASN Lookup",
+    "tr": "ASN (Otonom Sistem) Sorgusu",
+    "desc": "Şüpheli bir IP adresinin hangi internet servis sağlayıcısına, bulut firmasına veya barındırma ağına ait olduğunu belirleme işlemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Geolocation Match",
+    "tr": "Coğrafi Konum Eşleşmesi",
+    "desc": "Giriş yapılan IP adresinin ülke ve şehir bilgisinin kullanıcının bilinen çalışma konumuyla karşılaştırılmasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Sandbox Verdict",
+    "tr": "Kum Havuzu Kararı",
+    "desc": "Şüpheli dosya veya bağlantının izole analiz ortamında çalıştırılması sonucunda üretilen zararlılık değerlendirmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Detonation Result",
+    "tr": "Patlatma / Çalıştırma Sonucu",
+    "desc": "Bir zararlı örneğinin güvenli kum havuzunda çalıştırıldığında oluşturduğu ağ, dosya ve kayıt defteri çıktılarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Behavioral Indicators",
+    "tr": "Davranışsal Göstergeler",
+    "desc": "Dosya hash'i yerine süreç enjeksiyonu veya gölge kopya silme gibi çalışma zamanı eylemlerine dayanan tehdit izleridir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Network Indicators",
+    "tr": "Ağ Göstergeleri",
+    "desc": "Olay raporunda saldırıyla ilişkili zararlı IP adresleri, alan adları, URL'ler ve sıra dışı port kullanımlarını kapsar.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Host Indicators",
+    "tr": "Uç Nokta Göstergeleri",
+    "desc": "Ele geçirilmiş makinede tespit edilen zararlı dosya yolları, kayıt defteri anahtarları ve servis adları gibi yerel izlerdir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "File Reputation",
+    "tr": "Dosya İtibarı",
+    "desc": "Çalıştırılan bir dosyanın dijital imzası, yaygınlığı ve güvenlik motorlarındaki skoruna göre güvenilirlik değerlendirmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Process Ancestry",
+    "tr": "Süreç Soy Ağacı",
+    "desc": "EDR alarmlarında şüpheli bir komutu hangi üst süreçlerin zincirleme olarak başlattığını gösteren hiyerarşik görünümdür.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Parent-Child Process",
+    "tr": "Ebeveyn-Çocuk Süreç İlişkisi",
+    "desc": "Örneğin Word uygulamasının PowerShell başlatması gibi bir sürecin başka bir süreci doğurmasını inceleyen EDR analiz kavramıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Command Line Arguments",
+    "tr": "Komut Satırı Parametreleri",
+    "desc": "Bir program çalıştırılırken verilen bayrak ve girdileri gösteren, kötüye kullanımı ortaya çıkaran temel log alanıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Credential Access",
+    "tr": "Kimlik Bilgisi Erişimi",
+    "desc": "MITRE ATT&CK tabanlı olay raporlarında saldırganın parola, hash veya oturum jetonu çalmaya yönelik faaliyetlerini etiketler.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Discovery Activity",
+    "tr": "Keşif Faaliyeti",
+    "desc": "Saldırganın ağ yapısını, kullanıcı listelerini veya paylaşılan klasörleri tanımak için çalıştırdığı komutları belirten alarm sınıfıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Collection Activity",
+    "tr": "Veri Toplama Faaliyeti",
+    "desc": "Dışarı sızdırılacak hassas belgelerin, e-postaların veya ekran görüntülerinin bir araya getirildiğini gösteren olay aşamasıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Command and Control Traffic",
+    "tr": "Komuta ve Kontrol (C2) Trafiği",
+    "desc": "Ele geçirilmiş sistemin saldırganın uzak sunucusundan talimat almak için kurduğu şüpheli ağ iletişimidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Exfiltration Channel",
+    "tr": "Veri Sızdırma Kanalı",
+    "desc": "Saldırganın çaldığı verileri dışarı çıkarmak için kullandığı HTTPS, DNS tünelleme veya bulut depolama gibi aktarım yoludur.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Impact Activity",
+    "tr": "Etki / Tahribat Faaliyeti",
+    "desc": "Dosya şifreleme, veri silme veya servis durdurma gibi saldırının doğrudan zarar vermeye yönelik son aşama eylemleridir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Suspicious PowerShell",
+    "tr": "Şüpheli PowerShell Kullanımı",
+    "desc": "Gizli pencere, uzaktan betik indirme veya bellek içi çalıştırma içeren PowerShell komutlarını işaretleyen yaygın EDR alarmıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Encoded Command",
+    "tr": "Kodlanmış Komut",
+    "desc": "Tespit kurallarından kaçmak için Base64 gibi biçimlerde gizlenmiş olarak çalıştırılan komut satırı parametresidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Suspicious Child Process",
+    "tr": "Şüpheli Alt Süreç",
+    "desc": "Tarayıcı, Office veya web sunucusu gibi bir uygulamadan beklenmedik şekilde komut istemi ya da betik motoru başlatılması alarmıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Unexpected Outbound Connection",
+    "tr": "Beklenmedik Dışa Dönük Bağlantı",
+    "desc": "Normalde internete çıkmaması gereken bir sunucu veya sürecin dış bir IP adresine bağlantı kurmasıyla oluşan uyarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Beaconing Pattern",
+    "tr": "Düzenli Sinyal (Beacon) Örüntüsü",
+    "desc": "Zararlı yazılımın belirli aralıklarla C2 sunucusuna düzenli yoklama paketleri göndermesiyle ortaya çıkan ağ izidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Data Staging",
+    "tr": "Veri Hazırlama / Biriktirme",
+    "desc": "Saldırganın dışarı çıkarmadan önce farklı konumlardaki dosyaları tek bir geçici klasörde toplaması eylemidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Archive Creation",
+    "tr": "Arşiv Dosyası Oluşturma",
+    "desc": "Veri sızdırma öncesinde hassas dosyaların parolalı ZIP veya RAR paketine sıkıştırıldığını gösteren şüpheli etkinliktir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Shadow Copy Deletion",
+    "tr": "Gölge Kopya Silme",
+    "desc": "Fidye yazılımlarının kurtarmayı engellemek için Windows yedek gölge kopyalarını silmesiyle tetiklenen yüksek öncelikli alarmdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Security Log Cleared",
+    "tr": "Güvenlik Günlüğü Temizlendi",
+    "desc": "Saldırganın izlerini gizlemek amacıyla Windows Event Log veya sistem kayıtlarını sildiğini bildiren kritik SIEM uyarısıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Service Installed",
+    "tr": "Yeni Servis Kuruldu",
+    "desc": "Kalıcılık sağlamak veya yanal hareket yürütmek amacıyla sisteme yeni bir arka plan servisi eklendiğini gösteren olay kaydıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Scheduled Task Created",
+    "tr": "Zamanlanmış Görev Oluşturuldu",
+    "desc": "Zararlı kodun belirli saatlerde veya sistem açılışında otomatik çalışması için görev zamanlayıcıya kayıt eklenmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Registry Modification",
+    "tr": "Kayıt Defteri Değişikliği",
+    "desc": "Windows kayıt defterinde başlangıç anahtarları veya güvenlik ayarları üzerinde yapılan şüpheli değişiklik uyarısıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Account Manipulation",
+    "tr": "Hesap Manipülasyonu",
+    "desc": "Saldırganın erişimini sürdürmek için mevcut bir hesabın yetkilerini, parolasını veya ek oturum yöntemlerini değiştirmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Group Membership Changed",
+    "tr": "Grup Üyeliği Değiştirildi",
+    "desc": "Bir kullanıcının Domain Admins gibi ayrıcalıklı güvenlik gruplarına eklendiğini bildiren kritik Active Directory alarmıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Impossible Travel",
+    "tr": "İmkansız Seyahat",
+    "desc": "Aynı hesabın fiziksel olarak ulaşılması imkansız kadar kısa sürede iki uzak ülkeden giriş yapmasıyla oluşan kimlik uyarısıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Brute Force Attempt",
+    "tr": "Kaba Kuvvet Girişimi",
+    "desc": "Bir hesaba veya servise kısa sürede çok sayıda başarısız parola denemesi yapıldığını gösteren standart SOC alarmıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 1,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Password Spray Detected",
+    "tr": "Parola Püskürtme Tespit Edildi",
+    "desc": "Hesap kilitlemeye takılmadan çok sayıda farklı kullanıcıya aynı yaygın parolaların denenmesiyle oluşan kimlik alarmıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "MFA Fatigue",
+    "tr": "MFA Yorgunluğu Saldırısı",
+    "desc": "Saldırganın kurbanı bıktırıp yanlışlıkla onay vermesini sağlamak için arka arkaya çok sayıda çok faktörlü bildirim göndermesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Token Theft",
+    "tr": "Oturum Belirteci Hırsızlığı",
+    "desc": "Parola ve MFA adımını atlatmak için geçerli bir erişim veya yenileme jetonunun ele geçirilmesini anlatan bulut güvenlik olayıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "OAuth Consent Phishing",
+    "tr": "OAuth Onay Oltalama Saldırısı",
+    "desc": "Kullanıcıyı zararlı bir bulut uygulamasına posta ve dosya erişim izni vermeye ikna eden modern oltalama tekniğidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 3,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Macro Execution",
+    "tr": "Makro Çalıştırma",
+    "desc": "Word veya Excel belgesindeki gömülü VBA kodunun çalıştırılarak zararlı yük indirmeye çalışmasıyla tetiklenen uyarıdır.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  },
+  {
+    "term": "Drive-By Download",
+    "tr": "Habersiz İndirme Saldırısı",
+    "desc": "Kullanıcının ele geçirilmiş bir web sitesini ziyaret etmesiyle tarayıcı açığı üzerinden zararlı yazılımın otomatik inmesidir.",
+    "unit": "rapor-cve-ingilizce",
+    "level": 2,
+    "source": "SiberLingo Rapor & CVE"
+  }
+]

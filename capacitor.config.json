@@ -1,0 +1,10 @@
+{
+  "appId": "com.siberlingo.app",
+  "appName": "SiberLingo",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#131F24",
+    "allowMixedContent": true
+  }
+}

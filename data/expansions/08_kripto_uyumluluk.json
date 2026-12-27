@@ -1,0 +1,762 @@
+[
+  {
+    "term": "AES",
+    "tr": "Gelişmiş Şifreleme Standardı",
+    "desc": "128, 192 ve 256 bit anahtar uzunluklarıyla yüksek güvenlik ve hız sunan, günümüzde en yaygın kullanılan simetrik blok şifreleme algoritmasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "DES / 3DES",
+    "tr": "Veri Şifreleme Standardı",
+    "desc": "Kısa anahtar boyutu nedeniyle günümüzde kırılabilen eski simetrik blok şifreleme algoritması (DES) ve onun üç kez uygulanan geçiş sürümüdür (3DES).",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "RSA",
+    "tr": "RSA Asimetrik Algoritması",
+    "desc": "Büyük asal sayıların çarpanlarına ayrılmasının zorluğuna dayanan, anahtar değişimi ve dijital imza işlemlerinde yaygın kullanılan asimetrik şifreleme algoritmasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "ECC (Elliptic Curve Cryptography)",
+    "tr": "Eliptik Eğri Kriptografisi",
+    "desc": "RSA'ya kıyasla çok daha kısa anahtar uzunluklarıyla aynı güvenlik seviyesini sağlayan, mobil ve modern TLS bağlantılarında tercih edilen asimetrik kriptografi yöntemidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "ChaCha20",
+    "tr": "ChaCha20 Akış Şifrelemesi",
+    "desc": "AES donanım hızlandırması bulunmayan cihazlarda yüksek performans ve güvenlik sağlayan, TLS 1.3 ve WireGuard protokollerinde kullanılan modern akış şifresidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Blowfish",
+    "tr": "Blowfish Blok Şifresi",
+    "desc": "Değişken anahtar uzunluğuna sahip hızlı bir eski simetrik blok şifreleme algoritması olup parola özetlemede kullanılan bcrypt algoritmasının temelini oluşturur.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SHA-256",
+    "tr": "SHA-256 Özet Algoritması",
+    "desc": "Herhangi bir boyuttaki veriden 256 bitlik benzersiz bir dijital parmak izi üreten, veri bütünlüğü ve dijital sertifikalarda standart kabul edilen özet fonksiyonudur.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SHA-3",
+    "tr": "SHA-3 Özet Standardı",
+    "desc": "Keccak sünger mimarisi üzerine kurulu, SHA-2 ailesinden tamamen farklı iç yapıya sahip en güncel NIST kriptografik özet standardıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "MD5",
+    "tr": "MD5 Özet Algoritması",
+    "desc": "128 bitlik özet üreten ancak çakışma saldırılarına karşı savunmasız olduğu için güvenlik ve parola saklama yerine yalnızca basit dosya kontrolünde kullanılabilen eski algoritmadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "HMAC",
+    "tr": "Özet Tabanlı Mesaj Doğrulama Kodu",
+    "desc": "Gizli bir anahtar ile kriptografik özet fonksiyonunu birleştirerek bir mesajın hem bütünlüğünü hem de gönderici doğruluğunu garanti eden mekanizmadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Diffie-Hellman",
+    "tr": "Diffie-Hellman Anahtar Değişimi",
+    "desc": "İki tarafın dinlenebilen güvensiz bir ağ üzerinden ortak gizli simetrik anahtar oluşturmasını sağlayan temel kriptografik protokoldür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Block Cipher",
+    "tr": "Blok Şifreleyici",
+    "desc": "Düz metni 128 bit gibi sabit boyutlu bloklara bölerek her bloğu simetrik bir anahtarla şifreleyen AES benzeri kriptografik algoritmadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Stream Cipher",
+    "tr": "Akış Şifreleyici",
+    "desc": "Veriyi sabit bloklar yerine bit veya bayt akışı halinde anlık olarak şifreleyen ve düşük gecikmeli iletişimde tercih edilen simetrik yöntemdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Cipher Mode (CBC / GCM)",
+    "tr": "Şifreleme Çalışma Modları",
+    "desc": "Blok şifrelerin birden fazla bloğu nasıl işleyeceğini belirleyen ve örneğin GCM modunda gizlilikle birlikte bütünlük doğrulaması da sunan çalışma yöntemleridir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Initialization Vector (IV)",
+    "tr": "Başlangıç Vektörü",
+    "desc": "Aynı düz metnin aynı anahtarla şifrelendiğinde her seferinde farklı şifreli metin üretmesini sağlamak için kullanılan rastgele başlangıç değeridir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Nonce",
+    "tr": "Tek Kullanımlık Sayı",
+    "desc": "Tekrar saldırılarını önlemek ve şifreleme güvenliğini korumak için belirli bir anahtarla yalnızca bir kez kullanılması gereken benzersiz sayıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Padding",
+    "tr": "Blok Dolgulama",
+    "desc": "Blok şifrelemede son veri bloğu gereken sabit boyuta ulaşmadığında bloğu tamamlamak için eklenen yapısal baytlardır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Key Exchange",
+    "tr": "Anahtar Değişimi",
+    "desc": "İletişim kuracak tarafların oturum şifrelemesinde kullanacakları gizli anahtarı güvenli biçimde paylaşma veya türetme sürecidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Key Management",
+    "tr": "Anahtar Yönetimi",
+    "desc": "Kriptografik anahtarların güvenli üretimi, saklanması, dağıtımı, yenilenmesi ve süresi dolduğunda imha edilmesi yaşam döngüsüdür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Key Rotation",
+    "tr": "Anahtar Döngüsü / Yenileme",
+    "desc": "Bir anahtarın ele geçirilme riskini ve şifrelenmiş veri maruziyetini azaltmak için mevcut şifreleme anahtarının belirli aralıklarla yenisiyle değiştirilmesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Key Derivation Function (PBKDF2 / Argon2 / bcrypt)",
+    "tr": "Anahtar Türetme Fonksiyonu",
+    "desc": "Kullanıcı parolalarını kaba kuvvet saldırılarına karşı yavaşlatılmış ve tuzlanmış güçlü özetlere veya şifreleme anahtarlarına dönüştüren algoritmalardır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Digital Certificate",
+    "tr": "Dijital Sertifika",
+    "desc": "Bir açık anahtarın belirli bir web sitesine, kuruma veya kullanıcıya ait olduğunu güvenilir bir sertifika otoritesi imzasıyla doğrulayan elektronik belgedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "X.509",
+    "tr": "X.509 Sertifika Standardı",
+    "desc": "HTTPS, VPN ve e-posta güvenliğinde kullanılan açık anahtarlı dijital sertifikaların alanlarını ve formatını tanımlayan uluslararası standarttır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "CSR (Certificate Signing Request)",
+    "tr": "Sertifika İmzalama İsteği",
+    "desc": "Bir sunucunun dijital sertifika alabilmek için açık anahtarını ve alan adı bilgilerini içerecek şekilde sertifika otoritesine gönderdiği başvuru dosyasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "CRL (Certificate Revocation List)",
+    "tr": "Sertifika İptal Listesi",
+    "desc": "Özel anahtarı çalındığı veya geçerliliği sonlandırıldığı için artık güvenilmemesi gereken iptal edilmiş sertifikaların sertifika otoritesince yayımlanan listesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "OCSP",
+    "tr": "Çevrimiçi Sertifika Durum Protokolü",
+    "desc": "Büyük iptal listelerini indirmek yerine tek bir dijital sertifikanın geçerli olup olmadığını sertifika otoritesine anlık olarak sorgulayan protokoldür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Certificate Pinning",
+    "tr": "Sertifika Sabitleme",
+    "desc": "Bir uygulamanın yalnızca önceden tanımlı belirli sunucu sertifikasını veya açık anahtarını kabul ederek sahte CA kaynaklı MITM saldırılarını engellemesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Self-Signed Certificate",
+    "tr": "Kendinden İmzalı Sertifika",
+    "desc": "Güvenilir bir üçüncü taraf sertifika otoritesi yerine doğrudan sunucunun kendi özel anahtarıyla imzaladığı, genellikle test ortamlarında kullanılan sertifikadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Root CA",
+    "tr": "Kök Sertifika Otoritesi",
+    "desc": "Açık anahtar altyapısında güven zincirinin en tepesinde yer alan ve işletim sistemleri ile tarayıcılarda yerleşik olarak güvenilen en üst otoritedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Intermediate CA",
+    "tr": "Ara Sertifika Otoritesi",
+    "desc": "Kök otoritenin özel anahtarını çevrimdışı koruyabilmek için son kullanıcı ve sunucu sertifikalarını imzalama görevini üstlenen ara güven katmanıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Perfect Forward Secrecy (PFS)",
+    "tr": "Mükemmel İleri Gizlilik",
+    "desc": "Her oturum için geçici anahtarlar üreterek sunucunun uzun vadeli özel anahtarı gelecekte ele geçirilse bile geçmiş trafiğin çözülememesini sağlayan özelliktir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Cipher Suite",
+    "tr": "Şifreleme Paketi",
+    "desc": "TLS bağlantısında kullanılacak anahtar değişimi, kimlik doğrulama, simetrik şifreleme ve özet algoritmalarının birlikte oluşturduğu güvenlik kombinasyonudur.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "End-to-End Encryption (E2EE)",
+    "tr": "Uçtan Uca Şifreleme",
+    "desc": "Mesajların yalnızca gönderici ve alıcı cihazlarında çözülmesini sağlayarak aracı servis sağlayıcıların dahi içeriği okumasını engelleyen şifreleme modelidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Data at Rest",
+    "tr": "Durağan Veri",
+    "desc": "Disklerde, veritabanlarında veya yedekleme ünitelerinde depolanan ve fiziksel hırsızlığa karşı tam disk veya veritabanı şifrelemesiyle korunan verilerdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Data in Transit",
+    "tr": "Aktarım Halindeki Veri",
+    "desc": "Ağ veya internet üzerinden bir noktadan diğerine iletilen ve dinlenmeye karşı TLS, IPsec veya SSH protokolleriyle korunan verilerdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Data in Use",
+    "tr": "Kullanım Halindeki Veri",
+    "desc": "İşlemci veya RAM üzerinde aktif olarak işlenen ve gizli bilgi işlem (Confidential Computing) ile donanım enklavları kullanılarak korunan verilerdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Homomorphic Encryption",
+    "tr": "Homomorfik Şifreleme",
+    "desc": "Verinin şifresini çözmeden doğrudan şifreli hali üzerinde matematiksel hesaplama yapılmasına olanak tanıyan gelişmiş gizlilik koruyucu kriptografi türüdür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Quantum Cryptography",
+    "tr": "Kuantum Kriptografi",
+    "desc": "Kuantum mekaniği ilkelerini kullanarak anahtar dağıtımı sırasında hattın dinlenip dinlenmediğini fiziksel olarak tespit edebilen güvenlik yaklaşımıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Post-Quantum Cryptography (PQC)",
+    "tr": "Kuantum Sonrası Kriptografi",
+    "desc": "Gelecekteki güçlü kuantum bilgisayarların RSA ve ECC gibi algoritmaları kırma tehdidine karşı klasik sistemlerde çalışabilen dayanıklı yeni nesil algoritmalardır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Zero-Knowledge Proof (ZKP)",
+    "tr": "Sıfır Bilgi İspatı",
+    "desc": "Bir tarafın gizli bilginin kendisini açıklamadan o bilgiye sahip olduğunu matematiksel olarak karşı tarafa kanıtlayabilmesini sağlayan protokoldür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Non-Repudiation",
+    "tr": "İnkâr Edilemezlik",
+    "desc": "Dijital imza ve güvenli günlük kayıtları sayesinde bir işlemi gerçekleştiren kişinin sonradan o eylemi yapmadığını iddia edememesi ilkesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Plaintext",
+    "tr": "Düz Metin",
+    "desc": "Şifreleme algoritmasına girdi olarak verilen veya şifresi çözüldükten sonra elde edilen okunabilir durumdaki ham veridir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Ciphertext",
+    "tr": "Şifreli Metin",
+    "desc": "Düz metnin bir şifreleme algoritması ve anahtar kullanılarak yetkisiz kişilerce anlaşılamayacak biçime dönüştürülmüş çıktısıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Cryptanalysis",
+    "tr": "Kriptanaliz",
+    "desc": "Şifreleme algoritmalarındaki matematiksel zayıflıkları veya uygulama hatalarını analiz ederek anahtara ya da düz metne ulaşmaya çalışma bilimidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Collision Attack",
+    "tr": "Çakışma Saldırısı",
+    "desc": "Bir özet fonksiyonunda tamamen farklı iki girdinin aynı hash değerini üretmesini bularak dijital imza veya dosya bütünlüğünü yanıltma saldırısıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Birthday Attack",
+    "tr": "Doğum Günü Saldırısı",
+    "desc": "Doğum günü paradoksu olasılık hesabından yararlanarak bir özet algoritmasında beklenenden çok daha az denemeyle çakışma bulmayı hedefleyen kriptanaliz yöntemidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Side-Channel Attack",
+    "tr": "Yan Kanal Saldırısı",
+    "desc": "Algoritmanın matematiğini kırmak yerine cihazın güç tüketimi, elektromanyetik yayılımı veya işlem süresi gibi fiziksel sızıntılarından şifreleme anahtarını çıkarma saldırısıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 3,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Brute-Force Key Space",
+    "tr": "Kaba Kuvvet Anahtar Uzayı",
+    "desc": "Bir şifreleme algoritmasında belirli bir anahtar uzunluğu için denenebilecek tüm olası anahtar kombinasyonlarının toplam büyüklüğüdür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "ABAC (Attribute-Based Access Control)",
+    "tr": "Öznitelik Tabanlı Erişim Kontrolü",
+    "desc": "Erişim kararlarını yalnızca role göre değil kullanıcı departmanı, cihaz durumu, konum ve zaman gibi dinamik özniteliklere göre veren yetkilendirme modelidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "MAC (Mandatory Access Control)",
+    "tr": "Zorunlu Erişim Kontrolü",
+    "desc": "Erişim izinlerinin kullanıcılar yerine merkezi sistem politikaları ve gizlilik etiketleriyle sıkı biçimde belirlendiği, askeri ve kritik sistemlerde kullanılan modeldir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "DAC (Discretionary Access Control)",
+    "tr": "İsteğe Bağlı Erişim Kontrolü",
+    "desc": "Bir dosya veya kaynağın sahibinin diğer kullanıcılara hangi okuma ve yazma izinlerini vereceğine kendisinin karar verebildiği esnek erişim modelidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "PAM (Privileged Access Management)",
+    "tr": "Ayrıcalıklı Erişim Yönetimi",
+    "desc": "Sistem yöneticisi ve root gibi yüksek yetkili hesapların parolalarını kasada saklayan, oturumlarını kaydeden ve erişimlerini denetleyen güvenlik çözümüdür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Just-in-Time Access (JIT)",
+    "tr": "Tam Zamanında Yetkilendirme",
+    "desc": "Kullanıcılara sürekli yönetici yetkisi tanımlamak yerine yalnızca belirli bir görev süresince geçici olarak ayrıcalık verilip sonra otomatik geri alınmasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Identity Provider (IdP)",
+    "tr": "Kimlik Sağlayıcı",
+    "desc": "Kullanıcı kimliklerini merkezi olarak doğrulayan ve bağlı uygulamalara güvenilir kimlik belirteçleri sunan Entra ID veya Okta benzeri hizmettir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SAML",
+    "tr": "Güvenlik Onay İşaretleme Dili",
+    "desc": "Kurumsal tek oturum açma (SSO) senaryolarında kimlik sağlayıcı ile servis sağlayıcı arasında XML tabanlı kimlik doğrulama verisi taşıyan açık standarttır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SCIM",
+    "tr": "Alanlar Arası Kimlik Yönetimi Sistemi",
+    "desc": "Kurumsal kimlik sağlayıcı ile bulut uygulamaları arasında kullanıcı hesabı açma, güncelleme ve işten ayrılınca kapatma işlemlerini otomatikleştiren standarttır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Identity Federation",
+    "tr": "Kimlik Federasyonu",
+    "desc": "Farklı kurumların veya güvenlik alanlarının ortak güven anlaşmaları kurarak kullanıcıların tek bir kurumsal kimlikle dış sistemlere erişmesini sağlamasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "FIDO2 / WebAuthn",
+    "tr": "FIDO2 / WebAuthn Kimlik Doğrulama",
+    "desc": "Parola yerine açık anahtarlı kriptografi ve donanım güvenlik anahtarları kullanarak oltalama saldırılarına dayanıklı kimlik doğrulama sunan modern standarttır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Passkey",
+    "tr": "Geçiş Anahtarı",
+    "desc": "FIDO2 altyapısı üzerine kurulu, parolaların yerini alan ve biyometri veya cihaz PIN'i ile korunan oltalama dirençli dijital kimlik bilgisidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Hardware Token",
+    "tr": "Donanım Güvenlik Anahtarı",
+    "desc": "YubiKey veya tek kullanımlık şifre üreten cihazlar gibi çok faktörlü kimlik doğrulamada sahip olunan fiziksel faktör olarak kullanılan güvenlik donanımıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Biometrics",
+    "tr": "Biyometrik Doğrulama",
+    "desc": "Parmak izi, yüz tanıma veya iris taraması gibi kişinin benzersiz fiziksel özelliklerini kullanarak kimlik doğrulaması yapan faktör türüdür.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Account Lockout Policy",
+    "tr": "Hesap Kilitleme Politikası",
+    "desc": "Belirli sayıda art arda hatalı parola girişinden sonra kaba kuvvet saldırılarını durdurmak amacıyla kullanıcı hesabını geçici olarak kilitleyen kuraldır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Password Complexity",
+    "tr": "Parola Karmaşıklığı",
+    "desc": "Tahmin edilmesini zorlaştırmak için parolaların minimum uzunluk ile büyük-küçük harf, rakam ve özel karakter içermesini şart koşan güvenlik politikasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "NIST CSF",
+    "tr": "NIST Siber Güvenlik Çerçevesi",
+    "desc": "Kurumların siber güvenlik risklerini Yönet, Tanımla, Koru, Tespit Et, Müdahale Et ve Kurtar işlevleriyle yapılandırmasını sağlayan uluslararası rehberdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "NIST SP 800-53",
+    "tr": "NIST SP 800-53 Güvenlik Kontrolleri",
+    "desc": "Kamu ve kurumsal bilgi sistemleri için teknik, operasyonel ve yönetsel güvenlik ile gizlilik kontrollerini ayrıntılı biçimde kataloglayan standarttır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "CIS Controls",
+    "tr": "CIS Güvenlik Kontrolleri",
+    "desc": "En yaygın siber saldırıları engellemek için önceliklendirilmiş, uygulanabilir ve ölçülebilir 18 kritik güvenlik savunma önleminden oluşan çerçevedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "OWASP ASVS",
+    "tr": "OWASP Uygulama Güvenliği Doğrulama Standardı",
+    "desc": "Web uygulamalarının ve API'lerin güvenlik gereksinimlerini tasarlamak, geliştirmek ve test etmek için kullanılan üç seviyeli teknik doğrulama çerçevesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SOC 2",
+    "tr": "SOC 2 Denetim Raporu",
+    "desc": "Bulut ve hizmet sağlayıcıların müşteri verilerini güvenlik, erişilebilirlik, işlem bütünlüğü, gizlilik ve mahremiyet ilkelerine göre koruduğunu kanıtlayan bağımsız denetim standardıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "HIPAA",
+    "tr": "ABD Sağlık Verileri Gizlilik Yasası",
+    "desc": "Hasta sağlık kayıtlarının (PHI) gizliliğini, bütünlüğünü ve güvenliğini korumaya yönelik kuralları belirleyen Amerika Birleşik Devletleri mevzuatıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "GDPR",
+    "tr": "AB Genel Veri Koruma Tüzüğü",
+    "desc": "Avrupa Birliği vatandaşlarının kişisel verilerinin işlenmesi, saklanması ve ihlal bildirimi konusunda sıkı kurallar ve ağır yaptırımlar getiren düzenlemedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "KVKK",
+    "tr": "Kişisel Verilerin Korunması Kanunu",
+    "desc": "Türkiye'de 6698 sayılı kanun kapsamında kişisel verilerin işlenmesinde bireylerin temel hak ve özgürlüklerini korumayı ve veri sorumlularının yükümlülüklerini düzenleyen yasadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "VERBİS",
+    "tr": "Veri Sorumluları Sicil Bilgi Sistemi",
+    "desc": "KVKK kapsamında belirli kriterleri sağlayan kurumların hangi kişisel verileri ne amaçla işlediklerini kamuya açık biçimde beyan etmek zorunda oldukları kayıt sistemidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "5651 Sayılı Kanun",
+    "tr": "İnternet Ortamında Yapılan Yayınların Düzenlenmesi Kanunu",
+    "desc": "Türkiye'de internet erişim, yer ve toplu kullanım sağlayıcılarının trafik günlüklerini zaman damgasıyla saklama ve içerik sorumluluğu yükümlülüklerini düzenleyen yasadır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "USOM",
+    "tr": "Ulusal Siber Olaylara Müdahale Merkezi",
+    "desc": "BTK bünyesinde faaliyet gösteren, Türkiye'nin ulusal siber güvenliğini koordine eden, tehdit istihbaratı yayımlayan ve SOME'leri yöneten merkezi kurumdur.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "SOME",
+    "tr": "Siber Olaylara Müdahale Ekibi",
+    "desc": "Kritik altyapı kurumları ve kamu kuruluşları bünyesinde siber saldırılara karşı önlem almak ve USOM ile koordineli olay müdahalesi yürütmek üzere kurulan ekiplerdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "TCK Bilişim Suçları",
+    "tr": "Türk Ceza Kanunu Bilişim Suçları",
+    "desc": "5237 sayılı TCK'nın 243-246. maddelerinde bilişim sistemine yetkisiz girme, sistemi engelleme veya verileri yok etme gibi suçları ve cezalarını düzenleyen hükümlerdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "BDDK Bilgi Sistemleri Yönetmeliği",
+    "tr": "BDDK Bankacılık Bilgi Sistemleri Mevzuatı",
+    "desc": "Türkiye'deki bankaların bilgi güvenliği, sızma testi, olay yönetimi, iş sürekliliği ve elektronik bankacılık kontrollerine ilişkin uymak zorunda olduğu yasal düzenlemedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Business Continuity Plan (BCP)",
+    "tr": "İş Sürekliliği Planı",
+    "desc": "Siber saldırı veya doğal afet gibi büyük kesintiler sırasında kurumun kritik iş süreçlerini aksatmadan sürdürebilmesi için hazırlanan kapsamlı operasyon planıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Business Impact Analysis (BIA)",
+    "tr": "İş Etki Analizi",
+    "desc": "Kurumdaki hangi sistemlerin kritik olduğunu, kesinti maliyetlerini ve kabul edilebilir kurtarma hedeflerini (RTO/RPO) belirleyen analiz çalışmasıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Risk Matrix",
+    "tr": "Risk Matrisi",
+    "desc": "Güvenlik risklerini gerçekleşme olasılığı ve yaratacağı etki eksenlerinde görselleştirerek önceliklendirme yapmaya yarayan değerlendirme tablosudur.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Inherent Risk",
+    "tr": "Doğal (Kalıtsal) Risk",
+    "desc": "Herhangi bir güvenlik kontrolü veya önlemi uygulanmadan önce bir varlığın veya sürecin doğası gereği taşıdığı ham risk seviyesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Residual Risk",
+    "tr": "Artık (Kalan) Risk",
+    "desc": "Güvenlik önlemleri ve kontrolleri uygulandıktan sonra tamamen ortadan kaldırılamayan ve yönetimin takip etmesi gereken kalan risk miktarıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Risk Acceptance",
+    "tr": "Risk Kabulü",
+    "desc": "Bir riski azaltma maliyetinin olası zarardan yüksek olduğu durumlarda yönetimin bilinçli ve yazılı onayla o riski üstlenme kararıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Risk Transfer",
+    "tr": "Risk Transferi",
+    "desc": "Olası bir siber olayın finansal veya operasyonel yükünü siber güvenlik sigortası ya da dış kaynak sözleşmesi yoluyla üçüncü bir tarafa devretme stratejisidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Security Audit",
+    "tr": "Güvenlik Denetimi",
+    "desc": "Kurumun bilgi sistemlerinin belirlenen güvenlik politikalarına, ISO 27001 standartlarına veya yasal mevzuata uygunluğunu ölçen sistematik incelemedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Penetration Test Policy",
+    "tr": "Sızma Testi Politikası",
+    "desc": "Kurumsal sızma testlerinin kapsamını, sıklığını, yasal izin kurallarını ve raporlanan bulguların kapatılma sürelerini tanımlayan yönetişim belgesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Data Classification",
+    "tr": "Veri Sınıflandırma",
+    "desc": "Kurumsal verileri hassasiyet düzeyine göre Halka Açık, Kurum İçi, Gizli ve Çok Gizli gibi kategorilere ayırarak uygun koruma kontrollerini belirleme sürecidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Data Masking",
+    "tr": "Veri Maskeleme",
+    "desc": "Kredi kartı veya kimlik numarası gibi hassas alanları test ortamlarında veya ekranlarda yıldızlayarak ya da sahte değerlerle değiştirerek gizleme tekniğidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Tokenization",
+    "tr": "Belirteçleştirme (Tokenizasyon)",
+    "desc": "Hassas kart veya müşteri verisini anlamlı olmayan rastgele bir belirteçle değiştirip gerçek veriyi izole bir kasada saklayarak uyumluluk kapsamını daraltma yöntemidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Anonymization",
+    "tr": "Anonimleştirme",
+    "desc": "Kişisel verilerin başka verilerle eşleştirilse dahi hiçbir surette belirli bir gerçek kişiyle ilişkilendirilemeyecek şekilde kalıcı olarak dönüştürülmesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Pseudonymization",
+    "tr": "Takma Adlandırma",
+    "desc": "Kişisel verilerdeki doğrudan tanımlayıcıları ayrı saklanan bir eşleştirme tablosu yardımıyla takma kodlarla değiştirerek gizlilik riskini azaltan yöntemdir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "NDA (Non-Disclosure Agreement)",
+    "tr": "Gizlilik Sözleşmesi",
+    "desc": "Çalışanların, tedarikçilerin veya sızma testi uzmanlarının eriştiği gizli kurumsal bilgileri üçüncü taraflarla paylaşmasını hukuken yasaklayan sözleşmedir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Separation of Duties (SoD)",
+    "tr": "Görevler Ayrılığı İlkesi",
+    "desc": "Hata veya suistimali önlemek amacıyla kritik bir işlemin başlatma, onaylama ve denetleme adımlarının tek bir kişide toplanmayıp farklı rollere bölünmesidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 2,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Veri Sorumlusu (Data Controller)",
+    "tr": "Veri Sorumlusu",
+    "desc": "KVKK ve GDPR kapsamında kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin güvenliğinden hukuken sorumlu gerçek veya tüzel kişidir.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  },
+  {
+    "term": "Açık Rıza (Explicit Consent)",
+    "tr": "Açık Rıza",
+    "desc": "KVKK uyarınca kişisel verinin işlenmesine yönelik belirli bir konuya ilişkin, bilgilendirmeye dayanan ve özgür iradeyle açıklanan onay beyanıdır.",
+    "unit": "kriptografi-uyumluluk",
+    "level": 1,
+    "source": "SiberLingo Kripto & Mevzuat"
+  }
+]

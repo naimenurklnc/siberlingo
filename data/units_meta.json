@@ -1,0 +1,142 @@
+[
+  {
+    "id": "soc-siem",
+    "order": 1,
+    "title": "SOC, SIEM & Olay Müdahalesi",
+    "subtitle": "Log analizi, alarm yönetimi, phishing ve 7/24 güvenlik operasyonları",
+    "icon": "🛡️",
+    "color": "#58CC02",
+    "priority": "Kritik",
+    "targetCount": 165
+  },
+  {
+    "id": "ag-telekom",
+    "order": 2,
+    "title": "Ağ Temelleri & Türk Telekom",
+    "subtitle": "TCP/IP, OSI, yönlendirme, güvenlik duvarı ve telekom protokolleri",
+    "icon": "🌐",
+    "color": "#1CB0F6",
+    "priority": "Kritik",
+    "targetCount": 165
+  },
+  {
+    "id": "pentest-saldiri",
+    "order": 3,
+    "title": "Sızma Testi (Pentest) & Red Team",
+    "subtitle": "Keşif, zafiyet istismarı, yetki yükseltme ve saldırı teknikleri",
+    "icon": "🎯",
+    "color": "#FF4B4B",
+    "priority": "Kritik",
+    "targetCount": 165
+  },
+  {
+    "id": "web-api-guvenligi",
+    "order": 4,
+    "title": "Web & API Güvenliği (OWASP)",
+    "subtitle": "OWASP Top 10, HTTP başlıkları, OAuth/JWT ve modern web mimarisi",
+    "icon": "🕸️",
+    "color": "#CE82FF",
+    "priority": "Yüksek",
+    "targetCount": 130
+  },
+  {
+    "id": "windows-ad",
+    "order": 5,
+    "title": "Windows Server & Active Directory",
+    "subtitle": "AD mimarisi, GPO, Kerberos/NTLM, PowerShell ve AD saldırıları",
+    "icon": "🪟",
+    "color": "#00A4EF",
+    "priority": "Yüksek",
+    "targetCount": 120
+  },
+  {
+    "id": "linux-bulut",
+    "order": 6,
+    "title": "Linux, Konteyner & Bulut Güvenliği",
+    "subtitle": "Linux çekirdek/kabuk yönetimi, Docker/K8s, AWS/VPC ve SRE",
+    "icon": "🐧",
+    "color": "#FF9600",
+    "priority": "Yüksek",
+    "targetCount": 130
+  },
+  {
+    "id": "malware-adli",
+    "order": 7,
+    "title": "Zararlı Yazılım & Adli Bilişim",
+    "subtitle": "Malware analizi, tersine mühendislik, YARA ve adli delil inceleme",
+    "icon": "🔬",
+    "color": "#FF6B81",
+    "priority": "Yüksek",
+    "targetCount": 115
+  },
+  {
+    "id": "kriptografi-uyumluluk",
+    "order": 8,
+    "title": "Kriptografi, IAM & Mevzuat",
+    "subtitle": "Şifreleme algoritmaları, PKI, Zero Trust, ISO 27001, KVKK ve USOM",
+    "icon": "🔐",
+    "color": "#2B70C9",
+    "priority": "Yüksek",
+    "targetCount": 115
+  },
+  {
+    "id": "arac-mesleki-ingilizce",
+    "order": 9,
+    "title": "Araç & Hata Mesajı İngilizcesi",
+    "subtitle": "Nmap, Burp, Wireshark, Splunk ve terminaldeki temel hata/durumlar",
+    "icon": "🧰",
+    "color": "#FFC800",
+    "priority": "Kritik",
+    "targetCount": 110
+  },
+  {
+    "id": "rapor-cve-ingilizce",
+    "order": 10,
+    "title": "Rapor & CVE Okuma İngilizcesi",
+    "subtitle": "Pentest, SOC, zafiyet bülteni ve teknik raporlarda en sık geçen ifadeler",
+    "icon": "📄",
+    "color": "#EC4899",
+    "priority": "Kritik",
+    "targetCount": 250
+  },
+  {
+    "id": "uygulama-arayuz-fiiller",
+    "order": 11,
+    "title": "Uygulama Arayüzü & Teknik Fiiller",
+    "subtitle": "Güvenlik uygulamaları, konsollar ve sistem yönetiminde günlük İngilizce",
+    "icon": "⚡",
+    "color": "#14B8A6",
+    "priority": "Kritik",
+    "targetCount": 250
+  },
+  {
+    "id": "temel-bilisim",
+    "order": 12,
+    "title": "Temel Bilişim & Donanım",
+    "subtitle": "İşletim sistemi çekirdeği, bellek, işlemci ve donanım güvenliği",
+    "icon": "💻",
+    "color": "#64748B",
+    "priority": "Temel",
+    "targetCount": 65
+  },
+  {
+    "id": "yazilim-veritabani",
+    "order": 13,
+    "title": "Yazılım, Veritabanı & DevSecOps",
+    "subtitle": "Kod kalitesi, SQL/NoSQL, dağıtık sistemler ve güvenli yazılım geliştirme",
+    "icon": "⚙️",
+    "color": "#10B981",
+    "priority": "Destekleyici",
+    "targetCount": 122
+  },
+  {
+    "id": "ai-yonetisim",
+    "order": 14,
+    "title": "Yapay Zeka Güvenliği & BT Yönetişimi",
+    "subtitle": "LLM güvenliği, büyük veri, ITSM, COBIT ve çevik süreçler",
+    "icon": "🤖",
+    "color": "#8B5CF6",
+    "priority": "Destekleyici",
+    "targetCount": 98
+  }
+]

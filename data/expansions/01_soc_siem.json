@@ -1,0 +1,1082 @@
+[
+  {
+    "term": "SOC Tier 1 (L1 Analyst)",
+    "tr": "1. Seviye SOC Analisti",
+    "desc": "SIEM ekranındaki alarmları ilk inceleyen, yanlış pozitifleri eleyen ve gerçek tehditleri üst seviyeye aktaran başlangıç düzeyi güvenlik analistidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SOC Tier 2 (L2 Analyst)",
+    "tr": "2. Seviye SOC Analisti",
+    "desc": "Tier 1'den aktarılan doğrulanmış olayları derinlemesine araştıran, saldırı kapsamını belirleyen ve müdahale adımlarını yürüten uzman analisttir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SOC Tier 3 (L3 Analyst)",
+    "tr": "3. Seviye SOC Analisti",
+    "desc": "Gelişmiş kalıcı tehditleri proaktif olarak avlayan, zararlı yazılım analizi yapan ve yeni tespit kuralları geliştiren kıdemli güvenlik uzmanıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Alert Triage",
+    "tr": "Alarm Önceliklendirme",
+    "desc": "Gelen güvenlik uyarılarını aciliyet, etki ve doğruluk durumuna göre hızlıca sınıflandırıp ilk aksiyonu belirleme sürecidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "True Positive",
+    "tr": "Doğru Pozitif",
+    "desc": "Güvenlik sisteminin ürettiği alarmın gerçekten bir saldırıya veya politika ihlaline karşılık gelmesi durumudur.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "True Negative",
+    "tr": "Doğru Negatif",
+    "desc": "Normal ve zararsız bir sistem aktivitesinin güvenlik araçları tarafından doğru biçimde tehdit olarak işaretlenmemesi durumudur.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Alert Suppression",
+    "tr": "Alarm Bastırma",
+    "desc": "Bilinen planlı bakımlar veya tekrarlayan zararsız olaylar nedeniyle oluşan gereksiz alarmları belirli koşullarla geçici olarak gizleme işlemidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Shift Handover",
+    "tr": "Vardiya Devir Teslimi",
+    "desc": "7/24 çalışan SOC ekiplerinde açık olayların, kritik alarmların ve bekleyen işlemlerin bir sonraki vardiyaya eksiksiz aktarılması sürecidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Case Management",
+    "tr": "Vaka Yönetimi",
+    "desc": "Güvenlik olaylarının açılışından kapanışına kadar kanıt, not, görev ve çözüm adımlarının merkezi bir platformda takip edilmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "MTTD (Mean Time to Detect)",
+    "tr": "Ortalama Tespit Süresi",
+    "desc": "Bir güvenlik tehdidinin ortama girmesi ile SOC ekibi veya güvenlik araçları tarafından fark edilmesi arasında geçen ortalama süredir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "MTTC (Mean Time to Contain)",
+    "tr": "Ortalama İzolasyon Süresi",
+    "desc": "Tespit edilen bir saldırının yayılmasını durdurmak ve etkilenen sistemleri izole etmek için harcanan ortalama süreyi ölçer.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "MTTA (Mean Time to Acknowledge)",
+    "tr": "Ortalama Üstlenme Süresi",
+    "desc": "Bir alarmın SIEM ekranına düşmesi ile bir SOC analistinin o alarmı incelemeye başlaması arasında geçen ortalama süredir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SLA Breach",
+    "tr": "Hizmet Seviyesi İhlali",
+    "desc": "Bir güvenlik olayına belirlenen sözleşmesel müdahale veya çözüm süresi içinde yanıt verilememesi durumudur.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SOC Maturity Model",
+    "tr": "SOC Olgunluk Modeli",
+    "desc": "Bir güvenlik operasyon merkezinin insan, süreç ve teknoloji yetkinliklerini seviyeler halinde ölçen değerlendirme çerçevesidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "War Room",
+    "tr": "Kriz Odası",
+    "desc": "Kritik bir siber saldırı sırasında teknik ekiplerin ve yöneticilerin hızlı koordinasyon sağlamak için toplandığı fiziksel veya sanal kriz merkezidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Incident Commander",
+    "tr": "Olay Komutanı",
+    "desc": "Büyük ölçekli bir siber olayda tüm müdahale ekiplerini koordine eden, kritik kararları onaylayan ve iletişimi yöneten lider roldür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Tabletop Exercise",
+    "tr": "Masa Başı Tatbikatı",
+    "desc": "Gerçek sistemlere dokunmadan, senaryo tabanlı tartışmalarla olay müdahale planının eksiklerini test eden ekip çalışmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Purple Team",
+    "tr": "Mor Takım",
+    "desc": "Saldırı (Red Team) ve savunma (Blue Team) ekiplerinin birlikte çalışarak tespit kurallarını ve savunma boşluklarını iyileştirdiği iş birliği yaklaşımıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Blue Team",
+    "tr": "Mavi Takım",
+    "desc": "Kurum ağını izleyen, saldırıları tespit eden, olaylara müdahale eden ve sistemleri sıkılaştıran savunma odaklı güvenlik ekibidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Red Team",
+    "tr": "Kırmızı Takım",
+    "desc": "Gerçek saldırganların yöntemlerini taklit ederek kurumun savunma, tespit ve müdahale kabiliyetlerini test eden ofansif güvenlik ekibidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Breach and Attack Simulation (BAS)",
+    "tr": "İhlal ve Saldırı Simülasyonu",
+    "desc": "Güvenlik kontrollerinin ve SIEM kurallarının etkinliğini doğrulamak için ortama otomatik ve zararsız saldırı senaryoları gönderen platformdur.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Continuous Monitoring",
+    "tr": "Sürekli İzleme",
+    "desc": "Ağ trafiği, uç noktalar ve bulut kaynaklarının güvenlik tehditleri ile yapılandırma sapmalarına karşı kesintisiz olarak denetlenmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SPF (Sender Policy Framework)",
+    "tr": "Gönderici Politika Çerçevesi",
+    "desc": "Bir alan adı adına hangi IP adreslerinin e-posta göndermeye yetkili olduğunu DNS TXT kaydıyla tanımlayan e-posta doğrulama mekanizmasıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "DKIM (DomainKeys Identified Mail)",
+    "tr": "Alan Adı Anahtarıyla İmzalanmış Posta",
+    "desc": "Gönderilen e-postaların kriptografik imza ile doğrulanmasını sağlayarak iletinin yolda değiştirilmediğini kanıtlayan protokoldür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "DMARC",
+    "tr": "Alan Adı Tabanlı İleti Doğrulama",
+    "desc": "SPF ve DKIM kontrollerinden geçemeyen sahte e-postaların reddedilmesi veya karantinaya alınması için alıcı sunuculara politika bildiren standarttır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Email Header",
+    "tr": "E-posta Başlığı",
+    "desc": "Bir e-postanın geçtiği sunucuları, gönderici IP adresini ve SPF/DKIM/DMARC doğrulama sonuçlarını içeren teknik üst veridir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Spoofed Sender",
+    "tr": "Taklit Edilmiş Gönderici",
+    "desc": "Saldırganın alıcıyı kandırmak amacıyla e-postanın görünen gönderici adresini güvenilir bir kurum veya yönetici gibi göstermesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "BEC (Business Email Compromise)",
+    "tr": "Kurumsal E-posta Ele Geçirme",
+    "desc": "Saldırganların kurumsal e-posta hesaplarını ele geçirerek veya taklit ederek finans ekiplerini sahte para transferine ikna ettiği dolandırıcılık türüdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Spear Phishing",
+    "tr": "Hedefli Oltalama",
+    "desc": "Belirli bir kişi veya departman hakkında toplanan özel bilgilerle kişiselleştirilerek hazırlanan yüksek ikna gücüne sahip oltalama saldırısıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Whaling",
+    "tr": "Üst Düzey Yönetici Oltalaması",
+    "desc": "CEO, CFO gibi yüksek yetkili yöneticileri doğrudan hedef alarak kritik veri veya mali onay elde etmeye çalışan özel oltalama türüdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Smishing",
+    "tr": "SMS Oltalaması",
+    "desc": "Kısa mesaj yoluyla zararlı bağlantılar göndererek kullanıcıların kimlik bilgilerini veya banka verilerini çalmayı amaçlayan sosyal mühendislik saldırısıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Vishing",
+    "tr": "Sesli Oltalama",
+    "desc": "Telefon araması veya sesli mesajla banka, polis ya da BT destek personeli kılığına girerek hassas bilgi toplamaya çalışan saldırı yöntemidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Lookalike Domain",
+    "tr": "Benzer Alan Adı",
+    "desc": "Kullanıcıları yanıltmak için gerçek bir kurumun alan adına görsel olarak çok benzeyen harf veya uzantılarla kaydedilen sahte alan adıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Typosquatting",
+    "tr": "Yazım Hatası Avcılığı",
+    "desc": "Popüler web sitelerinin sık yapılan yazım hatalı hallerini satın alarak kullanıcıları oltalama veya zararlı yazılım sayfalarına yönlendirme tekniğidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Email Quarantine",
+    "tr": "E-posta Karantinası",
+    "desc": "Şüpheli ek veya oltalama belirtisi taşıyan iletilerin kullanıcının gelen kutusuna ulaşmadan izole bir alanda bekletilmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Secure Email Gateway (SEG)",
+    "tr": "Güvenli E-posta Ağ Geçidi",
+    "desc": "Kuruma gelen ve kurumdan giden tüm e-posta trafiğini spam, oltalama ve zararlı eklere karşı filtreleyen güvenlik cihazı veya bulut servisidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Malicious Attachment",
+    "tr": "Zararlı E-posta Eki",
+    "desc": "Açıldığında makro çalıştıran veya zararlı yazılım indiren, genellikle fatura ya da kargo belgesi görünümündeki tehlikeli e-posta dosyasıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Credential Harvesting",
+    "tr": "Kimlik Bilgisi Toplama",
+    "desc": "Sahte giriş sayfaları veya zararlı yazılımlar aracılığıyla kullanıcı adları, parolalar ve oturum çerezlerinin sistematik biçimde ele geçirilmesidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Brand Impersonation",
+    "tr": "Marka Taklidi",
+    "desc": "Saldırganların tanınmış bir markanın logosunu, renklerini ve dilini kopyalayarak kurbanlarda güven oluşturup oltalama yapmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Link Rewriting",
+    "tr": "Bağlantı Yeniden Yazma",
+    "desc": "E-posta güvenlik sisteminin ileti içindeki URL'leri kendi güvenlik sunucusundan geçecek şekilde dönüştürüp tıklama anında kontrol etmesidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Return-Path",
+    "tr": "Dönüş Adresi",
+    "desc": "Teslim edilemeyen e-postaların geri döneceği adresi belirten ve sahte gönderici analizinde From alanıyla karşılaştırılan e-posta başlık alanıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "X-Originating-IP",
+    "tr": "Kaynak İstemci IP Başlığı",
+    "desc": "E-postayı ilk oluşturan istemcinin IP adresini gösteren ve oltalama incelemelerinde gerçek gönderici konumunu bulmaya yarayan başlık bilgisidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Parsing",
+    "tr": "Log Ayrıştırma",
+    "desc": "Ham günlük kayıtlarını kaynak IP, kullanıcı adı ve zaman damgası gibi anlamlı ve sorgulanabilir alanlara bölme işlemidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Normalization",
+    "tr": "Log Normalleştirme",
+    "desc": "Farklı marka güvenlik cihazlarından gelen logları SIEM içinde ortak bir şema ve alan adlandırmasına dönüştürme sürecidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Retention",
+    "tr": "Log Saklama",
+    "desc": "Yasal uyumluluk ve geriye dönük adli analiz gereksinimleri doğrultusunda güvenlik kayıtlarının belirli süre boyunca arşivlenmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Aggregation",
+    "tr": "Log Toplama ve Birleştirme",
+    "desc": "Dağıtık sunucu, ağ cihazı ve uygulamalardan gelen günlük kayıtlarının tek bir merkezi depoda birleştirilmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Forwarding",
+    "tr": "Log Yönlendirme",
+    "desc": "Uç nokta veya sunucularda üretilen olay kayıtlarının ajanlar ya da Syslog aracılığıyla merkezi SIEM sistemine iletilmesidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Collector",
+    "tr": "Log Toplayıcı",
+    "desc": "Farklı kaynaklardan logları toplayıp tamponlayan, sıkıştıran ve merkezi SIEM altyapısına güvenilir şekilde aktaran ara bileşendir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Log Enrichment",
+    "tr": "Log Zenginleştirme",
+    "desc": "Ham olay kayıtlarına coğrafi konum, varlık kritikliği veya tehdit istihbaratı gibi ek bağlam bilgilerinin otomatik eklenmesidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Sysmon",
+    "tr": "Sistem İzleyici (Sysmon)",
+    "desc": "Windows sistemlerinde süreç oluşturma, ağ bağlantısı ve dosya değişikliği gibi ayrıntılı olayları kaydederek SOC görünürlüğünü artıran Microsoft aracıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Windows Event ID",
+    "tr": "Windows Olay Kimliği",
+    "desc": "Windows işletim sisteminde oturum açma (4624) veya başarısız giriş (4625) gibi her güvenlik olayını benzersiz biçimde tanımlayan sayısal koddur.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Sigma Rules",
+    "tr": "Sigma Kuralları",
+    "desc": "Farklı SIEM platformlarına dönüştürülebilen, YAML formatında yazılmış üreticiden bağımsız açık kaynaklı tespit kuralı standardıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "KQL (Kusto Query Language)",
+    "tr": "Kusto Sorgu Dili",
+    "desc": "Microsoft Sentinel ve Defender platformlarında büyük hacimli güvenlik loglarını hızlıca sorgulamak ve tehdit avı yapmak için kullanılan dildir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SPL (Search Processing Language)",
+    "tr": "Splunk Arama İşleme Dili",
+    "desc": "Splunk SIEM ortamında log filtreleme, istatistik çıkarma ve korelasyon kuralları oluşturmak için kullanılan boru hattı tabanlı sorgu dilidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Use Case Engineering",
+    "tr": "Tespit Senaryosu Mühendisliği",
+    "desc": "Kuruma özgü tehditleri belirleyip uygun log kaynaklarıyla SIEM üzerinde işlevsel tespit kuralları ve müdahale akışları tasarlama sürecidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Detection Engineering",
+    "tr": "Tespit Mühendisliği",
+    "desc": "Tehdit istihbaratı ve saldırı tekniklerine dayanarak yüksek doğruluklu, düşük gürültülü tespit kurallarını sürekli geliştirme ve test etme disiplinidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Correlation Engine",
+    "tr": "Korelasyon Motoru",
+    "desc": "Birden fazla kaynaktan gelen ayrı olayları zaman ve mantık kurallarıyla ilişkilendirerek karmaşık saldırı örüntülerini yakalayan SIEM bileşenidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Security Dashboard",
+    "tr": "Güvenlik Gösterge Paneli",
+    "desc": "Kritik alarmları, log hacmini, açık vakaları ve SOC performans metriklerini görsel grafiklerle anlık olarak sunan izleme ekranıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Allowlist (Whitelist)",
+    "tr": "İzin Verilenler Listesi",
+    "desc": "Güvenilir olduğu doğrulanan IP adresi, alan adı veya uygulamaların güvenlik engellemelerinden muaf tutulmasını sağlayan listedir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Denylist (Blacklist)",
+    "tr": "Engellenenler Listesi",
+    "desc": "Zararlı olduğu bilinen IP adresi, dosya özeti veya alan adlarının güvenlik sistemleri tarafından otomatik olarak engellendiği listedir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Baseline",
+    "tr": "Normal Davranış Temeli",
+    "desc": "Bir sistemin, kullanıcının veya ağın normal çalışma koşullarındaki tipik trafik ve aktivite profilini tanımlayan referans ölçüttür.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Anomaly Detection",
+    "tr": "Anomali Tespiti",
+    "desc": "Belirlenen normal davranış temelinden sapma gösteren olağan dışı giriş saatleri, trafik artışları veya süreç hareketlerini yakalama yöntemidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Behavioral Analysis",
+    "tr": "Davranışsal Analiz",
+    "desc": "Dosya imzalarına bakmak yerine bir programın veya kullanıcının çalışma anındaki eylemlerini inceleyerek bilinmeyen tehditleri tespit etme tekniğidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Rule Tuning",
+    "tr": "Kural İnce Ayarı",
+    "desc": "SIEM tespit kurallarındaki eşik değerleri ve istisnaları optimize ederek yanlış pozitif alarmları azaltma çalışmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Alert Storm",
+    "tr": "Alarm Fırtınası",
+    "desc": "Hatalı bir kural, ağ kesintisi veya büyük bir saldırı nedeniyle kısa sürede binlerce alarmın SIEM kuyruğunu doldurması durumudur.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Cold Storage",
+    "tr": "Soğuk Depolama",
+    "desc": "Eski güvenlik loglarının düşük maliyetle uzun süre arşivlendiği ancak sorgulama süresi daha yavaş olan depolama katmanıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Hot Storage",
+    "tr": "Sıcak Depolama",
+    "desc": "Güncel ve sık sorgulanan güvenlik loglarının anlık alarm ve hızlı analiz için yüksek performanslı disklerde tutulduğu katmandır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Audit Trail",
+    "tr": "Denetim İzi",
+    "desc": "Sistemlerde kimin, ne zaman, hangi işlemi yaptığını kronolojik olarak gösteren ve değiştirilemez biçimde saklanan kayıt zinciridir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Time Synchronization",
+    "tr": "Zaman Senkronizasyonu",
+    "desc": "Farklı sistemlerden gelen logların doğru sırayla ilişkilendirilebilmesi için tüm cihaz saatlerinin NTP ile eşitlenmesidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Detection Gap",
+    "tr": "Tespit Boşluğu",
+    "desc": "Eksik log kaynağı veya yazılmamış kural nedeniyle belirli bir saldırı tekniğinin mevcut güvenlik araçlarınca görülememesi durumudur.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Atomic Indicator",
+    "tr": "Atomik Gösterge",
+    "desc": "Tek başına anlam taşıyan ve daha küçük parçalara bölünemeyen IP adresi, e-posta adresi veya dosya hash'i gibi tehdit bulgusudur.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Heuristic Analysis",
+    "tr": "Sezgisel Analiz",
+    "desc": "Şüpheli kod kalıplarını ve komut yapılarını inceleyerek bilinen imzası olmayan yeni zararlı yazılım varyantlarını tahmin etme yöntemidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Signature-Based Detection",
+    "tr": "İmza Tabanlı Tespit",
+    "desc": "Daha önce tanımlanmış zararlı yazılım hash değerleri veya bilinen saldırı kalıplarıyla eşleştirme yaparak tehdit yakalama tekniğidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Zero-Day Exploit Detection",
+    "tr": "Sıfırıncı Gün İstismar Tespiti",
+    "desc": "Henüz yaması yayınlanmamış açıklıkları hedef alan saldırıların davranışsal analiz ve bellek koruması ile yakalanmasıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Threat Feed",
+    "tr": "Tehdit İstihbaratı Akışı",
+    "desc": "Güncel zararlı IP, alan adı ve dosya özetlerinin güvenlik cihazlarına ve SIEM'e sürekli olarak beslendiği canlı veri kaynağıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Threat Intelligence Platform (TIP)",
+    "tr": "Tehdit İstihbaratı Platformu",
+    "desc": "Farklı kaynaklardan gelen tehdit verilerini toplayan, tekilleştiren, skorlayan ve SIEM/SOAR sistemlerine dağıtan merkezi yazılımdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Enrichment",
+    "tr": "Bağlam Zenginleştirme",
+    "desc": "Bir alarmdaki IP veya dosya özetini VirusTotal, WHOIS ve CMDB gibi kaynaklarla sorgulayarak analiste karar desteği sunma işlemidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "IOC vs IOA",
+    "tr": "İhlal Göstergesi ve Saldırı Göstergesi Farkı",
+    "desc": "IOC saldırı sonrası kalan statik kanıtlara odaklanırken IOA saldırganın gerçekleşmekte olan davranış ve niyetini yakalamaya odaklanır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "IOA (Indicator of Attack)",
+    "tr": "Saldırı Göstergesi",
+    "desc": "Saldırganın kullandığı araçtan bağımsız olarak kimlik hırsızlığı veya yanal hareket gibi aktif saldırı adımlarını gösteren davranışsal kanıttır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "STIX / TAXII",
+    "tr": "Yapısal Tehdit Veri Değişim Standartları",
+    "desc": "STIX tehdit istihbaratını standart bir veri dilinde tanımlarken TAXII bu verilerin kurumlar arasında otomatik paylaşımını sağlayan taşıma protokolüdür.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Cyber Kill Chain",
+    "tr": "Siber Saldırı Zinciri",
+    "desc": "Lockheed Martin tarafından geliştirilen ve bir saldırıyı keşiften veri sızdırmaya kadar yedi aşamada modelleyerek savunma noktalarını belirleyen çerçevedir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Diamond Model",
+    "tr": "Elmas Analiz Modeli",
+    "desc": "Bir siber olayı saldırgan, altyapı, yetenek ve kurban olmak üzere dört temel bileşen üzerinden ilişkilendiren tehdit analizi modelidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "MITRE D3FEND",
+    "tr": "MITRE Savunma Teknikleri Çerçevesi",
+    "desc": "MITRE ATT&CK saldırı tekniklerine karşı uygulanabilecek somut savunma, sertleştirme ve tespit karşı önlemlerini eşleştiren bilgi tabanıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Pyramid of Pain",
+    "tr": "Zorluk Piramidi",
+    "desc": "Hash değerinden TTP'lere doğru çıkıldıkça tespit edilen göstergeleri değiştirmenin saldırgan için ne kadar maliyetli hale geldiğini gösteren modeldir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Threat Actor",
+    "tr": "Tehdit Aktörü",
+    "desc": "Mali kazanç, casusluk veya sabotaj amacıyla siber saldırılar düzenleyen birey, suç örgütü veya devlet destekli gruptur.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "OSINT (Open Source Intelligence)",
+    "tr": "Açık Kaynak İstihbaratı",
+    "desc": "Kamuya açık web siteleri, DNS kayıtları, sosyal medya ve teknik veritabanlarından yasal olarak toplanan güvenlik bilgisidir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Dark Web Monitoring",
+    "tr": "Karanlık Ağ İzleme",
+    "desc": "Kuruma ait sızdırılmış parolaların, müşteri verilerinin veya saldırı planlarının yeraltı forumlarında proaktif olarak aranmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "TLP (Traffic Light Protocol)",
+    "tr": "Trafik Işığı Paylaşım Protokolü",
+    "desc": "Tehdit istihbaratı ve olay raporlarının kimlerle paylaşılabileceğini kırmızı, sarı, yeşil ve beyaz renk kodlarıyla belirleyen gizlilik standardıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Campaign Tracking",
+    "tr": "Saldırı Kampanyası Takibi",
+    "desc": "Benzer altyapı ve teknikler kullanan birden fazla saldırıyı aynı tehdit aktörünün koordineli operasyonu olarak ilişkilendirme çalışmasıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Attribution",
+    "tr": "Saldırı İsnadı (Fail Belirleme)",
+    "desc": "Teknik kanıtlar ve istihbarat bulguları ışığında bir siber saldırının arkasındaki tehdit grubunu veya kaynağı belirleme sürecidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Threat Modeling",
+    "tr": "Tehdit Modelleme",
+    "desc": "Bir sistem veya uygulama mimarisindeki olası saldırı senaryolarını önceden belirleyip uygun güvenlik kontrollerini tasarlama sürecidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Attack Path",
+    "tr": "Saldırı Yolu",
+    "desc": "Saldırganın ilk erişim noktasından kritik hedefe ulaşmak için izleyebileceği zafiyet, yetki ve ağ bağlantısı adımlarının bütünüdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Threat Landscape",
+    "tr": "Tehdit Manzarası",
+    "desc": "Belirli bir sektör veya dönem için güncel saldırı trendlerini, aktif tehdit gruplarını ve yaygın zafiyetleri özetleyen genel görünümdür.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Tactical Threat Intelligence",
+    "tr": "Taktiksel Tehdit İstihbaratı",
+    "desc": "SOC analistlerinin tespit kuralları ve savunma önlemleri geliştirmesi için saldırganların güncel TTP'lerine odaklanan teknik istihbarat türüdür.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "XDR (Extended Detection and Response)",
+    "tr": "Genişletilmiş Tespit ve Müdahale",
+    "desc": "Uç nokta, ağ, e-posta ve bulut telemetrisini tek bir platformda birleştirerek çapraz tehdit tespiti ve otomatik müdahale sağlayan çözümdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "MDR (Managed Detection and Response)",
+    "tr": "Yönetilen Tespit ve Müdahale",
+    "desc": "7/24 tehdit izleme, avcılık ve olay müdahalesi hizmetinin uzman dış güvenlik sağlayıcıları tarafından anahtar teslim sunulmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "NDR (Network Detection and Response)",
+    "tr": "Ağ Tespit ve Müdahale",
+    "desc": "Ağ trafiğini makine öğrenmesi ve davranışsal analizle izleyerek şifreli kanallardaki yanal hareket ve C2 iletişimlerini yakalayan sistemdir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "CASB (Cloud Access Security Broker)",
+    "tr": "Bulut Erişim Güvenlik Aracısı",
+    "desc": "Kullanıcılar ile SaaS bulut uygulamaları arasında durarak gölge BT'yi tespit eden, DLP uygulayan ve erişim politikalarını denetleyen güvenlik katmanıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SASE (Secure Access Service Edge)",
+    "tr": "Güvenli Erişim Hizmet Kenarı",
+    "desc": "SD-WAN ağ yeteneklerini ZTNA, SWG ve CASB gibi bulut tabanlı güvenlik servisleriyle tek bir kenar mimarisinde birleştiren yaklaşımdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "ZTNA (Zero Trust Network Access)",
+    "tr": "Sıfır Güven Ağ Erişimi",
+    "desc": "Kullanıcıya tüm ağ yerine yalnızca kimliği ve cihaz sağlığı doğrulanan belirli uygulamalara en az yetkiyle erişim veren uzaktan erişim modelidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "FIM (File Integrity Monitoring)",
+    "tr": "Dosya Bütünlüğü İzleme",
+    "desc": "Kritik sistem dosyaları ve yapılandırmalar üzerindeki yetkisiz değişiklikleri hash karşılaştırmasıyla tespit edip alarm üreten güvenlik kontrolüdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Endpoint Hardening",
+    "tr": "Uç Nokta Sıkılaştırma",
+    "desc": "Gereksiz servisleri kapatarak, güncel yamaları uygulayarak ve güvenlik politikalarını etkinleştirerek istemci cihazların saldırı yüzeyini küçültmektir.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Deception Technology",
+    "tr": "Aldatma Teknolojisi",
+    "desc": "Ağ içine yerleştirilen sahte kimlik bilgileri, sunucular ve paylaşımlar aracılığıyla saldırganları erken aşamada tuzağa düşüren savunma yaklaşımıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Canary Token",
+    "tr": "Kanarya Belirteci",
+    "desc": "Açıldığında, sorgulandığında veya kullanıldığında SOC ekibine anında yüksek güvenilirlikli alarm gönderen tuzak dosya, bağlantı veya kimlik bilgisidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Application Whitelisting",
+    "tr": "Uygulama İzin Listeleme",
+    "desc": "Uç noktalarda yalnızca önceden onaylanmış ve imzalanmış yazılımların çalışmasına izin vererek bilinmeyen zararlı yazılımları engelleyen kontroldür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Attack Surface Management (ASM)",
+    "tr": "Saldırı Yüzeyi Yönetimi",
+    "desc": "Kurumun internete açık tüm alan adlarını, IP adreslerini ve bulut varlıklarını sürekli keşfedip zafiyetlerini takip etme sürecidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "CSPM (Cloud Security Posture Management)",
+    "tr": "Bulut Güvenlik Duruşu Yönetimi",
+    "desc": "AWS, Azure veya GCP ortamlarındaki hatalı yapılandırmaları ve herkese açık depolama risklerini otomatik tespit eden güvenlik aracıdır.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "PAM (Privileged Access Management)",
+    "tr": "Ayrıcalıklı Erişim Yönetimi",
+    "desc": "Yönetici hesaplarının parolalarını kasada saklayan, oturumları kaydeden ve yetkili erişimleri onay mekanizmasıyla sınırlayan güvenlik çözümüdür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "SOAR Connector",
+    "tr": "SOAR Entegrasyon Bağlayıcısı",
+    "desc": "SOAR platformunun güvenlik duvarı, EDR, Active Directory ve biletleme araçlarıyla API üzerinden otomatik aksiyon almasını sağlayan modüldür.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Automated Remediation",
+    "tr": "Otomatik İyileştirme",
+    "desc": "Yüksek güvenilirlikli bir tehdit tespit edildiğinde SOAR akışıyla IP engelleme veya hesap kilitleme gibi önlemlerin insan beklemeden uygulanmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Data Exfiltration",
+    "tr": "Veri Sızdırma",
+    "desc": "Saldırganın ele geçirdiği hassas kurumsal verileri DNS, HTTPS veya bulut depolama kanalları üzerinden gizlice dışarı aktarmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Living off the Land (LotL)",
+    "tr": "Mevcut Araçlarla Saldırı",
+    "desc": "Saldırganların ek zararlı dosya indirmek yerine PowerShell, WMI veya Certutil gibi meşru işletim sistemi araçlarını kötüye kullanma tekniğidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Persistence Mechanism",
+    "tr": "Kalıcılık Mekanizması",
+    "desc": "Saldırganın sistem yeniden başlasa bile erişimini korumak için zamanlanmış görev, kayıt defteri anahtarı veya servis oluşturma yöntemidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Defense Evasion",
+    "tr": "Savunmadan Kaçınma",
+    "desc": "Saldırganın güvenlik araçlarını devre dışı bırakma, logları silme veya kod gizleme yoluyla tespit edilmekten kaçınmaya çalıştığı MITRE taktiğidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Initial Access",
+    "tr": "İlk Erişim",
+    "desc": "Saldırganın oltalama, zafiyet istismarı veya çalıntı kimlik bilgisi kullanarak hedef kurumsal ağa ilk kez adım attığı aşamadır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Host Isolation",
+    "tr": "Cihaz İzolasyonu",
+    "desc": "Saldırının ağdaki diğer makinelere yayılmasını önlemek için etkilenen bilgisayarın EDR üzerinden yalnızca yönetim konsoluyla konuşacak şekilde ağdan ayrılmasıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Quarantine",
+    "tr": "Karantina",
+    "desc": "Zararlı olduğu tespit edilen bir dosyanın çalıştırılmasını engellemek amacıyla şifrelenerek güvenli ve izole bir alana taşınmasıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Recovery",
+    "tr": "Kurtarma Aşaması",
+    "desc": "Tehdit tamamen temizlendikten sonra etkilenen sistemlerin temiz yedeklerden geri yüklenip izleme altında yeniden hizmete alınmasıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Lessons Learned",
+    "tr": "Alınan Dersler",
+    "desc": "Bir güvenlik olayı kapandıktan sonra müdahale sürecindeki aksaklıkları ve iyileştirme fırsatlarını belirlemek için yapılan değerlendirme toplantısıdır.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Post-Incident Report",
+    "tr": "Olay Sonrası Rapor",
+    "desc": "Saldırının kök nedenini, zaman çizelgesini, etkilenen varlıkları ve gelecekte tekrarlanmaması için alınacak önlemleri belgeleyen resmi rapordur.",
+    "unit": "soc-siem",
+    "level": 1,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Kill Switch",
+    "tr": "Acil Durdurma Anahtarı",
+    "desc": "Zararlı yazılımın çalışmasını durduran belirli bir alan adı kontrolü veya kritik bir saldırıda sistemi anında ağdan kesen acil müdahale mekanizmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Chain of Custody",
+    "tr": "Delil Zinciri",
+    "desc": "Adli bilişim kanıtlarının kim tarafından, ne zaman toplandığını ve korunduğunu kayıt altına alarak hukuki geçerliliğini güvence altına alan süreçtir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Forensic Image",
+    "tr": "Adli Disk İmajı",
+    "desc": "İncelenecek diskin silinmiş veriler dahil birebir bit kopyasının alınması ve hash değeriyle bütünlüğünün doğrulanmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Memory Forensics",
+    "tr": "Bellek Adli Analizi",
+    "desc": "Bilgisayarın RAM dökümünü inceleyerek diskte iz bırakmayan dosyasız zararlı yazılımları, aktif bağlantıları ve şifreleme anahtarlarını ortaya çıkarma tekniğidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Timeline Analysis",
+    "tr": "Zaman Çizelgesi Analizi",
+    "desc": "Farklı sistemlerden elde edilen log ve adli bulguları kronolojik sıraya dizerek saldırganın adım adım hareketlerini yeniden oluşturmaktır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Artifact Collection",
+    "tr": "Adli Bulgu Toplama",
+    "desc": "Olay incelemesi için tarayıcı geçmişi, Prefetch dosyaları, kayıt defteri ve olay günlükleri gibi sistem izlerinin hedef makineden alınmasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Live Response",
+    "tr": "Canlı Müdahale",
+    "desc": "Çalışmakta olan bir uç noktaya uzaktan güvenli oturum açarak uçucu verileri toplama ve anlık müdahale komutları çalıştırma yeteneğidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Blast Radius",
+    "tr": "Etki Yarıçapı",
+    "desc": "Bir güvenlik ihlalinin kurumsal ağda kaç kullanıcıyı, sunucuyu ve iş sürecini etkileyebileceğini ifade eden potansiyel hasar kapsamıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Scope of Compromise",
+    "tr": "İhlal Kapsamı",
+    "desc": "Saldırganın erişim sağladığı tüm hesapların, cihazların ve verilerin eksiksiz olarak belirlenmesi aşamasıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Patient Zero",
+    "tr": "Sıfır Numaralı Hasta (İlk Bulaşma Noktası)",
+    "desc": "Bir zararlı yazılım veya siber saldırının kurumsal ağda ilk olarak bulaştığı ve diğer sistemlere yayıldığı başlangıç cihazıdır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Indicators of Exposure (IOE)",
+    "tr": "Maruziyet Göstergeleri",
+    "desc": "Saldırı gerçekleşmeden önce sistemde bulunan zayıf parola politikası veya yanlış yetki ataması gibi istismara açık güvenlik zafiyetleridir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Ransomware Negotiation",
+    "tr": "Fidye Yazılımı Müzakeresi",
+    "desc": "Fidye saldırısı sonrası hukuk ve olay müdahale uzmanları eşliğinde saldırganın taleplerini değerlendirme ve veri sızıntısı riskini yönetme sürecidir.",
+    "unit": "soc-siem",
+    "level": 3,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Business Continuity Plan (BCP)",
+    "tr": "İş Sürekliliği Planı",
+    "desc": "Büyük bir siber saldırı veya kesinti anında kurumun kritik hizmetlerini alternatif yöntemlerle ayakta tutmasını sağlayan kapsamlı plandır.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Crisis Communication",
+    "tr": "Kriz İletişimi",
+    "desc": "Veri ihlali sırasında yönetim, çalışanlar, müşteriler ve KVKK gibi düzenleyici kurumlara doğru ve zamanında bilgilendirme yapılması sürecidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  },
+  {
+    "term": "Evidence Preservation",
+    "tr": "Kanıt Koruma",
+    "desc": "Olay müdahalesi sırasında sistem kapatılmadan önce RAM, log ve ağ bağlantısı gibi kolayca kaybolabilecek delillerin bozulmadan yedeklenmesidir.",
+    "unit": "soc-siem",
+    "level": 2,
+    "source": "SiberLingo SOC"
+  }
+]

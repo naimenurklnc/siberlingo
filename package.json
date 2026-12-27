@@ -1,0 +1,17 @@
+{
+  "name": "siberlingo",
+  "version": "1.0.0",
+  "description": "SiberLingo - 2040 Terimlik Duolingo Tarzi Siber Guvenlik ve SOC Kariyer Uygulamasi",
+  "private": true,
+  "scripts": {
+    "prepare-www": "node scripts/prepare_www.js",
+    "cap:sync": "npm run prepare-www && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0"
+  }
+}

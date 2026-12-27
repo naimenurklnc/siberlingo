@@ -1,0 +1,322 @@
+[
+  {
+    "term": "TPM",
+    "tr": "Güvenilir Platform Modülü",
+    "desc": "Anakart üzerinde şifreleme anahtarlarını donanımsal olarak saklayan ve sistem bütünlüğünü doğrulayan özel güvenlik yongası.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Secure Boot",
+    "tr": "Güvenli Önyükleme",
+    "desc": "Bilgisayar açılırken yalnızca dijital olarak imzalanmış ve güvenilir işletim sistemi önyükleyicilerinin çalışmasına izin veren UEFI özelliği.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "BitLocker",
+    "tr": "Windows Tam Disk Şifreleme",
+    "desc": "Cihaz çalınsa bile diskteki verilerin yetkisiz okunmasını engellemek için TPM ile birlikte çalışabilen yerleşik Windows şifreleme aracı.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Ring 0 / Ring 3",
+    "tr": "Çekirdek Halkası / Kullanıcı Halkası",
+    "desc": "İşlemci donanımında işletim sistemi çekirdeğinin en yüksek yetkili (Ring 0) ve normal uygulamaların kısıtlı (Ring 3) çalıştığı koruma katmanları.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "User Mode / Kernel Mode",
+    "tr": "Kullanıcı Modu / Çekirdek Modu",
+    "desc": "Uygulamaların donanıma doğrudan erişemediği yalıtılmış çalışma modu ile işletim sisteminin tam yetkili çalıştığı çekirdek modu arasındaki ayrım.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "System Call",
+    "tr": "Sistem Çağrısı (Syscall)",
+    "desc": "Kullanıcı modundaki bir programın dosya okuma veya ağ soketi açma gibi ayrıcalıklı işlemler için işletim sistemi çekirdeğinden hizmet isteme arayüzü.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Interrupt",
+    "tr": "Kesme Sinyali",
+    "desc": "Donanım veya yazılım tarafından işlemciye acil bir olay olduğunu bildirerek mevcut görevi duraklatıp ilgili işleyiciyi çalıştıran sinyal.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Context Switch",
+    "tr": "Bağlam Değiştirme",
+    "desc": "İşletim sisteminin bir sürecin durumunu kaydedip işlemciyi başka bir sürece devrederek çoklu görev yürütmesini sağlayan mekanizma.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Virtual Memory",
+    "tr": "Sanal Bellek",
+    "desc": "Her sürece kendine ait yalıtılmış ve geniş bir bellek adres alanı sunarak fiziksel RAM'i güvenli biçimde yöneten bellek tekniği.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Paging",
+    "tr": "Sayfalama",
+    "desc": "Sanal belleği sabit boyutlu sayfalara bölerek fiziksel RAM ile disk arasında verimli ve yalıtılmış biçimde eşleyen bellek yönetim yöntemi.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Swap Space",
+    "tr": "Takas Alanı",
+    "desc": "Fiziksel RAM dolduğunda aktif olmayan bellek sayfalarının geçici olarak aktarıldığı ve şifrelenmezse hassas veri barındırabilen disk alanı.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "File System (NTFS/ext4/FAT32)",
+    "tr": "Dosya Sistemi",
+    "desc": "Disk üzerindeki dosyaların nasıl saklanacağını, adlandırılacağını ve erişim izinlerinin nasıl tutulacağını belirleyen mantıksal yapı.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "MBR / GPT",
+    "tr": "Ana Önyükleme Kaydı / GUID Bölümleme Tablosu",
+    "desc": "Disk bölümlerinin yerini ve önyükleme bilgilerini tutan eski (MBR) ve modern UEFI uyumlu (GPT) disk bölümleme standartları.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Partition Table",
+    "tr": "Bölümleme Tablosu",
+    "desc": "Fiziksel bir diskin hangi mantıksal bölümlere ayrıldığını, başlangıç noktalarını ve boyutlarını tanımlayan başlık kaydı.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "RAID",
+    "tr": "Bağımsız Diskler Yedekli Dizisi",
+    "desc": "Performansı artırmak veya disk arızalarına karşı veri yedekliliği sağlamak amacıyla birden fazla diski tek bir mantıksal yapıda birleştiren teknoloji.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Hexadecimal",
+    "tr": "Onaltılık Sayı Sistemi (Hex)",
+    "desc": "Bellek adreslerini, dosya imzalarını ve ağ paketlerini kompakt biçimde göstermek için 0-9 ve A-F karakterlerini kullanan sayı tabanı.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "ASCII / UTF-8",
+    "tr": "Karakter Kodlama Standartları",
+    "desc": "Metin karakterlerini ikili sayı sisteminde temsil eden temel İngilizce (ASCII) ve Türkçe dahil tüm dilleri destekleyen (UTF-8) kodlama biçimleri.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Endianness",
+    "tr": "Bayt Sıralaması (Little / Big Endian)",
+    "desc": "Çok baytlı verilerin bellekte veya ağ paketlerinde en küçük ya da en büyük bayttan başlayarak hangi sırayla saklanacağını belirleyen kural.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "CPU Register",
+    "tr": "İşlemci Yazmacı",
+    "desc": "İşlemcinin içinde yer alan, anlık hesaplama verilerini ve bellek adreslerini en yüksek hızda tutan çok küçük depolama birimi.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Instruction Pointer",
+    "tr": "Komut İşaretçisi (EIP / RIP)",
+    "desc": "İşlemcinin bir sonraki adımda çalıştıracağı makine komutunun bellek adresini tutan ve bellek taşması saldırılarında hedeflenen yazmaç.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Assembly Language",
+    "tr": "Assembly / Makineye Yakın Dil",
+    "desc": "Tersine mühendislik ve zararlı yazılım analizinde işlemci komutlarını insan tarafından okunabilir kısaltmalarla incelemeye yarayan düşük seviyeli dil.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Shared Library (DLL/SO)",
+    "tr": "Paylaşımlı Kütüphane",
+    "desc": "Windows'ta DLL, Linux'ta SO uzantılı olarak birden fazla programın ortak kullandığı ve DLL hijacking saldırılarına konu olabilen kod dosyası.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Environment Path",
+    "tr": "Çevre Yolu Değişkeni (PATH)",
+    "desc": "İşletim sisteminin komut satırına yazılan çalıştırılabilir dosyaları hangi klasörlerde sırayla arayacağını belirleyen ve yanlış izinle yetki yükseltmeye yol açabilen liste.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Process Tree",
+    "tr": "Süreç Ağacı",
+    "desc": "Hangi ebeveyn sürecin hangi alt süreçleri başlattığını gösteren ve SOC analizinde örneğin Word'ün PowerShell açmasını yakalamaya yarayan hiyerarşi.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Orphan Process",
+    "tr": "Yetim Süreç",
+    "desc": "Kendisini başlatan ebeveyn süreç sonlandığı halde arka planda çalışmaya devam eden ve init/systemd tarafından devralınan işlem.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Zombie Process",
+    "tr": "Zombi Süreç",
+    "desc": "Çalışmasını bitirmiş ancak çıkış kodu ebeveyn süreci tarafından henüz okunmadığı için süreç tablosunda kayıt olarak kalan işlem.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Inter-Process Communication (IPC)",
+    "tr": "Süreçler Arası İletişim",
+    "desc": "Aynı sistemde çalışan farklı süreçlerin paylaşımlı bellek, boru hattı veya soketler aracılığıyla güvenli veri alışverişi yapması.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Socket",
+    "tr": "Soket / İletişim Uç Noktası",
+    "desc": "IP adresi ve port numarasının birleşimiyle iki uygulama arasında ağ üzerinden veya yerel sistemde veri akışı sağlayan yazılım arayüzü.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Pipe",
+    "tr": "Boru Hattı",
+    "desc": "Bir sürecin çıktısını doğrudan başka bir sürecin girdisine bağlayarak yerel süreçler arasında hızlı veri aktarımı sağlayan mekanizma.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Bootloader",
+    "tr": "Önyükleyici",
+    "desc": "Bilgisayar açıldıktan sonra donanım kontrollerinin ardından işletim sistemi çekirdeğini belleğe yükleyip başlatan ilk yazılım.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "GRUB",
+    "tr": "Linux Önyükleyici Yöneticisi",
+    "desc": "Linux sistemlerde açılış seçeneklerini yöneten ve parola ile korunmazsa fiziksel erişimle root parolasının sıfırlanabildiği önyükleyici.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Cold Boot Attack",
+    "tr": "Soğuk Başlatma Saldırısı",
+    "desc": "Güç kesildikten hemen sonra RAM modüllerinde kısa süre daha kalan disk şifreleme anahtarlarını fiziksel erişimle okuma saldırısı.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "DMA Attack",
+    "tr": "Doğrudan Bellek Erişimi Saldırısı",
+    "desc": "Thunderbolt veya PCIe gibi hızlı donanım portları üzerinden işletim sistemini atlayarak sistem RAM'ini doğrudan okuma veya yazma saldırısı.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Hardware Keylogger",
+    "tr": "Donanımsal Tuş Kaydedici",
+    "desc": "Klavye ile bilgisayar arasına fiziksel olarak takılan ve yazılımsal antivirüsler tarafından tespit edilemeden tuş vuruşlarını kaydeden cihaz.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Air-Gapped System",
+    "tr": "Hava Boşluklu / Ağdan Tamamen Yalıtılmış Sistem",
+    "desc": "Kritik verileri korumak için internetten ve diğer tüm kablolu veya kablosuz ağlardan fiziksel olarak tamamen ayrılmış bilgisayar ortamı.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Firmware Rootkit",
+    "tr": "Donanım Yazılımı Kök Kullanıcı Takımı",
+    "desc": "İşletim sistemi yerine BIOS/UEFI veya ağ kartı belleğine yerleşerek disk formatlansa dahi varlığını koruyan çok gelişmiş zararlı yazılım.",
+    "unit": "temel-bilisim",
+    "level": 3,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "BIOS Password",
+    "tr": "BIOS / UEFI Parolası",
+    "desc": "Fiziksel erişime sahip kişilerin önyükleme sırasını değiştirerek harici USB bellekten sistem başlatmasını engelleyen donanım seviyesi koruma.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Hyperthreading",
+    "tr": "Eşzamanlı Çoklu İş Parçacığı",
+    "desc": "Tek bir fiziksel işlemci çekirdeğinin işletim sistemine iki mantıksal çekirdek gibi görünerek paralel yürütme verimini artırması.",
+    "unit": "temel-bilisim",
+    "level": 2,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Clock Speed",
+    "tr": "Saat Hızı (Frekans)",
+    "desc": "İşlemcinin saniyede gerçekleştirebildiği temel çalışma döngüsü sayısını GHz cinsinden ifade eden donanım ölçütü.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  },
+  {
+    "term": "Overclocking",
+    "tr": "Hız Aşırtma",
+    "desc": "İşlemci veya ekran kartını üreticinin belirlediği varsayılan saat hızının üzerine çıkararak daha yüksek performans elde etme işlemi.",
+    "unit": "temel-bilisim",
+    "level": 1,
+    "source": "SiberLingo Temel Bilişim"
+  }
+]

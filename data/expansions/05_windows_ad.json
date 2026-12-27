@@ -1,0 +1,682 @@
+[
+  {
+    "term": "Kerberoasting",
+    "tr": "Kerberos Servis Bileti Kırma Saldırısı",
+    "desc": "Saldırganların SPN tanımlı servis hesapları için TGS bileti talep edip bilet içindeki şifreli özeti çevrimdışı kaba kuvvetle kırmaya çalıştığı Active Directory saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "AS-REP Roasting",
+    "tr": "Ön Kimlik Doğrulamasız Kerberos Saldırısı",
+    "desc": "Kerberos ön kimlik doğrulaması devre dışı bırakılmış kullanıcı hesaplarının AS-REP yanıtlarını toplayıp çevrimdışı parola kırma işlemiyle ele geçirme tekniğidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Golden Ticket",
+    "tr": "Altın Bilet",
+    "desc": "krbtgt hesabının parola özeti ele geçirilerek etki alanında istenen herhangi bir kullanıcı ve yetkiyle sahte TGT bileti üretilmesini sağlayan kalıcılık saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Silver Ticket",
+    "tr": "Gümüş Bilet",
+    "desc": "Bir servis hesabının NTLM özeti kullanılarak KDC ile iletişim kurmadan doğrudan belirli bir servis için sahte TGS bileti oluşturma tekniğidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Pass-the-Ticket",
+    "tr": "Bilet Aktarma Saldırısı",
+    "desc": "Bellekten çalınan geçerli Kerberos TGT veya TGS biletlerini parola bilmeden başka bir oturuma enjekte ederek ağdaki kaynaklara erişme yöntemidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Overpass-the-Hash",
+    "tr": "Özetle Kerberos Bileti Alma",
+    "desc": "Ele geçirilen NTLM parola özetini kullanarak KDC üzerinden geçerli bir Kerberos TGT bileti talep etme ve NTLM kısıtlamalarını aşma tekniğidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "DCSync",
+    "tr": "Etki Alanı Denetleyicisi Senkronizasyon Saldırısı",
+    "desc": "Replikasyon yetkisine sahip bir hesapla sahte Domain Controller gibi davranarak NTDS.dit içindeki kullanıcı parola özetlerini ağ üzerinden çekme saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "DCShadow",
+    "tr": "Sahte Etki Alanı Denetleyicisi Kaydı",
+    "desc": "Yüksek yetkili bir saldırganın geçici olarak sahte bir Domain Controller kaydedip güvenlik günlüklerini atlayarak AD nesnelerine kötü amaçlı değişiklikler replike etmesidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "BloodHound",
+    "tr": "AD Saldırı Yolu Analiz Aracı",
+    "desc": "Active Directory içindeki kullanıcı, grup ve izin ilişkilerini çizge teorisiyle görselleştirerek gizli yetki yükseltme yollarını ortaya çıkaran araçtır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SharpHound",
+    "tr": "BloodHound Veri Toplayıcısı",
+    "desc": "Active Directory ortamından oturum, grup üyeliği ve ACL bilgilerini toplayarak BloodHound analizine uygun JSON dosyaları üreten C# veri toplayıcısıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "ACL Abuse",
+    "tr": "Erişim Kontrol Listesi İstismarı",
+    "desc": "Active Directory nesnelerindeki WriteDacl, GenericAll veya ForceChangePassword gibi aşırı geniş izinleri kötüye kullanarak yetki yükseltme saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Constrained Delegation",
+    "tr": "Kısıtlı Yetki Devri",
+    "desc": "Bir servis hesabının kullanıcı kimliğine bürünerek yalnızca önceden belirlenmiş belirli SPN servislerine erişmesine izin veren Kerberos yetki devri mekanizmasıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Unconstrained Delegation",
+    "tr": "Kısıtsız Yetki Devri",
+    "desc": "Bir sunucunun kendisine bağlanan kullanıcıların TGT biletlerini bellekte saklayıp ağdaki herhangi bir servise onların adına erişebilmesine yol açan riskli ayardır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Resource-Based Constrained Delegation",
+    "tr": "Kaynak Tabanlı Kısıtlı Yetki Devri",
+    "desc": "Hedef kaynağın kendi üzerindeki msDS-AllowedToActOnBehalfOfOtherIdentity özniteliğiyle hangi hesapların kendisine yetki devri yapabileceğini belirlemesidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Shadow Credentials",
+    "tr": "Gölge Kimlik Bilgileri",
+    "desc": "Hedef kullanıcı veya bilgisayar nesnesinin msDS-KeyCredentialLink özniteliğine saldırganın kendi sertifikasını ekleyerek PKINIT ile oturum açmasıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "AD CS ESC1",
+    "tr": "Sertifika Şablonu İstismarı (ESC1)",
+    "desc": "Düşük yetkili kullanıcıların talep edebildiği ve konu alternatif adı (SAN) belirtebildiği yanlış yapılandırılmış AD CS şablonu üzerinden Domain Admin sertifikası alma zafiyetidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "NTLM Relay",
+    "tr": "NTLM Kimlik Doğrulama Aktarımı",
+    "desc": "Saldırganın araya girerek yakaladığı NTLM kimlik doğrulama isteğini kırmadan doğrudan başka bir hedef sunucuya iletip kurban adına oturum açmasıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "LLMNR / NBT-NS Poisoning",
+    "tr": "Yerel Ad Çözümleme Zehirlenmesi",
+    "desc": "DNS çözümlemesi başarısız olduğunda yayınlanan LLMNR ve NBT-NS sorgularına sahte yanıtlar vererek istemcilerin NTLM özetlerini ele geçirme saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Responder",
+    "tr": "Ağ Zehirleme ve Özet Yakalama Aracı",
+    "desc": "Yerel ağda LLMNR, NBT-NS ve mDNS isteklerini dinleyip zehirleyerek SMB ve HTTP üzerinden NTLMv2 parola özetlerini toplayan güvenlik testi aracıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SMB Signing",
+    "tr": "SMB Paket İmzalama",
+    "desc": "SMB paketlerinin bütünlüğünü ve kaynağını kriptografik olarak doğrulayarak ağ üzerindeki SMB Relay ve ortadaki adam saldırılarını engelleyen güvenlik özelliğidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SMB Relay",
+    "tr": "SMB Kimlik Aktarım Saldırısı",
+    "desc": "SMB imzalamanın zorunlu olmadığı sunuculara yakalanan NTLM kimlik doğrulamasını aktararak uzaktan komut çalıştırma veya SAM özetlerini çekme saldırısıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "krbtgt Account",
+    "tr": "Kerberos Bilet Dağıtım Hesabı",
+    "desc": "Active Directory etki alanında tüm Kerberos TGT biletlerini şifrelemek ve imzalamak için kullanılan kritik yerleşik servis hesabıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "TGT (Ticket Granting Ticket)",
+    "tr": "Bilet Verme Bileti",
+    "desc": "Kullanıcının KDC tarafından kimliği doğrulandıktan sonra aldığı ve diğer servis biletlerini talep etmek için kullandığı temel Kerberos biletidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "TGS (Ticket Granting Service)",
+    "tr": "Servis Bileti Dağıtım Servisi",
+    "desc": "Geçerli bir TGT sunan istemciye ağdaki belirli bir uygulama veya sunucuya erişmesi için servis bileti veren KDC bileşenidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "KDC (Key Distribution Center)",
+    "tr": "Anahtar Dağıtım Merkezi",
+    "desc": "Domain Controller üzerinde çalışan ve Kerberos kimlik doğrulaması ile TGT/TGS bilet üretimini yöneten merkezi güvenlik servisidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SPN (Service Principal Name)",
+    "tr": "Servis Asıl Adı",
+    "desc": "Active Directory ortamında bir servis örneğini benzersiz biçimde tanımlayarak Kerberos istemcisinin doğru servis hesabıyla eşleşmesini sağlayan etikettir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SID (Security Identifier)",
+    "tr": "Güvenlik Tanımlayıcısı",
+    "desc": "Windows ve Active Directory ortamında her kullanıcı, grup ve bilgisayar hesabına atanan benzersiz ve değişmez güvenlik kimlik numarasıdır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "RID (Relative Identifier)",
+    "tr": "Göreli Tanımlayıcı",
+    "desc": "Bir SID değerinin son kısmında yer alan ve nesneyi etki alanı içinde tekil olarak ayıran (örneğin 500 yerleşik yönetici) sayısal bölümdür.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "NTDS.dit",
+    "tr": "Active Directory Veritabanı Dosyası",
+    "desc": "Domain Controller üzerinde kullanıcılar, gruplar ve parola özetleri dahil tüm Active Directory verilerini barındıran ana veritabanı dosyasıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Security Descriptor",
+    "tr": "Güvenlik Tanımlayıcı Yapısı",
+    "desc": "Bir Windows veya AD nesnesinin sahibini, DACL erişim izinlerini ve SACL denetim kurallarını içeren güvenlik veri yapısıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "AdminSDHolder",
+    "tr": "Korunan Yönetici İzin Şablonu",
+    "desc": "SDProp süreciyle her saat başı yüksek yetkili AD gruplarının izinlerini kendi şablonuyla sıfırlayarak yetkisiz ACL değişikliklerini önleyen koruyucu nesnedir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Tiering Model",
+    "tr": "Katmanlı Yetki Mimarisi",
+    "desc": "Etki alanı yöneticilerinin Tier 0, sunucuların Tier 1 ve iş istasyonlarının Tier 2 olarak ayrılıp yüksek yetkili hesapların alt katmanlarda oturum açmasını yasaklayan güvenlik modelidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "LAPS (Local Administrator Password Solution)",
+    "tr": "Yerel Yönetici Parola Yönetimi",
+    "desc": "Etki alanındaki her bilgisayarın yerel yönetici parolasını otomatik olarak benzersiz, rastgele değerlerle değiştirip AD içinde güvenle saklayan çözümdür.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Protected Users Group",
+    "tr": "Korunan Kullanıcılar Grubu",
+    "desc": "Üyelerinin NTLM kullanmasını, DES/RC4 şifrelemeyi ve kimlik bilgilerinin bellekte önbelleğe alınmasını engelleyerek yetkili hesapları koruyan AD güvenlik grubudur.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Fine-Grained Password Policy",
+    "tr": "İnce Ayrıntılı Parola Politikası",
+    "desc": "Aynı etki alanı içindeki farklı kullanıcı veya güvenlik gruplarına özel parola uzunluğu, karmaşıklık ve hesap kilitleme kuralları tanımlamaya yarayan AD özelliğidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Credential Guard",
+    "tr": "Kimlik Bilgisi Koruması",
+    "desc": "Sanallaştırma tabanlı güvenlik (VBS) kullanarak NTLM özetlerini ve Kerberos TGT biletlerini LSASS sürecinden yalıtarak bellek dökümü saldırılarını engelleyen Windows özelliğidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Windows Defender ATP",
+    "tr": "Microsoft Kurumsal Uç Nokta Koruması",
+    "desc": "Windows sistemlerde davranış tabanlı tehdit tespiti, otomatik inceleme ve uç nokta yanıtı (EDR) sağlayan kurumsal güvenlik platformudur.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "AppLocker",
+    "tr": "Uygulama Çalıştırma Politikası",
+    "desc": "Windows sistemlerde hangi çalıştırılabilir dosyaların, betiklerin ve yükleyicilerin çalışabileceğini dijital imza, yol veya özet kurallarıyla kısıtlayan güvenlik mekanizmasıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "WDAC (Windows Defender Application Control)",
+    "tr": "Çekirdek Seviyesi Uygulama Denetimi",
+    "desc": "AppLocker'dan daha derin düzeyde, çekirdek ve kullanıcı modunda yalnızca güvenilir olarak imzalanmış kodların çalışmasına izin veren sıkılaştırma teknolojisidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "PowerShell Execution Policy",
+    "tr": "PowerShell Betik Çalıştırma Politikası",
+    "desc": "PowerShell betiklerinin imzasız çalışmasını sınırlayarak kazara zararlı betik yürütülmesini önlemeye yardımcı olan ancak tek başına güvenlik sınırı sayılmayan ayardır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "PowerShell Constrained Language Mode",
+    "tr": "Kısıtlı PowerShell Dil Modu",
+    "desc": "PowerShell içinde rastgele .NET sınıflarının, Win32 API çağrılarının ve gelişmiş saldırı betiklerinin çalıştırılmasını engelleyen sıkılaştırılmış çalışma modudur.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Script Block Logging",
+    "tr": "Betik Bloğu Günlükleme",
+    "desc": "PowerShell üzerinde gizlenmiş veya dinamik olarak üretilmiş kod bloklarının çalıştırılmadan önceki çözülmüş halini Event ID 4104 ile kaydeden denetim özelliğidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "AMSI (Antimalware Scan Interface)",
+    "tr": "Zararlı Yazılım Tarama Arayüzü",
+    "desc": "PowerShell, VBScript ve bellek içi betiklerin çalıştırılmadan hemen önce yüklü antivirüs veya EDR motoru tarafından taranmasını sağlayan Windows arayüzüdür.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "ETW (Event Tracing for Windows)",
+    "tr": "Windows Olay İzleme Altyapısı",
+    "desc": "Çekirdek ve kullanıcı modu uygulamalarının yüksek performansla ayrıntılı telemetri ve güvenlik olayları üretmesini sağlayan yerleşik izleme mekanizmasıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "WMI (Windows Management Instrumentation)",
+    "tr": "Windows Yönetim Altyapısı",
+    "desc": "Yerel ve uzak Windows sistemleri sorgulamak, yönetmek ve otomasyon çalıştırmak için kullanılan; saldırganlarca yanal hareket ve kalıcılık amacıyla da istismar edilebilen arabirimdir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "COM Objects",
+    "tr": "Bileşen Nesne Modeli Nesneleri",
+    "desc": "Windows uygulamalarının farklı diller arasında işlev paylaşmasını sağlayan, yanlış yapılandırıldığında veya kaçırıldığında kalıcılık için kullanılabilen yazılım bileşenleridir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Scheduled Task Persistence",
+    "tr": "Zamanlanmış Görev Kalıcılığı",
+    "desc": "Saldırganların sistem yeniden başlasa bile zararlı kodun belirli aralıklarla veya oturum açıldığında otomatik çalışması için Windows görev zamanlayıcısına kayıt eklemesidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Run Keys",
+    "tr": "Otomatik Başlatma Kayıt Anahtarları",
+    "desc": "Windows Kayıt Defteri'nde kullanıcı oturum açtığında otomatik çalıştırılacak programları tutan ve zararlı yazılımların sıkça kalıcılık için kullandığı anahtarlardır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "LSASS (Local Security Authority Subsystem Service)",
+    "tr": "Yerel Güvenlik Yetkilisi Süreci",
+    "desc": "Windows üzerinde oturum açma, parola değişiklikleri ve erişim belirteçlerini yöneten; aktif kimlik bilgilerini bellekte tuttuğu için sıkça hedef alınan kritik sistem sürecidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SAM (Security Account Manager)",
+    "tr": "Yerel Güvenlik Hesap Yöneticisi",
+    "desc": "Etki alanına dahil olmayan veya yerel Windows kullanıcı hesaplarının NTLM parola özetlerini kayıt defteri yığını içinde saklayan yerel veritabanıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SYSTEM Account",
+    "tr": "NT AUTHORITY\\SYSTEM Hesabı",
+    "desc": "Windows işletim sisteminde yerel yöneticiden bile daha geniş çekirdek ve dosya sistemi yetkilerine sahip en yüksek ayrıcalıklı yerleşik servis hesabıdır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Security Event Log",
+    "tr": "Güvenlik Olay Günlüğü",
+    "desc": "Windows sistemlerde oturum açma denemeleri, yetki kullanımı, nesne erişimleri ve politika değişikliklerinin denetim amacıyla kaydedildiği temel olay günlüğüdür.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4624",
+    "tr": "Başarılı Oturum Açma Olayı",
+    "desc": "Bir hesabın yerel, ağ veya uzak masaüstü üzerinden sisteme başarıyla giriş yaptığını oturum türü ve kaynak IP bilgileriyle belgeleyen Windows güvenlik olayıdır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4625",
+    "tr": "Başarısız Oturum Açma Olayı",
+    "desc": "Yanlış parola, kilitli hesap veya geçersiz kullanıcı adı nedeniyle başarısız olan giriş denemelerini kaydederek kaba kuvvet saldırılarının tespitini sağlayan olaydır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4688",
+    "tr": "Yeni Süreç Oluşturma Olayı",
+    "desc": "Sistemde yeni bir işlem başlatıldığında yürütülen dosyanın yolunu, üst sürecini ve etkinleştirildiyse komut satırı parametrelerini kaydeden kritik izleme olayıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4768",
+    "tr": "Kerberos TGT Talebi Olayı",
+    "desc": "Bir istemcinin KDC'den Kerberos kimlik doğrulama bileti (TGT) talep ettiğini ve kullanılan şifreleme türünü kaydeden Domain Controller güvenlik olayıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4769",
+    "tr": "Kerberos Servis Bileti (TGS) Talebi",
+    "desc": "Bir kullanıcının belirli bir servis için TGS bileti istediğini kaydeden ve özellikle RC4 şifreleme türüyle Kerberoasting tespitinde incelenen olaydır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 7045",
+    "tr": "Yeni Sistem Servisi Kurulumu",
+    "desc": "Windows sistemine yeni bir servis yüklendiğinde Sistem günlüğüne düşen ve PsExec benzeri yanal hareket ile kalıcılık girişimlerini yakalamada kullanılan olaydır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Active Directory Hardening",
+    "tr": "Active Directory Sıkılaştırma",
+    "desc": "Eski protokolleri kapatma, katmanlı yönetim, SMB/LDAP imzalama ve en az yetki ilkeleriyle AD saldırı yüzeyini sistematik olarak daraltma sürecidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Bastion Forest",
+    "tr": "Yalıtılmış Yönetim Ormanı",
+    "desc": "Üretim AD ormanındaki yüksek yetkili yönetim işlemlerini ayrı ve sıkılaştırılmış bir yönetim ormanı üzerinden geçici yetkilerle yürüten güvenlik mimarisidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Privileged Access Workstation (PAW)",
+    "tr": "Ayrıcalıklı Erişim İş İstasyonu",
+    "desc": "E-posta ve genel internet erişimi kapalı tutulan, yalnızca kritik sunucu ve Active Directory yönetim görevleri için ayrılmış sıkılaştırılmış yönetim bilgisayarıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Domain Admin",
+    "tr": "Etki Alanı Yöneticisi",
+    "desc": "Bulunduğu Active Directory etki alanındaki tüm kullanıcılar, bilgisayarlar ve Domain Controller sistemleri üzerinde tam yetkiye sahip kritik yönetim grubudur.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Enterprise Admin",
+    "tr": "Kurumsal Orman Yöneticisi",
+    "desc": "Active Directory ormanının kök etki alanında bulunan ve ormandaki tüm alt etki alanları ile güven ilişkileri üzerinde tam yetkiye sahip en üst gruptur.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Schema Admin",
+    "tr": "AD Şema Yöneticisi",
+    "desc": "Active Directory ormanının nesne ve öznitelik yapısını belirleyen şema üzerinde kalıcı değişiklik yapma yetkisine sahip yüksek ayrıcalıklı gruptur.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Group Policy Preferences (GPP)",
+    "tr": "Grup İlkesi Tercihleri",
+    "desc": "SYSVOL içindeki XML dosyalarıyla sistem ayarlarını dağıtan; geçmişte bilinen sabit AES anahtarıyla şifrelenmiş cPassword parolaları barındırmasıyla ünlü GPO özelliğidir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "ZeroLogon",
+    "tr": "Netlogon Kriptografik Zafiyeti (CVE-2020-1472)",
+    "desc": "Netlogon protokolündeki hatalı AES-CFB8 kullanımı nedeniyle saldırganın kimlik doğrulaması olmadan Domain Controller makine parolasını sıfırlamasına yol açan kritik açıktır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "PrintNightmare",
+    "tr": "Yazdırma Biriktiricisi Zafiyeti",
+    "desc": "Windows Print Spooler servisindeki sürücü yükleme doğrulama hatası üzerinden SYSTEM yetkisiyle uzaktan kod çalıştırmaya imkan veren kritik güvenlik açığıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "EternalBlue",
+    "tr": "SMBv1 Uzaktan Kod Çalıştırma İstismarı",
+    "desc": "Windows SMBv1 protokolündeki MS17-010 bellek taşması açığını istismar ederek WannaCry gibi fidye yazılımlarının ağ içinde hızla yayılmasını sağlayan açıklıktır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "NetBIOS",
+    "tr": "Yerel Ağ Ad ve Oturum Protokolü",
+    "desc": "Eski Windows ağlarında bilgisayar adlarını çözmek ve dosya paylaşımı sağlamak için kullanılan, günümüzde saldırı yüzeyini azaltmak amacıyla kapatılması önerilen protokoldür.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "RDP Security",
+    "tr": "Uzak Masaüstü Güvenliği",
+    "desc": "TCP 3389 portundan yapılan uzak masaüstü bağlantılarını VPN, çok faktörlü doğrulama, NLA ve IP kısıtlamalarıyla kaba kuvvet ve fidye yazılım saldırılarına karşı koruma pratikleridir.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "NLA (Network Level Authentication)",
+    "tr": "Ağ Düzeyinde Kimlik Doğrulama",
+    "desc": "RDP oturumu ve grafik ekranı oluşturulmadan önce kullanıcının kimliğini doğrulayarak sunucu kaynaklarını ve kimlik doğrulama öncesi açıkları koruyan mekanizmadır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Mimikatz",
+    "tr": "Windows Kimlik Bilgisi Çıkarma Aracı",
+    "desc": "Windows bellek alanından açık metin parolalar, NTLM özetleri ve Kerberos biletleri çıkarmak ya da Golden Ticket üretmek için kullanılan ünlü sızma testi aracıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "DPAPI (Data Protection API)",
+    "tr": "Windows Veri Koruma Arayüzü",
+    "desc": "Tarayıcı parolaları, kimlik yöneticisi kayıtları ve özel anahtarları kullanıcının kimlik bilgilerine bağlı anahtarlarla şifreleyen yerleşik Windows kriptografi arayüzüdür.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Token Impersonation",
+    "tr": "Erişim Belirteci Taklidi",
+    "desc": "Sistemde başka bir kullanıcıya ait mevcut erişim belirtecini devralarak parola bilmeden o kullanıcının haklarıyla işlem yürütme yetki yükseltme tekniğidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SeDebugPrivilege",
+    "tr": "Süreç Hata Ayıklama Ayrıcalığı",
+    "desc": "Bir kullanıcının veya sürecin LSASS dahil diğer tüm sistem süreçlerinin belleğini okuyup müdahale etmesine izin veren son derece hassas Windows ayrıcalığıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Kerberos Pre-Authentication",
+    "tr": "Kerberos Ön Kimlik Doğrulama",
+    "desc": "KDC'nin TGT bileti üretmeden önce istemcinin zaman damgasını kendi anahtarıyla şifreleyerek kimliğini kanıtlamasını zorunlu kılan ve AS-REP Roasting saldırısını engelleyen korumadır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "SID History",
+    "tr": "Güvenlik Tanımlayıcısı Geçmişi",
+    "desc": "Etki alanı geçişlerinde erişim kaybını önlemek için eski SID değerlerini tutan, ancak saldırganlarca yüksek yetkili grup SID'si eklenerek kalıcı yetki yükseltmede kullanılabilen özniteliktir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "LDAP Signing & Channel Binding",
+    "tr": "LDAP İmzalama ve Kanal Bağlama",
+    "desc": "Active Directory LDAP ve LDAPS bağlantılarında paket bütünlüğünü ve TLS oturum eşleşmesini zorunlu kılarak NTLM Relay saldırılarını engelleyen sıkılaştırma ayarlarıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Sysmon (System Monitor)",
+    "tr": "Gelişmiş Windows Sistem İzleyici",
+    "desc": "Süreç oluşturma, ağ bağlantıları, dosya değişiklikleri ve bellek erişimlerini ayrıntılı şekilde Windows Olay Günlüğü'ne aktaran ücretsiz Microsoft Sysinternals aracıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Event ID 4672",
+    "tr": "Özel Ayrıcalık Atama Olayı",
+    "desc": "Yeni açılan bir oturuma yönetici veya hata ayıklama gibi hassas sistem ayrıcalıkları atandığını kaydederek yetkili erişimlerin takibini sağlayan güvenlik olayıdır.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "BitLocker",
+    "tr": "Windows Tam Disk Şifreleme",
+    "desc": "TPM yongası ve kurtarma anahtarlarıyla Windows disk bölümlerini şifreleyerek çalınan veya fiziksel erişim sağlanan cihazlardaki verileri koruyan teknolojidir.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Windows Firewall with Advanced Security",
+    "tr": "Gelişmiş Güvenlikli Windows Güvenlik Duvarı",
+    "desc": "Gelen ve giden ağ trafiğini etki alanı, özel ve genel profillere göre uygulama, port ve IP bazında filtreleyen yerleşik konak tabanlı güvenlik duvarıdır.",
+    "unit": "windows-ad",
+    "level": 1,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "DLL Hijacking",
+    "tr": "Dinamik Kütüphane Kaçırma",
+    "desc": "Bir Windows uygulamasının aradığı DLL dosyasının öncelikli bir dizine kötü amaçlı sürümünü yerleştirerek uygulamanın yetkileriyle zararlı kod çalıştırma tekniğidir.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "WMI Event Subscription",
+    "tr": "WMI Olay Aboneliği Kalıcılığı",
+    "desc": "Sistem başlangıcı veya belirli bir zaman aralığı gibi olaylar tetiklendiğinde dosya bırakmadan arka planda zararlı kod çalıştırmak için WMI deposuna eklenen kalıcılık mekanizmasıdır.",
+    "unit": "windows-ad",
+    "level": 3,
+    "source": "SiberLingo Windows & AD"
+  },
+  {
+    "term": "Restricted Admin Mode",
+    "tr": "Kısıtlı Yönetici RDP Modu",
+    "desc": "Uzak masaüstü bağlantısında yöneticinin açık metin kimlik bilgilerini hedef sunucu belleğine göndermeden oturum açmasını sağlayarak kimlik hırsızlığı riskini azaltan özelliktir.",
+    "unit": "windows-ad",
+    "level": 2,
+    "source": "SiberLingo Windows & AD"
+  }
+]

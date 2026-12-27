@@ -1,0 +1,842 @@
+[
+  {
+    "term": "TCP 3-Way Handshake",
+    "tr": "TCP Üçlü El Sıkışma",
+    "desc": "İstemci ile sunucu arasında güvenilir bir TCP bağlantısı kurmak için SYN, SYN-ACK ve ACK paketlerinin sırayla değiştirilmesi sürecidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "SYN Flag",
+    "tr": "SYN Bayrağı",
+    "desc": "TCP bağlantısını başlatmak ve sıra numaralarını eşitlemek amacıyla istemcinin gönderdiği ilk kontrol bayrağıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "SYN-ACK Flag",
+    "tr": "SYN-ACK Bayrağı",
+    "desc": "Sunucunun gelen SYN isteğini aldığını ve bağlantı kurmaya hazır olduğunu istemciye bildirdiği ikinci el sıkışma yanıtıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "ACK Flag",
+    "tr": "ACK Bayrağı",
+    "desc": "Gönderilen TCP paketlerinin karşı tarafça hatasız şekilde alındığını onaylamak için kullanılan doğrulama bayrağıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "FIN Flag",
+    "tr": "FIN Bayrağı",
+    "desc": "Taraflardan birinin veri aktarımını tamamladığını ve TCP bağlantısını düzenli biçimde sonlandırmak istediğini gösteren bayraktır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "RST Flag",
+    "tr": "RST Bayrağı",
+    "desc": "Hata, kapalı port veya güvenlik duvarı müdahalesi nedeniyle bir TCP bağlantısını anında ve zorla sonlandıran sıfırlama bayrağıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "UDP (User Datagram Protocol)",
+    "tr": "Kullanıcı Veri Bloğu Protokolü",
+    "desc": "Bağlantı kurmadan ve teslim onayı beklemeden DNS, VoIP ve canlı yayın gibi düşük gecikmeli trafikleri hızlıca ileten taşıma protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Window Size",
+    "tr": "Pencere Boyutu",
+    "desc": "TCP iletişiminde alıcının onay (ACK) göndermeden önce tampon belleğinde kabul edebileceği maksimum veri miktarını belirtir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Flow Control",
+    "tr": "Akış Kontrolü",
+    "desc": "Hızlı bir göndericinin daha yavaş çalışan bir alıcıyı veriyle boğmasını önlemek için TCP pencere boyutuyla iletim hızını düzenleyen mekanizmadır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Congestion Control",
+    "tr": "Tıkanıklık Kontrolü",
+    "desc": "Ağ üzerindeki yoğunluğu ve paket kayıplarını algılayarak gönderim hızını dinamik olarak düşürüp trafiği dengeleyen TCP mekanizmasıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "TTL (Time to Live)",
+    "tr": "Yaşam Süresi",
+    "desc": "Bir IP paketinin sonsuz döngüye girmemesi için geçebileceği maksimum yönlendirici sayısını veya bir DNS kaydının önbellekte kalma süresini belirler.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Packet Fragmentation",
+    "tr": "Paket Parçalama",
+    "desc": "Ağ bağlantısının MTU sınırından büyük olan bir IP paketinin iletilebilmesi için daha küçük parçalara bölünüp hedefte yeniden birleştirilmesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Packet Loss",
+    "tr": "Paket Kaybı",
+    "desc": "Ağ tıkanıklığı, hatalı kablo veya donanım sorunu nedeniyle gönderilen veri paketlerinin bir kısmının hedefe ulaşamaması durumudur.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Sequence Number",
+    "tr": "Sıra Numarası",
+    "desc": "TCP segmentlerinin alıcı tarafta doğru sırada yeniden birleştirilmesini ve kayıp paketlerin tespit edilmesini sağlayan numaralandırma alanıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Checksum",
+    "tr": "Sağlama Toplamı",
+    "desc": "Ağ üzerinden taşınan paket başlıklarının veya verilerinin iletim sırasında bozulup bozulmadığını doğrulamak için hesaplanan hata kontrol değeridir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Encapsulation",
+    "tr": "Kapsülleme",
+    "desc": "Verinin OSI katmanlarından aşağı inerken her katmana ait başlık ve adresleme bilgileriyle sarılarak iletime hazırlanması sürecidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Multiplexing",
+    "tr": "Çoğullama",
+    "desc": "Birden fazla veri akışının veya sinyalin tek bir fiziksel iletim hattı üzerinden aynı anda paylaşarak gönderilmesi tekniğidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Ephemeral Port",
+    "tr": "Geçici Port",
+    "desc": "İstemci cihazların uzak bir sunucuya giden bağlantılar için işletim sistemi tarafından kısa süreliğine rastgele atadığı yüksek numaralı porttur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Well-Known Ports",
+    "tr": "Bilinen Standart Portlar",
+    "desc": "HTTP (80), HTTPS (443) ve SSH (22) gibi temel ağ servislerine IANA tarafından ayrılmış 0 ile 1023 arasındaki port numaralarıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Socket",
+    "tr": "Ağ Soketi",
+    "desc": "Bir IP adresi ile port numarasının birleşiminden oluşan ve iki uygulama arasındaki ağ iletişimini benzersiz kılan uç noktadır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IPv4",
+    "tr": "İnternet Protokolü Sürüm 4",
+    "desc": "32 bitlik adres yapısıyla yaklaşık 4,3 milyar benzersiz adres sunan ve günümüzde halen en yaygın kullanılan temel ağ protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IPv6",
+    "tr": "İnternet Protokolü Sürüm 6",
+    "desc": "IPv4 adres tükenmesini çözmek için geliştirilen, 128 bitlik adres alanı ve yerleşik güvenlik özellikleriyle modern ağlara ölçeklenebilirlik sunan protokoldür.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Subnetting",
+    "tr": "Alt Ağlara Bölme",
+    "desc": "Büyük bir IP adres bloğunu performansı artırmak, yayın trafiğini azaltmak ve güvenliği segmentlere ayırmak için daha küçük alt ağlara bölme işlemidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Subnet Mask",
+    "tr": "Alt Ağ Maskesi",
+    "desc": "Bir IP adresinin hangi bölümünün ağ kimliğini, hangi bölümünün ise cihaz (host) kimliğini temsil ettiğini belirleyen 32 bitlik maskedir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Default Gateway",
+    "tr": "Varsayılan Ağ Geçidi",
+    "desc": "Yerel alt ağ dışındaki hedeflere giden paketlerin yönlendirildiği ve ağı diğer ağlara veya internete bağlayan yönlendirici IP adresidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Broadcast",
+    "tr": "Yayın (Genel İletim)",
+    "desc": "Aynı yerel ağ segmentindeki tüm cihazlara eşzamanlı olarak gönderilen bire-herkes iletişim yöntemidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Multicast",
+    "tr": "Çoklu Yayın",
+    "desc": "Aynı veri akışının yalnızca belirli bir gruba abone olmuş birden fazla alıcıya bant genişliğini koruyarak gönderilmesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Unicast",
+    "tr": "Tekli Yayın",
+    "desc": "Ağ üzerinde tek bir göndericiden yalnızca tek bir hedef cihaza doğrudan gerçekleştirilen bire-bir veri iletişimidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Loopback Address",
+    "tr": "Geri Dönüş Adresi",
+    "desc": "Cihazın kendi ağ yığınını test etmek ve yerel servislere erişmek için kullandığı 127.0.0.1 (IPv4) veya ::1 (IPv6) adresidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Private IP",
+    "tr": "Özel (Yerel) IP Adresi",
+    "desc": "RFC 1918 ile iç ağlar için ayrılan, doğrudan internete yönlendirilemeyen ve NAT ile dış dünyaya çıkan IP adres aralıklarıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Public IP",
+    "tr": "Genel (Dış) IP Adresi",
+    "desc": "İnternet üzerinde küresel olarak benzersiz olan ve servis sağlayıcılar tarafından atanarak doğrudan dış erişime izin veren IP adresidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "PAT (Port Address Translation)",
+    "tr": "Port Adresi Çevirisi",
+    "desc": "Birden fazla iç ağ cihazının farklı kaynak port numaraları kullanılarak tek bir genel IP adresi üzerinden internete çıkmasını sağlayan NAT türüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Port Forwarding",
+    "tr": "Port Yönlendirme",
+    "desc": "Dış ağdan yönlendiricinin belirli bir portuna gelen isteklerin iç ağdaki belirli bir sunucu ve porta otomatik olarak aktarılmasıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Static Routing",
+    "tr": "Statik Yönlendirme",
+    "desc": "Ağ yöneticisinin paketlerin hangi yoldan gideceğini yönlendirici tablosuna elle tanımladığı, küçük veya sabit topolojilerde kullanılan yöntemdir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Dynamic Routing",
+    "tr": "Dinamik Yönlendirme",
+    "desc": "Yönlendiricilerin OSPF veya BGP gibi protokollerle ağ değişikliklerini otomatik öğrenip en uygun rotayı anlık olarak güncellemesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "RIP (Routing Information Protocol)",
+    "tr": "Yönlendirme Bilgi Protokolü",
+    "desc": "En iyi yolu yalnızca atlama (hop) sayısına göre belirleyen ve en fazla 15 atlamayı destekleyen eski nesil mesafe vektörlü yönlendirme protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "EIGRP",
+    "tr": "Gelişmiş İç Ağ Geçidi Yönlendirme Protokolü",
+    "desc": "Bant genişliği ve gecikme gibi metrikleri kullanarak hızlı yakınsama sağlayan ve kurumsal ağlarda yaygın kullanılan gelişmiş yönlendirme protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "BGP Hijacking",
+    "tr": "BGP Rota Kaçırma",
+    "desc": "Saldırganın veya hatalı yapılandırılmış bir ağın başka bir kuruma ait IP bloklarını sahte BGP duyurusuyla kendi üzerine çekerek trafiği ele geçirmesidir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Autonomous System (AS)",
+    "tr": "Otonom Sistem",
+    "desc": "Türk Telekom gibi tek bir kurum veya operatörün yönetimi altında ortak yönlendirme politikasıyla çalışan büyük IP ağı grubudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "AS Number (ASN)",
+    "tr": "Otonom Sistem Numarası",
+    "desc": "İnternet omurgasında BGP yönlendirmesi yapan her otonom sistemi küresel olarak tanımlayan benzersiz numaradır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Routing Table",
+    "tr": "Yönlendirme Tablosu",
+    "desc": "Yönlendiricinin gelen paketleri hedef IP adresine göre hangi arayüze veya sonraki atlamaya ileteceğini belirleyen kayıt listesidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Administrative Distance",
+    "tr": "Yönetimsel Mesafe",
+    "desc": "Aynı hedefe birden fazla yönlendirme protokolü rota bildirdiğinde yönlendiricinin hangisine daha çok güveneceğini belirleyen öncelik puanıdır.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Carrier-Grade NAT (CGNAT)",
+    "tr": "Operatör Sınıfı NAT",
+    "desc": "İnternet servis sağlayıcılarının IPv4 kıtlığını aşmak için çok sayıda aboneyi tek bir genel IP adresi arkasında internete çıkardığı büyük ölçekli NAT mimarisidir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "VLAN Trunking",
+    "tr": "VLAN Taşıma Hattı",
+    "desc": "Anahtarlar (switch) arasındaki tek bir fiziksel bağlantı üzerinden birden fazla VLAN'a ait trafiğin etiketlenerek taşınmasıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "802.1Q",
+    "tr": "IEEE 802.1Q VLAN Etiketleme Standardı",
+    "desc": "Ethernet çerçevelerine 4 baytlık VLAN kimliği (tag) ekleyerek trunk hatlarında trafiğin hangi VLAN'a ait olduğunu belirten standarttır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Native VLAN",
+    "tr": "Doğal VLAN",
+    "desc": "Bir 802.1Q trunk portundan etiketsiz olarak geçen çerçevelerin atandığı varsayılan VLAN olup VLAN atlama saldırılarına karşı sıkılaştırılmalıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Port Security",
+    "tr": "Port Güvenliği",
+    "desc": "Bir switch portuna bağlanabilecek MAC adresi sayısını veya belirli MAC adreslerini sınırlayarak yetkisiz cihaz erişimini engelleyen Katman 2 kontrolüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "MAC Flooding",
+    "tr": "MAC Tablosu Taşırma Saldırısı",
+    "desc": "Switch'in CAM tablosunu binlerce sahte MAC adresiyle doldurarak cihazı hub gibi davranmaya zorlayıp tüm ağ trafiğini dinleme saldırısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "ARP Spoofing",
+    "tr": "ARP Zehirleme / Taklit Saldırısı",
+    "desc": "Yerel ağda sahte ARP yanıtları göndererek kurban ile ağ geçidi arasındaki trafiği saldırganın cihazından geçirmeye zorlayan ortadaki adam tekniğidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Dynamic ARP Inspection (DAI)",
+    "tr": "Dinamik ARP Denetimi",
+    "desc": "Switch üzerinde ARP paketlerini DHCP Snooping tablosuyla doğrulayarak sahte ARP yanıtlarını ve ARP zehirleme saldırılarını engelleyen özelliktir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DNS Poisoning",
+    "tr": "DNS Önbellek Zehirleme",
+    "desc": "Bir DNS sunucusunun önbelleğine sahte IP eşleşmeleri enjekte ederek kullanıcıları gerçek web siteleri yerine zararlı sunuculara yönlendirme saldırısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DNS Tunneling",
+    "tr": "DNS Tünelleme",
+    "desc": "Güvenlik duvarlarının izin verdiği DNS sorguları içine veri veya komut gizleyerek dışarıya veri sızdırma ya da C2 iletişimi kurma yöntemidir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DoH (DNS over HTTPS)",
+    "tr": "HTTPS Üzerinden DNS",
+    "desc": "DNS sorgularını 443 numaralı porttan şifreli HTTPS trafiği içinde göndererek dinleme ve müdahaleye karşı gizlilik sağlayan protokoldür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DoT (DNS over TLS)",
+    "tr": "TLS Üzerinden DNS",
+    "desc": "DNS sorgularını 853 numaralı özel port üzerinden TLS ile şifreleyerek ağ yöneticilerine görünürlük korurken gizlilik sunan güvenlik protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DNSSEC",
+    "tr": "DNS Güvenlik Uzantıları",
+    "desc": "DNS yanıtlarını dijital imzalarla doğrulayarak verinin yetkili sunucudan geldiğini ve yolda değiştirilmediğini garanti eden güvenlik uzantısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DHCP Starvation",
+    "tr": "DHCP Havuzu Tüketme Saldırısı",
+    "desc": "Farklı sahte MAC adresleriyle sürekli IP talep ederek DHCP sunucusunun tüm IP havuzunu doldurup meşru kullanıcıların ağa bağlanmasını engelleme saldırısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DHCP Snooping",
+    "tr": "DHCP İzleme ve Koruma",
+    "desc": "Switch portlarını güvenilir ve güvensiz olarak ayırarak yalnızca yetkili sunucudan gelen DHCP yanıtlarına izin veren Katman 2 güvenlik özelliğidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Rogue DHCP",
+    "tr": "Sahte DHCP Sunucusu",
+    "desc": "Saldırganın ağa yerleştirdiği ve istemcilere sahte ağ geçidi ya da sahte DNS adresi dağıtarak trafiği yönlendirdiği yetkisiz DHCP sunucusudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "CAM Table (MAC Address Table)",
+    "tr": "MAC Adres Tablosu",
+    "desc": "Switch'in hangi MAC adresinin hangi fiziksel porta bağlı olduğunu öğrenip çerçeveleri yalnızca doğru porta iletmesini sağlayan bellek tablosudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Link Aggregation (LACP)",
+    "tr": "Bağlantı Birleştirme",
+    "desc": "Birden fazla fiziksel ağ portunu tek bir mantıksal kanal halinde birleştirerek hem bant genişliğini hem de hat yedekliliğini artıran teknolojidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Broadcast Storm",
+    "tr": "Yayın Fırtınası",
+    "desc": "Katman 2 ağ döngüsü nedeniyle yayın paketlerinin sonsuz biçimde çoğalarak tüm bant genişliğini ve switch işlemcisini kilitlemesi durumudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "STP Root Bridge",
+    "tr": "STP Kök Anahtarı",
+    "desc": "Spanning Tree topolojisinde en düşük öncelik ve MAC değerine göre seçilen ve tüm döngüsüz yolların referans aldığı merkez switch'tir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "BPDU Guard",
+    "tr": "BPDU Koruması",
+    "desc": "Son kullanıcı portundan beklenmedik bir STP BPDU çerçevesi geldiğinde portu otomatik kapatarak yetkisiz switch bağlanmasını önleyen özelliktir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "PCAP (Packet Capture)",
+    "tr": "Paket Yakalama Dosyası",
+    "desc": "Wireshark veya tcpdump ile ağdan kaydedilen ham trafik verilerini içeren ve olay analizi ile arıza tespitinde incelenen dosya formatıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "NetFlow",
+    "tr": "Ağ Akış Telemetrisi",
+    "desc": "Yönlendiricilerin paket içeriği yerine kaynak, hedef, port ve veri hacmi gibi oturum özetlerini toplayarak trafik ve anomali analizi sunan protokoldür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "sFlow",
+    "tr": "Örneklemeli Ağ Akışı",
+    "desc": "Yüksek hızlı omurga anahtarlarında her paketi incelemek yerine istatistiksel paket örneklemesi yaparak düşük yükle trafik görünürlüğü sağlayan standarttır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "SPAN / Port Mirroring",
+    "tr": "Port Aynalama",
+    "desc": "Bir switch üzerindeki belirli port veya VLAN trafiğinin bir kopyasını IDS, NDR ya da Wireshark analizi için izleme portuna yönlendirmektir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Network TAP",
+    "tr": "Fiziksel Ağ Dinleme Cihazı",
+    "desc": "Ağ kablosu üzerine seri bağlanarak trafikte paket kaybı veya gecikme oluşturmadan güvenlik izleme cihazlarına birebir sinyal kopyası veren donanımdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Bastion Host",
+    "tr": "Kale Sunucu",
+    "desc": "İnternete veya güvensiz ağlara maruz kalan, yalnızca zorunlu servisleri açık bırakılarak en üst düzeyde sıkılaştırılmış giriş noktası sunucusudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Jump Server",
+    "tr": "Atlama Sunucusu",
+    "desc": "Sistem yöneticilerinin kritik iç sunuculara doğrudan erişmek yerine tek bir denetimli ve kayıt altındaki ara sunucu üzerinden bağlanmasını sağlayan makinedir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Reverse Proxy",
+    "tr": "Ters Vekil Sunucu",
+    "desc": "İstemcilerden gelen istekleri arka uç sunucuları adına karşılayarak gerçek sunucu IP'lerini gizleyen, SSL sonlandırma ve yük dengeleme yapan ara sunucudur.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Forward Proxy",
+    "tr": "İleri Vekil Sunucu",
+    "desc": "Kurum içi kullanıcıların internete çıkışında araya girerek içerik filtreleme, önbellekleme ve çıkış IP'sini maskeleme görevini üstlenen vekil sunucudur.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "WAF Bypass",
+    "tr": "WAF Atlatma",
+    "desc": "Saldırganların karakter kodlama, paket bölme veya alışılmadık HTTP başlıkları kullanarak Web Uygulama Güvenlik Duvarı kurallarını aşma tekniğidir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IPSec",
+    "tr": "IP Güvenlik Protokolü",
+    "desc": "Ağ katmanında IP paketlerini kimlik doğrulama ve şifreleme ile koruyarak şubeler arası güvenli site-to-site VPN tünelleri kuran protokol kümesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IKEv2",
+    "tr": "İnternet Anahtar Değişimi Sürüm 2",
+    "desc": "IPSec tünellerinde tarafların karşılıklı kimlik doğrulamasını yapan ve şifreleme anahtarlarını güvenli şekilde müzakere eden modern protokoldür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "WireGuard",
+    "tr": "WireGuard VPN Protokolü",
+    "desc": "Çok küçük kod tabanı ve modern kriptografi kullanarak IPSec ve OpenVPN'e kıyasla daha yüksek hız ve düşük gecikme sunan açık kaynaklı VPN protokolüdür.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "OpenVPN",
+    "tr": "OpenVPN Protokolü",
+    "desc": "SSL/TLS kriptografisini kullanan, TCP veya UDP üzerinden esnek çalışarak güvenlik duvarlarını kolayca aşabilen yaygın açık kaynaklı VPN çözümüdür.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Split Tunneling",
+    "tr": "Bölünmüş Tünelleme",
+    "desc": "VPN bağlıyken yalnızca kurumsal kaynaklara giden trafiği şifreli tünelden geçirip genel internet trafiğini kullanıcının yerel bağlantısından çıkaran yapılandırmadır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Full Tunneling",
+    "tr": "Tam Tünelleme",
+    "desc": "Uzaktan çalışan kullanıcının tüm ağ trafiğini kurumsal güvenlik duvarı ve DLP denetiminden geçmesi için zorunlu olarak VPN tünelinden yönlendirmesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "WPA2",
+    "tr": "Wi-Fi Korumalı Erişim 2",
+    "desc": "Kablosuz ağlarda AES-CCMP şifrelemesi kullanarak veri gizliliğini sağlayan ancak zayıf parolalarda çevrimdışı kırma saldırılarına açık olabilen standarttır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "WPA3",
+    "tr": "Wi-Fi Korumalı Erişim 3",
+    "desc": "SAE el sıkışması ve ileriye dönük gizlilik özellikleriyle sözlük saldırılarına karşı WPA2'den çok daha güçlü koruma sağlayan yeni nesil kablosuz güvenlik standardıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "802.1X",
+    "tr": "Port Tabanlı Ağ Erişim Kontrolü",
+    "desc": "Kablolu veya kablosuz ağa bağlanmak isteyen cihaz ve kullanıcıların erişim açılmadan önce RADIUS sunucusu üzerinden kimlik doğrulamasını zorunlu kılan standarttır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "EAP (Extensible Authentication Protocol)",
+    "tr": "Genişletilebilir Kimlik Doğrulama Protokolü",
+    "desc": "802.1X ve kurumsal Wi-Fi ortamlarında sertifika, akıllı kart veya parola gibi farklı doğrulama yöntemlerini taşıyan esnek kimlik doğrulama çerçevesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Evil Twin",
+    "tr": "Şeytani İkiz Erişim Noktası",
+    "desc": "Saldırganın gerçek bir kurumsal veya halka açık Wi-Fi ağının adını taklit ederek kurbanları sahte erişim noktasına bağlayıp trafiğini dinlemesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Deauthentication Attack",
+    "tr": "Kablosuz Bağlantı Kesme Saldırısı",
+    "desc": "İstemcilere sahte bağlantı kesme çerçeveleri göndererek Wi-Fi ağından düşürmeyi ve WPA el sıkışmasını yakalamayı hedefleyen saldırıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "SSID",
+    "tr": "Kablosuz Ağ Kimliği",
+    "desc": "Kullanıcıların cihazlarında gördüğü ve bağlanmak istedikleri Wi-Fi ağını diğerlerinden ayıran servis kümesi adıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Captive Portal",
+    "tr": "Karşılama / Giriş Portalı",
+    "desc": "Misafir Wi-Fi ağlarında internet erişimi vermeden önce kullanıcıyı SMS doğrulama veya kullanım koşulları onay sayfasına yönlendiren web arayüzüdür.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Fiber Optic",
+    "tr": "Fiber Optik İletim",
+    "desc": "Veriyi ince cam veya plastik lifler içinden ışık sinyalleriyle taşıyarak çok yüksek hız, uzun mesafe ve elektromanyetik parazite karşı dayanıklılık sunan altyapıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "DSL (Digital Subscriber Line)",
+    "tr": "Sayısal Abone Hattı",
+    "desc": "Mevcut bakır telefon hatları üzerinden ADSL ve VDSL teknolojileriyle geniş bant internet erişimi sağlayan telekom erişim yöntemidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "FTTH (Fiber to the Home)",
+    "tr": "Eve Kadar Fiber",
+    "desc": "Telekom santralinden doğrudan abonenin evine veya ofisine kadar kesintisiz fiber optik kablo çekilerek gigabit düzeyinde hız sunan erişim mimarisidir.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "MPLS VPN",
+    "tr": "MPLS Sanal Özel Ağı",
+    "desc": "Telekom operatörlerinin ortak MPLS omurgası üzerinde kurumsal müşterilerin şubelerini birbirinden tamamen izole ve SLA garantili biçimde bağladığı hizmettir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "QoS Marking (DSCP)",
+    "tr": "Hizmet Kalitesi İşaretleme",
+    "desc": "IP başlığındaki DSCP alanına öncelik değeri yazarak ses ve video gibi gecikmeye duyarlı paketlerin yoğun ağlarda öncelikli iletilmesini sağlar.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Peering",
+    "tr": "Ağ Eşleşmesi",
+    "desc": "İki internet servis sağlayıcısının veya içerik ağının üçüncü taraf transit ücreti ödemeden kendi aboneleri arasındaki trafiği doğrudan değiş tokuş etmesidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IXP (Internet Exchange Point)",
+    "tr": "İnternet Değişim Noktası",
+    "desc": "Birden fazla ISP ve içerik sağlayıcının fiziksel olarak buluşup düşük gecikmeyle yerel trafik değişimi yaptığı merkezi anahtarlama altyapısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Leased Line",
+    "tr": "Kiralık Hat",
+    "desc": "İki nokta arasında yalnızca tek bir kuruma tahsis edilen, simetrik hız ve yüksek erişilebilirlik garantisi sunan özel telekom devresidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "IDS Evasion",
+    "tr": "IDS Atlatma Teknikleri",
+    "desc": "Saldırganın paket parçalama, düşük TTL değeri veya şifreleme kullanarak saldırı tespit sistemlerinin imza analizinden gizlenme yöntemidir.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "SYN Flood",
+    "tr": "SYN Taşması Saldırısı",
+    "desc": "Hedef sunucuya son el sıkışmayı tamamlamadan binlerce sahte SYN paketi gönderip yarı açık bağlantı tablosunu doldurarak hizmeti kilitleyen DDoS saldırısıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "UDP Flood",
+    "tr": "UDP Taşması Saldırısı",
+    "desc": "Hedef sistemin rastgele portlarına yüksek hacimli UDP paketleri göndererek bant genişliğini ve sunucunun ICMP hata yanıtlama kapasitesini tüketen saldırıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Smurf Attack",
+    "tr": "Şirinler (Smurf) Saldırısı",
+    "desc": "Kurbanın IP adresini kaynak göstererek bir ağın yayın adresine ICMP Echo isteği gönderip tüm cihazların yanıtlarını kurbana yönlendiren saldırıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Ping of Death",
+    "tr": "Ölüm Pingi Saldırısı",
+    "desc": "IP standardının izin verdiği 65.535 bayt sınırını aşan bozuk ve parçalanmış ICMP paketleri göndererek eski veya yamasız sistemleri çökertme saldırısıdır.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Amplification Attack",
+    "tr": "Yükseltme (Çarpan) Saldırısı",
+    "desc": "Sahte kaynak IP ile DNS veya NTP sunucularına küçük sorgular gönderip katbekat büyük yanıtların kurbanın hattına akmasını sağlayan DDoS yöntemidir.",
+    "unit": "ag-telekom",
+    "level": 2,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "HTTP Status Codes",
+    "tr": "HTTP Durum Kodları",
+    "desc": "Web sunucusunun gelen isteğe verdiği sonucu bildiren 200 (Başarılı), 403 (Yasak), 404 (Bulunamadı) ve 500 (Sunucu Hatası) gibi üç haneli kodlardır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "Traceroute",
+    "tr": "Rota İzleme Aracı",
+    "desc": "TTL değerini adım adım artırarak bir paketin hedefe ulaşana kadar geçtiği tüm yönlendiricileri ve atlama gecikmelerini gösteren ağ tanı aracıdır.",
+    "unit": "ag-telekom",
+    "level": 1,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "BGP Route Leak",
+    "tr": "BGP Rota Sızıntısı",
+    "desc": "Bir operatörün yönlendirme politikasına aykırı olarak öğrendiği BGP rotalarını yanlış komşulara duyurması sonucu internet trafiğinin bozulması olayıdır.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  },
+  {
+    "term": "RPKI (Resource Public Key Infrastructure)",
+    "tr": "Kaynak Açık Anahtar Altyapısı",
+    "desc": "Hangi otonom sistemin hangi IP bloğunu duyurmaya yetkili olduğunu kriptografik sertifikalarla doğrulayarak BGP rota kaçırmalarını önleyen güvenlik altyapısıdır.",
+    "unit": "ag-telekom",
+    "level": 3,
+    "source": "SiberLingo Ağ & Telekom"
+  }
+]

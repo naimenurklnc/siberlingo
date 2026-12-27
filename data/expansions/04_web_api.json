@@ -1,0 +1,722 @@
+[
+  {
+    "term": "IDOR (Insecure Direct Object Reference)",
+    "tr": "Güvensiz Doğrudan Nesne Referansı",
+    "desc": "Uygulamanın yetkilendirme kontrolü yapmadan URL veya parametrelerdeki nesne kimliğini değiştiren kullanıcılara başkasının verisini göstermesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Broken Access Control",
+    "tr": "Bozuk Erişim Kontrolü",
+    "desc": "Kullanıcıların kendi yetki sınırları dışındaki sayfalara, verilere veya yönetici işlevlerine erişebilmesine yol açan OWASP Top 10 zafiyetidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "BOLA (Broken Object Level Authorization)",
+    "tr": "Bozuk Nesne Düzeyi Yetkilendirme",
+    "desc": "API uç noktalarının istekte gönderilen kaynak kimliğinin gerçekten oturum açmış kullanıcıya ait olup olmadığını doğrulamaması zafiyetidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "BFLA (Broken Function Level Authorization)",
+    "tr": "Bozuk İşlev Düzeyi Yetkilendirme",
+    "desc": "Standart bir kullanıcının HTTP metodunu veya API yolunu değiştirerek yalnızca yöneticilere özel silme ya da güncelleme işlevlerini çağırabilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "BOPLA (Broken Object Property Level Authorization)",
+    "tr": "Bozuk Nesne Özellik Düzeyi Yetkilendirme",
+    "desc": "API yanıtlarında gizli alanların sızdırılması veya kullanıcının değiştirmemesi gereken nesne özelliklerini istekte güncelleyebilmesi açığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Mass Assignment",
+    "tr": "Toplu Atama Zafiyeti",
+    "desc": "İstemciden gelen JSON veya form alanlarının filtrelenmeden doğrudan veritabanı modeline bağlanmasıyla rol veya bakiye gibi alanların değiştirilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Excessive Data Exposure",
+    "tr": "Aşırı Veri İfşası",
+    "desc": "API sunucusunun istemciye gereğinden fazla ham veri alanı döndürüp gizli bilgilerin filtrelenmesini güvensiz biçimde ön yüze bırakmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Business Logic Flaw",
+    "tr": "İş Mantığı Zafiyeti",
+    "desc": "Kod sözdiziminde hata olmamasına rağmen negatif miktarlı sipariş veya kupon tekrarı gibi uygulama akışı açıklarının kötüye kullanılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Unrestricted Resource Consumption",
+    "tr": "Kısıtlanmamış Kaynak Tüketimi",
+    "desc": "API istek hızı, sayfa boyutu veya yük limiti sınırlandırılmadığında sunucu belleğinin, işlemcisinin veya maliyet kotasının tüketilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Improper Inventory Management (API)",
+    "tr": "Hatalı API Envanter Yönetimi",
+    "desc": "Eski sürüm (v1), test veya unutulmuş gölge API uç noktalarının güncel güvenlik kontrolleri olmadan internete açık bırakılması riskidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Unsafe Consumption of APIs",
+    "tr": "Üçüncü Taraf API Güvensiz Tüketimi",
+    "desc": "Uygulamanın harici bir API servisinden aldığı yanıtları doğrulamadan ve temizlemeden doğrudan kendi iş mantığında kullanmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Security Misconfiguration",
+    "tr": "Güvenlik Yanlış Yapılandırması",
+    "desc": "Varsayılan parolaların bırakılması, hata ayıklama modunun açık kalması veya gereksiz servislerin aktif tutulmasıyla oluşan yaygın zafiyettir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Sensitive Data Exposure",
+    "tr": "Hassas Veri İfşası",
+    "desc": "Parolalar, kredi kartı bilgileri veya kimlik verilerinin iletim ya da depolama sırasında yetersiz korunarak yetkisiz kişilere açığa çıkmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Cryptographic Failures",
+    "tr": "Kriptografik Hatalar",
+    "desc": "Zayıf şifreleme algoritmaları, güvensiz anahtar yönetimi veya şifresiz HTTP kullanımı nedeniyle verilerin gizliliğinin bozulmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Vulnerable and Outdated Components",
+    "tr": "Zafiyetli ve Eski Bileşenler",
+    "desc": "Web uygulamasında bilinen güvenlik açıklarına sahip güncellenmemiş kütüphane, çerçeve veya eklenti sürümlerinin kullanılmaya devam edilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Rate Limit Bypass",
+    "tr": "İstek Sınırı Atlatma",
+    "desc": "X-Forwarded-For başlığı değiştirme, IP döndürme veya yol varyasyonları kullanarak API hız sınırlandırmasını aşma tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "XXE (XML External Entity)",
+    "tr": "XML Harici Varlık Enjeksiyonu",
+    "desc": "XML ayrıştırıcısının dış varlık tanımlarını işlemesine izin verilmesi sonucu sunucudaki yerel dosyaların okunması veya SSRF tetiklenmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "SSTI (Server-Side Template Injection)",
+    "tr": "Sunucu Tarafı Şablon Enjeksiyonu",
+    "desc": "Kullanıcı girdisinin Jinja2 veya Twig gibi şablon motorlarına doğrudan eklenmesiyle sunucu tarafında kod çalıştırılmasına yol açan zafiyettir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "NoSQL Injection",
+    "tr": "NoSQL Enjeksiyonu",
+    "desc": "MongoDB gibi belge tabanlı veritabanlarına gönderilen sorgu operatörlerinin kullanıcı girdisiyle manipüle edilerek kimlik doğrulamanın aşılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "LDAP Injection",
+    "tr": "LDAP Enjeksiyonu",
+    "desc": "Kullanıcı girdisinin temizlenmeden LDAP dizin sorgularına eklenmesi sonucu yetkisiz giriş veya dizin bilgilerinin sızdırılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Blind SQL Injection",
+    "tr": "Kör SQL Enjeksiyonu",
+    "desc": "Uygulamanın veritabanı çıktısını veya hata mesajını sayfada göstermediği durumlarda doğru/yanlış yanıt farklarıyla veri çıkarılan SQLi türüdür.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Time-Based SQLi",
+    "tr": "Zaman Tabanlı SQL Enjeksiyonu",
+    "desc": "Sunucu yanıtında hiçbir içerik farkı olmadığında veritabanına bekleme komutu gönderip yanıt gecikmesini ölçerek veri doğrulayan SQLi tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Union-Based SQLi",
+    "tr": "UNION Tabanlı SQL Enjeksiyonu",
+    "desc": "SQL UNION operatörünü kullanarak asıl sorgunun sonuç kümesine başka veritabanı tablolarındaki verileri doğrudan birleştirme yöntemidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Error-Based SQLi",
+    "tr": "Hata Tabanlı SQL Enjeksiyonu",
+    "desc": "Veritabanını kasıtlı olarak ayrıntılı hata mesajı üretmeye zorlayarak tablo adlarını ve kayıtları doğrudan hata çıktısından okuma tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Second-Order SQLi",
+    "tr": "İkinci Dereceden SQL Enjeksiyonu",
+    "desc": "İlk aşamada veritabanına güvenli şekilde kaydedilen zararlı girdinin, daha sonra başka bir işlemde güvensiz sorguya dahil edilmesiyle tetiklenmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "XPath Injection",
+    "tr": "XPath Enjeksiyonu",
+    "desc": "XML verilerini sorgulamak için oluşturulan XPath ifadelerine kullanıcı girdisinin doğrulanmadan eklenmesiyle yetkisiz veri okunmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "OS Command Injection",
+    "tr": "İşletim Sistemi Komut Enjeksiyonu",
+    "desc": "Web uygulamasının kullanıcı girdisini doğrudan sistem kabuğuna iletmesi nedeniyle sunucu üzerinde ek işletim sistemi komutlarının çalıştırılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "CRLF Injection",
+    "tr": "Satır Sonu Karakteri Enjeksiyonu",
+    "desc": "HTTP yanıt başlıklarına satır başı ve yeni satır karakterleri ekleyerek ek başlık tanımlama veya yanıt bölme saldırısı gerçekleştirilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Insecure Deserialization",
+    "tr": "Güvensiz Serileştirme Çözme",
+    "desc": "İstemciden gelen serileştirilmiş nesne verilerinin bütünlük kontrolü yapılmadan çözülmesi sonucu uygulama akışının veya kod yürütmenin ele geçirilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "File Upload Bypass",
+    "tr": "Dosya Yükleme Filtresi Atlatma",
+    "desc": "Çift uzantı, MIME türü sahteciliği veya sihirli bayt (magic bytes) ekleme yöntemleriyle uygulamanın dosya türü kısıtlamalarını aşmaktır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Prototype Pollution",
+    "tr": "Prototip Zehirlenmesi",
+    "desc": "JavaScript nesnelerinin temel prototip özelliklerine yetkisiz alanlar enjekte edilerek uygulamanın genel davranışının bozulması veya XSS oluşmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Stored XSS",
+    "tr": "Kalıcı XSS",
+    "desc": "Zararlı JavaScript kodunun veritabanına kaydedilerek ilgili sayfayı görüntüleyen her kullanıcının tarayıcısında otomatik çalışmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Reflected XSS",
+    "tr": "Yansıtılan XSS",
+    "desc": "URL veya form parametresiyle gönderilen zararlı betiğin sunucu tarafından temizlenmeden anında HTTP yanıtına yansıtılıp tarayıcıda çalışmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "DOM-Based XSS",
+    "tr": "DOM Tabanlı XSS",
+    "desc": "Sunucu yanıtı değişmeden, istemci tarafındaki JavaScript kodunun URL parçasını veya girdi verisini güvensizce DOM yapısına yazmasıyla oluşan XSS türüdür.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Open Redirect",
+    "tr": "Açık Yönlendirme",
+    "desc": "Uygulamanın yönlendirme parametresindeki hedef adresi doğrulamaması sonucu güvenilir alan adı üzerinden kullanıcıların oltalama sitelerine aktarılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Host Header Injection",
+    "tr": "Host Başlığı Enjeksiyonu",
+    "desc": "HTTP Host başlığının güvenilerek parola sıfırlama bağlantılarında veya önbellek anahtarlarında kullanılmasıyla oluşan yönlendirme ve zehirleme açığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HTTP Request Smuggling",
+    "tr": "HTTP İstek Kaçakçılığı",
+    "desc": "Ön uç ters vekil ile arka uç sunucunun Content-Length ve Transfer-Encoding başlıklarını farklı yorumlamasıyla gizli istek enjekte edilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HTTP Parameter Pollution (HPP)",
+    "tr": "HTTP Parametre Kirliliği",
+    "desc": "Aynı ada sahip parametrenin bir HTTP isteğinde birden fazla kez gönderilmesiyle WAF ve arka uç sunucunun farklı değerleri işlemesine yol açmaktır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Web Cache Poisoning",
+    "tr": "Web Önbellek Zehirlenmesi",
+    "desc": "Önbellek anahtarına dahil edilmeyen başlıkları manipüle ederek zararlı bir yanıtın önbelleğe kaydedilmesini ve diğer kullanıcılara sunulmasını sağlamaktır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Web Cache Deception",
+    "tr": "Web Önbellek Aldatması",
+    "desc": "Kurbanı statik dosya uzantılı özel bir bağlantıya yönlendirerek kişiye özel hassas sayfa içeriğinin ortak önbelleğe kaydedilmesini sağlama saldırısıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "CORS Misconfiguration",
+    "tr": "CORS Yanlış Yapılandırması",
+    "desc": "Access-Control-Allow-Origin başlığının aşırı gevşek ayarlanmasıyla kötü amaçlı sitelerin kimlik doğrulamalı API yanıtlarını okuyabilmesi açığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Subresource Integrity (SRI)",
+    "tr": "Alt Kaynak Bütünlüğü",
+    "desc": "Harici CDN sunucularından yüklenen betik ve stil dosyalarının değiştirilmediğini kriptografik özet (hash) ile tarayıcıda doğrulayan güvenlik özelliğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Content-Type Sniffing",
+    "tr": "İçerik Türü Tahminleme",
+    "desc": "Tarayıcının sunucunun bildirdiği MIME türünü yok sayıp dosya içeriğine bakarak metin dosyasını çalıştırılabilir HTML veya betik gibi yorumlamasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "MIME Type",
+    "tr": "İçerik Medya Türü",
+    "desc": "HTTP üzerinden aktarılan verinin HTML, JSON, resim veya PDF gibi hangi biçimde olduğunu tarayıcıya bildiren standart tanımlayıcıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "DOM Clobbering",
+    "tr": "DOM Üzerine Yazma",
+    "desc": "HTML öğelerinin id veya name niteliklerini kullanarak sayfadaki küresel JavaScript değişkenlerinin ve nesne özelliklerinin üzerine yazma tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Cross-Site Script Inclusion (XSSI)",
+    "tr": "Siteler Arası Betik Dahil Etme",
+    "desc": "Hassas veri içeren dinamik JavaScript kaynaklarının başka bir siteden script etiketiyle çağrılarak kullanıcı verilerinin sızdırılmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "CSP (Content Security Policy)",
+    "tr": "İçerik Güvenlik Politikası",
+    "desc": "Tarayıcının bir sayfada yalnızca güvenilir kaynaklardan gelen betik, görsel ve çerçeveleri çalıştırmasına izin vererek XSS riskini azaltan HTTP başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HSTS (HTTP Strict Transport Security)",
+    "tr": "Zorunlu HTTPS Güvenlik Politikası",
+    "desc": "Tarayıcıya belirli bir alan adına her zaman yalnızca şifreli HTTPS üzerinden bağlanmasını zorunlu kılan ve protokol düşürme saldırılarını önleyen başlıktır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "X-Frame-Options",
+    "tr": "Çerçeve Yerleştirme Başlığı",
+    "desc": "Web sayfasının başka bir site içinde iframe ile gömülmesini engelleyerek Clickjacking saldırılarına karşı koruma sağlayan HTTP yanıt başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "X-Content-Type-Options",
+    "tr": "İçerik Türü Koruma Başlığı",
+    "desc": "nosniff değeriyle kullanıldığında tarayıcıların Content-Type tahminlemesi yapmasını engelleyerek MIME tabanlı XSS saldırılarını önleyen başlıktır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Referrer-Policy",
+    "tr": "Yönlendiren Bilgi Politikası",
+    "desc": "Kullanıcı başka bir bağlantıya tıkladığında önceki sayfanın URL bilgisinin Referer başlığıyla ne kadarının paylaşılacağını denetleyen başlıktır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Permissions-Policy",
+    "tr": "Tarayıcı İzin Politikası",
+    "desc": "Web sayfasının ve gömülü çerçevelerin kamera, mikrofon veya konum gibi tarayıcı API özelliklerine erişimini kısıtlayan güvenlik başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "SameSite Cookie",
+    "tr": "Aynı Site Çerez Niteliği",
+    "desc": "Çerezlerin siteler arası isteklerde gönderilip gönderilmeyeceğini Strict, Lax veya None değerleriyle belirleyerek CSRF saldırılarını engelleyen ayardır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HttpOnly Flag",
+    "tr": "HttpOnly Çerez Bayrağı",
+    "desc": "Oturum çerezlerinin JavaScript document.cookie üzerinden okunmasını engelleyerek XSS saldırılarında çerez çalınmasını önleyen güvenlik bayrağıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Secure Flag",
+    "tr": "Secure Çerez Bayrağı",
+    "desc": "Bir çerezin tarayıcı tarafından yalnızca şifreli HTTPS bağlantıları üzerinden sunucuya gönderilmesini zorunlu kılan çerez özelliğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "CSRF Token",
+    "tr": "CSRF Koruma Belirteci",
+    "desc": "Her kullanıcı oturumu veya form için üretilen ve durum değiştiren isteklerin gerçekten uygulamanın kendi arayüzünden geldiğini doğrulayan rastgele değerdir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Same-Origin Policy (SOP)",
+    "tr": "Aynı Köken Politikası",
+    "desc": "Bir kaynağın (protokol, alan adı ve port) betiklerinin başka bir kökene ait sayfa verilerini doğrudan okumasını engelleyen temel tarayıcı güvenliğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Preflight Request",
+    "tr": "Ön Kontrol İsteği",
+    "desc": "Tarayıcının özel başlık veya metod içeren siteler arası bir CORS isteğinden önce sunucunun iznini kontrol etmek için gönderdiği OPTIONS isteğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Input Validation",
+    "tr": "Girdi Doğrulama",
+    "desc": "Kullanıcıdan alınan tüm verilerin sunucu tarafında beklenen tip, uzunluk ve izin listesi (allowlist) kurallarına göre kontrol edilmesi sürecidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Output Encoding",
+    "tr": "Çıktı Kodlama",
+    "desc": "Kullanıcı verilerini HTML, JavaScript veya URL bağlamına yazmadan önce özel karakterleri zararsız karşılıklarına dönüştürerek XSS oluşumunu önlemektir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "JWT None Algorithm",
+    "tr": "JWT İmzasız Algoritma Zafiyeti",
+    "desc": "Sunucunun JWT başlığındaki alg değerini none olarak kabul etmesi sonucu saldırganın dijital imza olmadan sahte yetki belirteci üretebilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "JWT Secret Cracking",
+    "tr": "JWT Gizli Anahtar Kırma",
+    "desc": "HS256 ile imzalanmış bir JWT belirtecinin zayıf gizli anahtarının çevrimdışı sözlük saldırısıyla bulunarak yeni imzalı token üretilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "JWT Algorithm Confusion",
+    "tr": "JWT Algoritma Karışıklığı",
+    "desc": "Asimetrik RS256 doğrulaması bekleyen sunucuyu simetrik HS256 kullanmaya zorlayarak açık anahtarla geçerli imza üretmeye dayanan saldırıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "OAuth Redirect URI Manipulation",
+    "tr": "OAuth Yönlendirme Adresi Manipülasyonu",
+    "desc": "OAuth yetkilendirme akışındaki redirect_uri parametresinin zayıf doğrulanmasıyla yetkilendirme kodunun saldırganın sunucusuna yönlendirilmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "OAuth State Parameter",
+    "tr": "OAuth Durum Parametresi",
+    "desc": "OAuth oturum açma sürecinde isteği başlatan kullanıcı ile dönüş yanıtını eşleştirerek hesap bağlama CSRF saldırılarını önleyen rastgele değerdir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "API Key Leakage",
+    "tr": "API Anahtarı Sızıntısı",
+    "desc": "Özel API anahtarlarının herkese açık Git depolarında, istemci JavaScript dosyalarında veya mobil uygulamalarda unutulmasıyla yetkisiz kullanım doğmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "GraphQL Introspection",
+    "tr": "GraphQL Şema İçe Bakışı",
+    "desc": "Canlı ortamda açık bırakılan içe bakış sorguları sayesinde saldırganın tüm GraphQL sorgu, mutasyon ve gizli alan şemasını tek istekte öğrenmesidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "GraphQL Batching Attack",
+    "tr": "GraphQL Toplu İstek Saldırısı",
+    "desc": "Tek bir HTTP isteği içine yüzlerce GraphQL sorgusu veya takma adı yerleştirilerek giriş denemesi hız sınırının atlatılması tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 3,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Parameterized Query",
+    "tr": "Parametreli Sorgu",
+    "desc": "SQL sorgu yapısı ile kullanıcı verisini birbirinden kesin olarak ayırarak SQL Injection zafiyetini kökünden engelleyen güvenli programlama tekniğidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Prepared Statement",
+    "tr": "Hazırlanmış SQL İfadesi",
+    "desc": "Veritabanı tarafından önceden derlenen ve kullanıcı girdilerini yalnızca veri parametresi olarak bağlayan güvenli sorgu çalıştırma mekanizmasıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HTTP Methods (GET/POST/PUT/DELETE/PATCH/OPTIONS)",
+    "tr": "HTTP İstek Metodları",
+    "desc": "İstemcinin web sunucusundaki kaynak üzerinde okuma, oluşturma, güncelleme, silme veya izin sorgulama işlemlerinden hangisini istediğini belirten fiillerdir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HTTP Status Codes",
+    "tr": "HTTP Durum Kodları",
+    "desc": "Sunucunun isteği başarıyla işlediğini (2xx), yönlendirdiğini (3xx), istemci hatası (4xx) veya sunucu hatası (5xx) oluştuğunu bildiren üç basamaklı kodlardır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "HTTP Headers",
+    "tr": "HTTP Başlıkları",
+    "desc": "İstemci ile sunucu arasında kimlik doğrulama, içerik biçimi, önbellek kuralları ve güvenlik politikaları gibi üst verileri taşıyan anahtar-değer çiftleridir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "User-Agent",
+    "tr": "Kullanıcı Aracısı Başlığı",
+    "desc": "HTTP isteğini gönderen tarayıcı, işletim sistemi veya aracın kimliğini sunucuya bildiren ve kolayca değiştirilebilen istek başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Referer Header",
+    "tr": "Yönlendiren Sayfa Başlığı",
+    "desc": "Kullanıcının mevcut isteğe hangi önceki web sayfasından ulaştığını belirten ve bazen hassas URL parametrelerini sızdırabilen HTTP başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Authorization Header",
+    "tr": "Yetkilendirme Başlığı",
+    "desc": "API ve web isteklerinde Bearer JWT, Basic kimlik bilgisi veya API anahtarı gibi doğrulama verilerini sunucuya ileten standart HTTP başlığıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Content-Type Header",
+    "tr": "İçerik Türü Başlığı",
+    "desc": "HTTP gövdesinde taşınan verinin application/json veya multipart/form-data gibi hangi formatta kodlandığını karşı tarafa bildiren başlıktır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "X-Forwarded-For",
+    "tr": "İletilen İstemci IP Başlığı",
+    "desc": "Ters vekil veya yük dengeleyici arkasındaki sunucuya asıl istemci IP adresini bildiren ve doğrulanmazsa IP tabanlı erişim kurallarında taklit edilebilen başlıktır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Query String",
+    "tr": "Sorgu Dizisi",
+    "desc": "URL adresinde soru işaretinden (?) sonra yer alan ve sunucuya filtreleme, arama veya kimlik parametrelerini ileten anahtar-değer bölümüdür.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Burp Suite",
+    "tr": "Web Güvenlik Test Platformu",
+    "desc": "HTTP/HTTPS trafiğini yakalamak, değiştirmek ve web uygulamalarındaki güvenlik açıklarını kapsamlı biçimde test etmek için kullanılan endüstri standardı araçtır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Intercept Proxy",
+    "tr": "Araya Giren Vekil Sunucu",
+    "desc": "Tarayıcı ile web sunucusu arasındaki istek ve yanıtları canlı olarak durdurup incelemeye ve değiştirmeye yarayan test bileşenidir.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Burp Repeater",
+    "tr": "İstek Tekrarlayıcı Modülü",
+    "desc": "Yakalanan tek bir HTTP isteğini manuel olarak tekrar tekrar düzenleyip sunucuya göndererek yanıt farklılıklarını analiz etmeye yarayan Burp aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Burp Intruder",
+    "tr": "Otomatik Yük Deneme Modülü",
+    "desc": "Belirlenen HTTP parametrelerine kelime listeleriyle otomatik kaba kuvvet, IDOR numaralandırma ve fuzzing denemeleri yapan Burp bileşenidir.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "OWASP ZAP",
+    "tr": "Zed Saldırı Vekili",
+    "desc": "OWASP tarafından geliştirilen, ücretsiz ve açık kaynaklı araya giren vekil sunucu ile otomatik web zafiyet tarayıcısı aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "SQLMap",
+    "tr": "Otomatik SQL Enjeksiyon Aracı",
+    "desc": "Web uygulamalarındaki SQL Injection zafiyetlerini otomatik olarak tespit edip doğrulamak için kullanılan açık kaynaklı komut satırı aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Nikto",
+    "tr": "Web Sunucusu Zafiyet Tarayıcısı",
+    "desc": "Web sunucularındaki eski yazılım sürümlerini, tehlikeli varsayılan dosyaları ve eksik güvenlik başlıklarını hızla tarayan açık kaynaklı araçtır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Gobuster",
+    "tr": "Dizin ve DNS Keşif Aracı",
+    "desc": "Go dilinde yazılmış, kelime listeleriyle web dizinlerini, gizli dosyaları, sanal sunucuları ve alt alan adlarını yüksek hızda tarayan araçtır.",
+    "unit": "web-api-guvenligi",
+    "level": 1,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "FFUF",
+    "tr": "Hızlı Web Fuzzing Aracı",
+    "desc": "URL yollarını, GET/POST parametrelerini, başlıkları ve sanal konakları gelişmiş filtreleme seçenekleriyle çok hızlı test eden web fuzzer aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Subfinder",
+    "tr": "Pasif Alt Alan Adı Keşif Aracı",
+    "desc": "Hedef alan adına ait alt alan adlarını pasif çevrimiçi kaynaklar ve API servisleri üzerinden hızla toplayan ProjectDiscovery aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  },
+  {
+    "term": "Amass",
+    "tr": "OWASP Saldırı Yüzeyi Keşif Aracı",
+    "desc": "DNS sorguları, ASN analizi ve OSINT kaynaklarını birleştirerek kapsamlı alt alan adı ve dış ağ haritalaması yapan OWASP aracıdır.",
+    "unit": "web-api-guvenligi",
+    "level": 2,
+    "source": "SiberLingo Web & API"
+  }
+]

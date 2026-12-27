@@ -1,0 +1,122 @@
+[
+  {
+    "term": "SAST",
+    "tr": "Statik Uygulama Güvenliği Testi",
+    "desc": "Uygulamayı çalıştırmadan doğrudan kaynak kodunu veya derlenmiş halini tarayarak SQL enjeksiyonu ve sabit parola gibi güvenlik açıklarını erken aşamada bulan yöntem.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "DAST",
+    "tr": "Dinamik Uygulama Güvenliği Testi",
+    "desc": "Çalışır durumdaki web uygulamasına veya API'ye dışarıdan otomatik saldırı istekleri göndererek çalışma zamanı zafiyetlerini tespit eden kara kutu test yöntemi.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "IAST",
+    "tr": "Etkileşimli Uygulama Güvenliği Testi",
+    "desc": "Uygulama içine yerleştirilen ajanlarla gerçek trafik akışını içeriden izleyerek SAST ve DAST yaklaşımlarının güçlü yanlarını birleştiren analiz tekniği.",
+    "unit": "yazilim-veritabani",
+    "level": 3,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "SCA (Software Composition Analysis)",
+    "tr": "Yazılım Bileşen Analizi",
+    "desc": "Projede kullanılan açık kaynak kütüphaneleri ve üçüncü parti paketleri tarayarak bilinen CVE zafiyetlerini ve lisans risklerini raporlayan süreç.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Input Validation",
+    "tr": "Girdi Doğrulama",
+    "desc": "Kullanıcıdan veya dış sistemlerden gelen tüm verilerin tür, uzunluk ve izin verilen karakter kurallarına uygunluğunu sunucu tarafında sıkı biçimde denetleme.",
+    "unit": "yazilim-veritabani",
+    "level": 1,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Output Encoding",
+    "tr": "Çıktı Kodlama",
+    "desc": "Kullanıcı verisini HTML, JavaScript veya URL içine basmadan önce özel karakterleri güvenli biçime dönüştürerek XSS saldırılarını engelleme tekniği.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Parameterized Query",
+    "tr": "Parametreli Sorgu",
+    "desc": "Veritabanı sorgu yapısını kullanıcı girdisinden tamamen ayırarak SQL enjeksiyonu saldırılarını kökten engelleyen güvenli sorgu yazım yöntemi.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Prepared Statement",
+    "tr": "Önceden Hazırlanmış SQL İfadesi",
+    "desc": "Veritabanı motorunun SQL şablonunu önceden derleyip parametreleri yalnızca veri olarak bağlamasını sağlayan, hem hızlı hem de enjeksiyona dayanıklı yapı.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Principle of Fail-Safe Defaults",
+    "tr": "Güvenli Varsayılanlarla Hata Verme İlkesi",
+    "desc": "Bir sistemde hata oluştuğunda veya açık bir izin tanımlanmadığında erişimin varsayılan olarak reddedilmesini esas alan güvenli tasarım prensibi.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Threat Modeling",
+    "tr": "Tehdit Modelleme",
+    "desc": "Yazılım henüz geliştirme aşamasındayken mimari diyagramlar üzerinden olası saldırı senaryolarını, varlıkları ve alınacak güvenlik önlemlerini sistematik biçimde belirleme.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "STRIDE",
+    "tr": "STRIDE Tehdit Sınıflandırma Modeli",
+    "desc": "Tehdit modellemede kimlik sahteciliği, veri kurcalama, inkar, bilgi ifşası, hizmet reddi ve yetki yükselmesi olmak üzere altı temel risk kategorisini inceleyen çerçeve.",
+    "unit": "yazilim-veritabani",
+    "level": 3,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Secret Scanning",
+    "tr": "Gizli Anahtar Taraması",
+    "desc": "Git depolarını ve CI/CD boru hatlarını otomatik tarayarak yanlışlıkla koda eklenmiş API anahtarlarını, parolaları ve özel sertifikaları tespit eden güvenlik kontrolü.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Dependency Confusion",
+    "tr": "Bağımlılık Karışıklığı Saldırısı",
+    "desc": "Saldırganın kurum içi özel paket adıyla aynı isimde zararlı bir paketi genel paket deposuna yükleyerek derleme sisteminin zararlı kodu çekmesini sağlaması.",
+    "unit": "yazilim-veritabani",
+    "level": 3,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Database Auditing",
+    "tr": "Veritabanı Denetimi",
+    "desc": "Hassas tablolara kimin, ne zaman eriştiğini ve hangi sorguları veya yetki değişikliklerini yaptığını düzenli olarak kayıt altına alıp inceleme süreci.",
+    "unit": "yazilim-veritabani",
+    "level": 2,
+    "source": "SiberLingo DevSecOps"
+  },
+  {
+    "term": "Row-Level Security",
+    "tr": "Satır Düzeyinde Güvenlik (RLS)",
+    "desc": "Veritabanında kullanıcıların aynı tablo içindeki yalnızca kendi yetki veya kiracı kapsamına giren belirli satırları görebilmesini sağlayan erişim denetimi.",
+    "unit": "yazilim-veritabani",
+    "level": 3,
+    "source": "SiberLingo DevSecOps"
+  }
+]

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#131F24" />
+  <title>SiberLingo — 2040 Terimlik Siber Güvenlik İngilizcesi</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Left Sidebar (Desktop) / Bottom Nav (Mobile) -->
+    <nav class="sidebar" aria-label="Ana Menü">
+      <div class="brand">
+        <span class="brand-logo">🛡️</span>
+        <div class="brand-text">
+          <span class="brand-name">SiberLingo</span>
+          <span class="brand-sub">2040 Terim</span>
+        </div>
+      </div>
+
+      <div class="nav-items">
+        <button class="nav-btn active" data-view="learn">
+          <span class="nav-icon">🗺️</span>
+          <span class="nav-label">Öğren</span>
+        </button>
+        <button class="nav-btn" data-view="career">
+          <span class="nav-icon">🎮</span>
+          <span class="nav-label">Kariyer</span>
+        </button>
+        <button class="nav-btn" data-view="practice">
+          <span class="nav-icon">⚡</span>
+          <span class="nav-label">Pratik & Sınav</span>
+        </button>
+        <button class="nav-btn" data-view="flashcards">
+          <span class="nav-icon">🃏</span>
+          <span class="nav-label">Kartlar</span>
+        </button>
+        <button class="nav-btn" data-view="dictionary">
+          <span class="nav-icon">📖</span>
+          <span class="nav-label">Sözlük</span>
+        </button>
+        <button class="nav-btn" data-view="profile">
+          <span class="nav-icon">🏆</span>
+          <span class="nav-label">İlerleme</span>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="theme-btn" title="Tema Değiştir">
+          <span id="themeIcon">☀️</span>
+          <span id="themeText">Açık Tema</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-area">
+      <!-- Top Stats Header -->
+      <header class="top-bar">
+        <div class="mobile-brand">
+          <span>🛡️</span>
+          <strong>SiberLingo</strong>
+        </div>
+        <div class="stats-bar">
+          <div class="stat-pill rank" id="statRankPill" title="Sanal Kariyer Unvanın">
+            <span id="statRankIcon">🌱</span>
+            <strong id="statRankTitle">Intern</strong>
+          </div>
+          <div class="stat-pill streak" title="Günlük Seri">
+            <span>🔥</span>
+            <strong id="statStreak">0</strong>
+          </div>
+          <div class="stat-pill xp" title="Toplam XP">
+            <span>⚡</span>
+            <strong id="statXp">0</strong>
+          </div>
+          <div class="stat-pill mastered" title="Öğrenilen Kelimeler">
+            <span>✅</span>
+            <strong id="statMastered">0/2040</strong>
+          </div>
+          <div class="stat-pill hearts" title="Can (Pratikle yenilenir)">
+            <span>❤️</span>
+            <strong id="statHearts">5</strong>
+          </div>
+        </div>
+      </header>
+
+      <!-- VIEW 1: LEARN (DUOLINGO PATH) -->
+      <section id="view-learn" class="view active">
+        <div class="learn-header">
+          <div class="daily-goal-card">
+            <div class="daily-goal-top">
+              <div>
+                <h3>Günlük Hedef</h3>
+                <p id="dailyGoalText">0 / 50 XP tamamlandı</p>
+              </div>
+              <span class="goal-badge" id="dailyGoalPercent">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="dailyGoalBar" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <select id="unitJumpSelect" class="select-input" aria-label="Üniteye Git"></select>
+            <div class="pill-group" id="levelFilterGroup">
+              <button class="pill active" data-level="all">Tüm Seviyeler</button>
+              <button class="pill" data-level="1">Temel</button>
+              <button class="pill" data-level="2">Orta</button>
+              <button class="pill" data-level="3">İleri</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="unitsContainer" class="units-container"></div>
+      </section>
+
+      <!-- VIEW: CAREER SIMULATION -->
+      <section id="view-career" class="view">
+        <div class="career-hero">
+          <div class="career-hero-top">
+            <div>
+              <span class="journey-tag">🎮 MESLEK SİMÜLASYONU • NOVATELECOM SOC</span>
+              <h2 id="careerWelcomeTitle">Hoş geldin, Naimenur!</h2>
+              <p id="careerSubText">Sanal şirkette Intern olarak işe başla; İngilizce yönetici mesajlarını çöz, SIEM loglarını oku, yanıtla ve CISO'ya kadar yüksel!</p>
+            </div>
+            <div class="career-rank-card">
+              <div class="career-rank-emoji" id="careerRankEmoji">🌱</div>
+              <div>
+                <div style="font-size:0.76rem;color:var(--text-muted);font-weight:700">MEVCUT UNVAN</div>
+                <div class="career-rank-name" id="careerRankName">Seviye 1 — Intern</div>
+                <button class="rename-link" id="btnRenamePlayer">✏️ İsim Değiştir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="career-ladder" id="careerLadder"></div>
+        </div>
+
+        <div id="careerMissionsGrid" class="missions-grid"></div>
+      </section>
+
+      <!-- VIEW 2: PRACTICE & EXAM -->
+      <section id="view-practice" class="view">
+        <div class="section-hero">
+          <h2>Pratik & Sınav Merkezi</h2>
+          <p>Türk Telekom sınavları, SOC mülakatları ve 7 aşamalı kalıcı öğrenme modları.</p>
+        </div>
+
+        <!-- 7-STAGE JOURNEY BANNER -->
+        <div class="journey-banner">
+          <div class="journey-top">
+            <div>
+              <span class="journey-tag">ELABORATIVE ENCODING + 7 AŞAMALI YOLCULUK</span>
+              <h3>🎯 Günlere Dağıtılmış 7 Aşamalı Ustalık</h3>
+              <p id="journeyDueDesc">Aynı kelimeyi farklı günlerde 7 farklı beyin kasıyla (Tanışma → Anlam → Tersine → Boşluk → Dinleme → Konuşma → Olay Raporu) kalıcı öğren.</p>
+            </div>
+            <button class="btn btn-primary" id="btnStartJourney">🚀 Bugünkü Aşamaları Başlat</button>
+          </div>
+          <div class="stage-pills" id="stageDirectPills">
+            <button class="stage-pill" data-stage="1">1️⃣ Tanışma (Gün 0)</button>
+            <button class="stage-pill" data-stage="2">2️⃣ Anlam (Gün 1)</button>
+            <button class="stage-pill" data-stage="3">3️⃣ Tersine Yaz (Gün 2)</button>
+            <button class="stage-pill" data-stage="4">4️⃣ Boşluk Doldur (Gün 4)</button>
+            <button class="stage-pill" data-stage="5">5️⃣ Dinleme (Gün 7)</button>
+            <button class="stage-pill" data-stage="6">6️⃣ Konuşma (Gün 11)</button>
+            <button class="stage-pill" data-stage="7">7️⃣ Olay Raporu (Gün 15)</button>
+          </div>
+        </div>
+
+        <div class="practice-grid">
+          <div class="practice-card card-green">
+            <div class="practice-icon">🧠</div>
+            <h3>Aralıklı Tekrar (SRS)</h3>
+            <p id="srsDueDesc">Tekrar zamanı gelen kelimeleri unutma eğrisini kırarak pekiştir.</p>
+            <button class="btn btn-primary" id="btnSrsReview">SRS Tekrarını Başlat</button>
+          </div>
+
+          <div class="practice-card card-purple">
+            <div class="practice-icon">🔍</div>
+            <h3>Vaka Onayı (Öğrenildi Kapısı)</h3>
+            <p id="casePendingDesc">2 cümlelik gerçek siber güvenlik vakalarını çözerek terimleri kalıcı "Öğrenildi" yap.</p>
+            <button class="btn btn-purple" id="btnCaseGate">Vaka Sınavına Gir</button>
+          </div>
+
+          <div class="practice-card card-red">
+            <div class="practice-icon">🩸</div>
+            <h3>Sık Takılınanlar (Leech)</h3>
+            <p id="leechCountDesc">Üst üste 3 kez yanlış yapılan kelimeleri benzetme ve karşılaştırma kartlarıyla çöz.</p>
+            <button class="btn btn-red" id="btnLeechPractice">Leech Kartlarını Çalış</button>
+          </div>
+
+          <div class="practice-card card-blue">
+            <div class="practice-icon">🇹🇷</div>
+            <h3>Türk Telekom & SOC Sınavı</h3>
+            <p>Ağ, SOC/SIEM, Pentest, AD ve Rapor İngilizcesinden 20 soruluk karma + vaka sınavı.</p>
+            <button class="btn btn-blue" id="btnExamMode">20 Soruluk Sınav</button>
+          </div>
+
+          <div class="practice-card card-pink">
+            <div class="practice-icon">📄</div>
+            <h3>Rapor & Uygulama Hızlı Turu</h3>
+            <p>Nmap, Burp, SIEM ekranları ve pentest/CVE raporlarında en sık geçen 15 kelime.</p>
+            <button class="btn btn-pink" id="btnReportDrill">Hızlı Tur Başlat</button>
+          </div>
+
+          <div class="practice-card card-gold">
+            <div class="practice-icon">🔗</div>
+            <h3>Hızlı Eşleştirme (Match)</h3>
+            <p>Refleks hızıyla İngilizce–Türkçe terimleri eşleştirerek hız kazan.</p>
+            <button class="btn btn-gold" id="btnQuickMatch">Eşleştirme Oyna</button>
+          </div>
+
+          <div class="practice-card">
+            <div class="practice-icon">⭐</div>
+            <h3>Favori Kelimelerim</h3>
+            <p id="favCountDesc">Sözlükten yıldızladığın kelimelerle özel ders oluştur.</p>
+            <button class="btn btn-ghost" id="btnFavPractice">Favorileri Çalış</button>
+          </div>
+
+          <div class="practice-card">
+            <div class="practice-icon">❤️</div>
+            <h3>Can Yenileme Pratiği</h3>
+            <p>5 soruluk hızlı temel tekrar ile canlarını hemen 5'e tamamla.</p>
+            <button class="btn btn-red-outline" id="btnRefillHearts">Can Yenile</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: FLASHCARDS -->
+      <section id="view-flashcards" class="view">
+        <div class="flashcard-controls">
+          <select id="fcUnitSelect" class="select-input"></select>
+          <select id="fcModeSelect" class="select-input">
+            <option value="due">⏰ Tekrar Zamanı Gelenler (SRS)</option>
+            <option value="unmastered">📚 Öğrenilmemişler</option>
+            <option value="leech">🩸 Sık Takılınanlar (Leech)</option>
+            <option value="weak">⚠️ Zayıf Kelimeler</option>
+            <option value="favorites">⭐ Favoriler</option>
+            <option value="all">Tüm Kelimeler</option>
+          </select>
+          <button id="fcShuffleBtn" class="btn btn-ghost">🔀 Karıştır</button>
+        </div>
+
+        <div class="flashcard-stage">
+          <div class="fc-meta-row">
+            <div class="fc-counter" id="fcCounter">0 / 0</div>
+            <div class="fc-srs-pill" id="fcSrsPill">Yeni Kart</div>
+          </div>
+          <div class="flashcard" id="flashcard" tabindex="0">
+            <div class="flashcard-inner" id="flashcardInner">
+              <div class="flashcard-face flashcard-front">
+                <span class="fc-unit-badge" id="fcUnitBadge">Ünite</span>
+                <h2 class="fc-term" id="fcTerm">Kelime</h2>
+                <button class="speak-btn" id="fcSpeakBtn" title="İngilizce Telaffuz">🔊 Dinle</button>
+                <span class="fc-hint">Çevirmek için karta tıkla (veya Boşluk tuşu)</span>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <span class="fc-level-badge" id="fcLevelBadge">Seviye 1</span>
+                <h3 class="fc-tr" id="fcTr">Türkçe Karşılığı</h3>
+                <p class="fc-desc" id="fcDesc">Açıklama</p>
+                <span class="fc-source" id="fcSource">Kaynak</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-srs-actions">
+            <button class="btn btn-red srs-btn" id="fcForgotBtn">
+              <span>❌ Hiç Hatırlamadım</span>
+              <small>3 kart sonra (1)</small>
+            </button>
+            <button class="btn btn-gold srs-btn" id="fcHardBtn">
+              <span>🟡 Zorlandım</span>
+              <small>1 gün sonra (2)</small>
+            </button>
+            <button class="btn btn-primary srs-btn" id="fcEasyBtn">
+              <span>✅ Net Biliyorum</span>
+              <small id="fcEasyNextLabel">3 gün sonra (3)</small>
+            </button>
+          </div>
+          <div class="fc-secondary-actions">
+            <button class="btn btn-ghost" id="fcFavBtn">☆ Favori</button>
+            <button class="btn btn-ghost" id="fcAnalogyBtn">💡 Benzetme & Karşılaştırma</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: DICTIONARY -->
+      <section id="view-dictionary" class="view">
+        <div class="dict-controls">
+          <input type="search" id="dictSearch" class="search-input" placeholder="İngilizce, Türkçe veya açıklama ara... (örn. IDOR, Kerberos, 403)" />
+          <div class="dict-filters">
+            <select id="dictUnitSelect" class="select-input"></select>
+            <select id="dictStatusSelect" class="select-input">
+              <option value="all">Tüm Durumlar</option>
+              <option value="mastered">✅ Öğrenilenler (Vaka Onaylı)</option>
+              <option value="learning">🔍 Vaka Onayı Bekleyenler</option>
+              <option value="unmastered">📚 Henüz Başlanmayanlar</option>
+              <option value="leech">🩸 Sık Takılınanlar (Leech)</option>
+              <option value="weak">⚠️ Zayıf Kelimeler</option>
+              <option value="favorites">⭐ Favoriler</option>
+            </select>
+          </div>
+        </div>
+        <div class="dict-meta" id="dictMeta">2040 terim gösteriliyor</div>
+        <div id="dictList" class="dict-list"></div>
+        <div class="dict-pagination" id="dictPagination"></div>
+      </section>
+
+      <!-- VIEW 5: PROFILE & PROGRESS -->
+      <section id="view-profile" class="view">
+        <div class="section-hero">
+          <h2>İlerleme & İstatistikler</h2>
+          <p>Tüm ilerlemen tarayıcında otomatik kaydedilir. İstersen JSON olarak yedekleyip telefonuna aktarabilirsin.</p>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-icon">✅</span>
+            <strong id="profMastered">0</strong>
+            <span>Öğrenilen Terim</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-icon">⚡</span>
+            <strong id="profXp">0</strong>
+            <span>Toplam XP</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-icon">🔥</span>
+            <strong id="profStreak">0</strong>
+            <span>Günlük Seri</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-icon">🎯</span>
+            <strong id="profAccuracy">0%</strong>
+            <span>Doğruluk Oranı</span>
+          </div>
+        </div>
+
+        <div class="profile-panel">
+          <h3>Ünite Bazlı İlerleme</h3>
+          <div id="unitStatsList" class="unit-stats-list"></div>
+        </div>
+
+        <div class="profile-panel settings-panel">
+          <h3>Ayarlar & Yedekleme</h3>
+          <div class="setting-row">
+            <div>
+              <strong>Sınırsız Can Modu</strong>
+              <p>Yanlış cevaplarda can kaybetmeden kesintisiz çalış.</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggleInfiniteHearts" />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <strong>Ses Efektleri</strong>
+              <p>Doğru/yanlış cevaplarda Duolingo tarzı sesli geri bildirim.</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggleSound" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="backup-actions">
+            <button class="btn btn-blue" id="btnExportProgress">⬇️ İlerlemeyi Yedekle (JSON)</button>
+            <label class="btn btn-ghost file-btn">
+              ⬆️ Yedekten Yükle
+              <input type="file" id="inputImportProgress" accept=".json" hidden />
+            </label>
+            <button class="btn btn-red-outline" id="btnResetProgress">🗑️ İlerlemeyi Sıfırla</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- FULLSCREEN LESSON / EXAM MODAL -->
+  <div id="lessonOverlay" class="lesson-overlay hidden" role="dialog" aria-modal="true">
+    <div class="lesson-container">
+      <div class="lesson-top">
+        <button id="lessonCloseBtn" class="icon-btn" title="Dersten Çık">✕</button>
+        <div class="lesson-progress-track">
+          <div id="lessonProgressBar" class="lesson-progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="combo-pill hidden" id="lessonComboBadge">🔥 0x</div>
+        <div class="lesson-hearts" id="lessonHeartsDisplay">❤️ 5</div>
+      </div>
+
+      <div id="lessonBody" class="lesson-body"></div>
+
+      <div id="lessonFeedback" class="lesson-feedback hidden">
+        <div class="feedback-content">
+          <div class="feedback-left">
+            <div id="feedbackTitle" class="feedback-title">Harika!</div>
+            <div id="feedbackDetail" class="feedback-detail"></div>
+          </div>
+          <button id="feedbackNextBtn" class="btn btn-primary">DEVAM ET</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEECH (SIK TAKILINANLAR) BENZETME & KARŞILAŞTIRMA MODALI -->
+  <div id="leechModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="leech-badge" id="leechModalBadge">🩸 Sık Takılınan Kavram (3x Hata)</span>
+        <button id="leechCloseBtn" class="icon-btn" title="Kapat">✕</button>
+      </div>
+      <h2 id="leechTermTitle" class="leech-title">Terim</h2>
+      <div id="leechTermTr" class="leech-tr">Türkçe Karşılığı</div>
+      <p id="leechTermDesc" class="leech-desc"></p>
+
+      <div class="analogy-box">
+        <div class="box-label">💡 Günlük Hayattan Benzetme</div>
+        <p id="leechAnalogyText"></p>
+      </div>
+
+      <div class="compare-box">
+        <div class="box-label">⚖️ Karıştırma! Yan Yana Karşılaştırma</div>
+        <div class="compare-pair">
+          <div class="compare-col">
+            <strong id="cmpLeftName"></strong>
+            <span id="cmpLeftTr"></span>
+          </div>
+          <div class="compare-vs">VS</div>
+          <div class="compare-col">
+            <strong id="cmpRightName"></strong>
+            <span id="cmpRightTr"></span>
+          </div>
+        </div>
+        <p id="leechDiffText" class="compare-diff"></p>
+      </div>
+
+      <div class="modal-actions">
+        <button id="leechTestCaseBtn" class="btn btn-purple">🔍 Vaka ile Hemen Test Et</button>
+        <button id="leechOkBtn" class="btn btn-primary">Anladım, Devam Et</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/terms.js"></script>
+  <script src="data/scenarios.js"></script>
+  <script src="data/stage_data.js"></script>
+  <script src="data/career_sim.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
